@@ -1,9 +1,431 @@
 {
-  "version": "2.10.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v2.10.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v2.10.0/RAGrid-Mac.dmg",
+  "version": "3.0.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.0.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.0.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "3.0.0": {
+      "en": [
+        "**Projection:** new section with the Screen page: screen size, number of projectors, overlap and blends, the Panasonic PT-RZ970 lenses with the throw distance, brightness and power consumption, and Export to PNG, JPEG, PSD or PDF.",
+        "**Grid and extended screen:** the Grid is now in the Projection, and the extended screen has the new Screen view, with the projection and its blends live.",
+        "**Home screen:** R-A opens on a home screen with the LED, Projection and Tools sections (Signal is in Tools). New versions show up next to the Update button, and before updating R-A saves your project and reopens it where you were.",
+        "**Connection:** after each cable the next RJ45 port is already selected, with the same tool and preset, so you can keep drawing; you can change anything at any time.",
+        "**3D Stage:** the tape measure snaps to any point of the edges and to the corners, the right-click box has Reset all and works on several selected screens, and a new stage comes with the size of the screens, centered on them."
+      ],
+      "pt": [
+        "**Projection:** seção nova com a página Screen: tamanho da tela, número de projetores, overlap e blends, as lentes do Panasonic PT-RZ970 com a distância de projeção, o brilho e o consumo elétrico, e o Export em PNG, JPEG, PSD ou PDF.",
+        "**Grid e tela estendida:** a Grid agora fica na Projection, e a tela estendida ganhou a visão Screen, com a projeção e os blends ao vivo.",
+        "**Tela inicial:** o R-A abre numa tela inicial com as seções LED, Projection e Tools (a Signal fica no Tools). As versões novas aparecem ao lado do botão Update e, antes de atualizar, o R-A salva o seu projeto e depois o reabre onde você estava.",
+        "**Connection:** depois de cada cabo, a próxima porta RJ45 já fica escolhida, com a mesma ferramenta e o mesmo preset, para você seguir desenhando; dá para mudar tudo a qualquer hora.",
+        "**3D Stage:** a fita métrica gruda em qualquer ponto das bordas e nas quinas, a caixa do botão direito tem o Reset all e vale para várias telas selecionadas, e o palco novo vem do tamanho das telas, no meio delas."
+      ],
+      "es": [
+        "**Projection:** nueva sección con la página Screen: tamaño de la pantalla, número de proyectores, overlap y blends, las lentes del Panasonic PT-RZ970 con la distancia de proyección, el brillo y el consumo eléctrico, y Export en PNG, JPEG, PSD o PDF.",
+        "**Grid y pantalla extendida:** la Grid ahora está en la Projection, y la pantalla extendida tiene la nueva vista Screen, con la proyección y sus blends en vivo.",
+        "**Pantalla de inicio:** R-A se abre en una pantalla de inicio con las secciones LED, Projection y Tools (Signal está en Tools). Las versiones nuevas aparecen junto al botón Update y, antes de actualizar, R-A guarda su proyecto y luego lo vuelve a abrir donde usted estaba.",
+        "**Connection:** después de cada cable, el siguiente puerto RJ45 ya queda elegido, con la misma herramienta y el mismo preset, para seguir dibujando; puede cambiarlo todo en cualquier momento.",
+        "**3D Stage:** la cinta métrica se ajusta a cualquier punto de los bordes y a las esquinas, el cuadro del clic derecho tiene Reset all y sirve para varias pantallas seleccionadas, y el escenario nuevo viene del tamaño de las pantallas, centrado en ellas."
+      ],
+      "fr": [
+        "**Projection :** nouvelle section avec la page Screen : taille de l'écran, nombre de projecteurs, overlap et blends, les objectifs du Panasonic PT-RZ970 avec la distance de projection, la luminosité et la consommation électrique, et Export en PNG, JPEG, PSD ou PDF.",
+        "**Grid et écran étendu :** la Grid est maintenant dans la Projection, et l'écran étendu a la nouvelle vue Screen, avec la projection et ses blends en direct.",
+        "**Écran d'accueil :** R-A s'ouvre sur un écran d'accueil avec les sections LED, Projection et Tools (Signal est dans Tools). Les nouvelles versions apparaissent à côté du bouton Update et, avant la mise à jour, R-A enregistre votre projet puis le rouvre là où vous étiez.",
+        "**Connection :** après chaque câble, le port RJ45 suivant est déjà choisi, avec le même outil et le même preset, pour continuer à dessiner ; vous pouvez tout changer à tout moment.",
+        "**3D Stage :** le mètre ruban s'accroche à n'importe quel point des bords et aux coins, la boîte du clic droit a Reset all et vaut pour plusieurs écrans sélectionnés, et la nouvelle scène arrive à la taille des écrans, centrée sur eux."
+      ],
+      "de": [
+        "**Projection:** neuer Bereich mit der Seite Screen: Leinwandgröße, Anzahl der Projektoren, Overlap und Blends, die Objektive des Panasonic PT-RZ970 mit dem Projektionsabstand, die Helligkeit und der Stromverbrauch, dazu Export als PNG, JPEG, PSD oder PDF.",
+        "**Grid und erweiterter Bildschirm:** die Grid ist jetzt in der Projection, und der erweiterte Bildschirm hat die neue Ansicht Screen, mit der Projektion und ihren Blends live.",
+        "**Startbildschirm:** R-A öffnet mit einem Startbildschirm mit den Bereichen LED, Projection und Tools (Signal ist in Tools). Neue Versionen erscheinen neben der Schaltfläche Update; vor dem Aktualisieren speichert R-A Ihr Projekt und öffnet es danach wieder dort, wo Sie waren.",
+        "**Connection:** nach jedem Kabel ist der nächste RJ45-Port schon ausgewählt, mit demselben Werkzeug und demselben Preset, damit Sie weiterzeichnen können; Sie können jederzeit alles ändern.",
+        "**3D Stage:** das Maßband rastet an jedem Punkt der Kanten und an den Ecken ein, das Rechtsklick-Feld hat Reset all und gilt für mehrere ausgewählte Bildschirme, und eine neue Bühne kommt in der Größe der Bildschirme, mittig zu ihnen ausgerichtet."
+      ],
+      "it": [
+        "**Projection:** nuova sezione con la pagina Screen: dimensioni dello schermo, numero di proiettori, overlap e blend, le ottiche del Panasonic PT-RZ970 con la distanza di proiezione, la luminosità e il consumo elettrico, ed Export in PNG, JPEG, PSD o PDF.",
+        "**Grid e schermo esteso:** la Grid ora è nella Projection, e lo schermo esteso ha la nuova vista Screen, con la proiezione e i suoi blend dal vivo.",
+        "**Schermata iniziale:** R-A si apre su una schermata iniziale con le sezioni LED, Projection e Tools (Signal è in Tools). Le nuove versioni compaiono accanto al pulsante Update e, prima di aggiornare, R-A salva il tuo progetto e poi lo riapre dove eri.",
+        "**Connection:** dopo ogni cavo la porta RJ45 successiva è già scelta, con lo stesso strumento e lo stesso preset, per continuare a disegnare; puoi cambiare tutto in qualsiasi momento.",
+        "**3D Stage:** il metro si aggancia a qualsiasi punto dei bordi e agli angoli, il riquadro del clic destro ha Reset all e vale per più schermi selezionati, e il nuovo palco arriva della misura degli schermi, centrato su di essi."
+      ],
+      "nl": [
+        "**Projection:** nieuwe sectie met de pagina Screen: schermgrootte, aantal projectoren, overlap en blends, de lenzen van de Panasonic PT-RZ970 met de projectieafstand, de helderheid en het stroomverbruik, en Export naar PNG, JPEG, PSD of PDF.",
+        "**Grid en uitgebreid scherm:** de Grid staat nu in de Projection, en het uitgebreide scherm heeft de nieuwe weergave Screen, met de projectie en de blends live.",
+        "**Startscherm:** R-A opent op een startscherm met de secties LED, Projection en Tools (Signal staat in Tools). Nieuwe versies verschijnen naast de knop Update en vóór het bijwerken slaat R-A uw project op en opent het daarna weer waar u was.",
+        "**Connection:** na elke kabel is de volgende RJ45-poort al gekozen, met hetzelfde gereedschap en dezelfde preset, zodat u verder kunt tekenen; u kunt alles op elk moment wijzigen.",
+        "**3D Stage:** het meetlint klikt vast op elk punt van de randen en op de hoeken, het rechtsklikvak heeft Reset all en werkt voor meerdere geselecteerde schermen, en een nieuw podium krijgt de grootte van de schermen, in het midden ervan."
+      ],
+      "ru": [
+        "**Projection:** новый раздел со страницей Screen: размер экрана, количество проекторов, overlap и blends, объективы Panasonic PT-RZ970 с проекционным расстоянием, яркость и энергопотребление, а также Export в PNG, JPEG, PSD или PDF.",
+        "**Grid и расширенный экран:** Grid теперь находится в Projection, а у расширенного экрана есть новый вид Screen с проекцией и её blends в реальном времени.",
+        "**Начальный экран:** R-A открывается на начальном экране с разделами LED, Projection и Tools (Signal находится в Tools). Новые версии появляются рядом с кнопкой Update; перед обновлением R-A сохраняет ваш проект, а затем открывает его там, где вы были.",
+        "**Connection:** после каждого кабеля следующий порт RJ45 уже выбран, с тем же инструментом и тем же preset, чтобы продолжать рисовать; всё можно изменить в любой момент.",
+        "**3D Stage:** рулетка прилипает к любой точке краёв и к углам, окно правого клика содержит Reset all и работает для нескольких выбранных экранов, а новая сцена создаётся по размеру экранов, по центру относительно них."
+      ],
+      "tr": [
+        "**Projection:** Screen sayfasıyla yeni bölüm: ekran boyutu, projektör sayısı, overlap ve blend'ler, projeksiyon mesafesiyle birlikte Panasonic PT-RZ970 lensleri, parlaklık ve güç tüketimi, ayrıca PNG, JPEG, PSD veya PDF olarak Export.",
+        "**Grid ve genişletilmiş ekran:** Grid artık Projection'da ve genişletilmiş ekranda, projeksiyonu ve blend'lerini canlı gösteren yeni Screen görünümü var.",
+        "**Başlangıç ekranı:** R-A, LED, Projection ve Tools bölümlerinin bulunduğu bir başlangıç ekranında açılır (Signal, Tools'ta). Yeni sürümler Update düğmesinin yanında görünür; güncellemeden önce R-A projenizi kaydeder ve ardından kaldığınız yerde yeniden açar.",
+        "**Connection:** her kablodan sonra sıradaki RJ45 portu aynı araç ve aynı preset ile zaten seçilidir, böylece çizmeye devam edebilirsiniz; her şeyi istediğiniz zaman değiştirebilirsiniz.",
+        "**3D Stage:** şerit metre kenarların herhangi bir noktasına ve köşelere yapışır, sağ tık kutusunda Reset all vardır ve birden fazla seçili ekranda çalışır; yeni sahne ekranların boyutunda ve onların ortasında gelir."
+      ],
+      "id": [
+        "**Projection:** bagian baru dengan halaman Screen: ukuran layar, jumlah proyektor, overlap dan blend, lensa Panasonic PT-RZ970 dengan jarak proyeksi, kecerahan dan konsumsi daya, serta Export ke PNG, JPEG, PSD atau PDF.",
+        "**Grid dan layar perluasan:** Grid kini ada di Projection, dan layar perluasan punya tampilan Screen baru, dengan proyeksi dan blend-nya secara langsung.",
+        "**Layar awal:** R-A terbuka di layar awal dengan bagian LED, Projection dan Tools (Signal ada di Tools). Versi baru muncul di samping tombol Update; sebelum memperbarui, R-A menyimpan proyek Anda lalu membukanya kembali di tempat Anda tadi.",
+        "**Connection:** setelah setiap kabel, port RJ45 berikutnya sudah terpilih, dengan alat dan preset yang sama, agar Anda bisa terus menggambar; Anda dapat mengubah apa pun kapan saja.",
+        "**3D Stage:** pita ukur menempel ke titik mana pun di tepi dan ke sudut, kotak klik kanan punya Reset all dan berlaku untuk beberapa layar terpilih, dan panggung baru dibuat seukuran layar, di tengahnya."
+      ],
+      "hu": [
+        "**Projection:** új szakasz a Screen oldallal: vászonméret, a projektorok száma, overlap és blendek, a Panasonic PT-RZ970 objektívjei a vetítési távolsággal, a fényerő és az áramfogyasztás, valamint Export PNG, JPEG, PSD vagy PDF formátumba.",
+        "**Grid és kiterjesztett képernyő:** a Grid mostantól a Projectionben van, a kiterjesztett képernyőn pedig ott az új Screen nézet, élőben a vetítéssel és a blendekkel.",
+        "**Kezdőképernyő:** az R-A egy kezdőképernyőn nyílik meg a LED, Projection és Tools szakaszokkal (a Signal a Toolsban van). Az új verziók az Update gomb mellett jelennek meg; frissítés előtt az R-A menti a projektjét, majd ott nyitja meg újra, ahol abbahagyta.",
+        "**Connection:** minden kábel után a következő RJ45 port már ki van választva, ugyanazzal az eszközzel és presettel, így folytathatja a rajzolást; bármikor bármit módosíthat.",
+        "**3D Stage:** a mérőszalag a szélek bármely pontjához és a sarkokhoz tapad, a jobb gombos ablakban van Reset all, és több kijelölt képernyőre is érvényes, az új színpad pedig a képernyők méretében, középen érkezik."
+      ],
+      "zh-Hans": [
+        "**Projection：** 全新分区，含 Screen 页面：屏幕尺寸、投影机数量、overlap 和 blend、Panasonic PT-RZ970 镜头及投射距离、亮度和功耗，还可 Export 为 PNG、JPEG、PSD 或 PDF。",
+        "**Grid 和扩展屏幕：** Grid 现在位于 Projection 中，扩展屏幕新增 Screen 视图，实时显示投影及其 blend。",
+        "**主屏幕：** R-A 打开时显示主屏幕，包含 LED、Projection 和 Tools 三个分区（Signal 在 Tools 中）。新版本显示在 Update 按钮旁边；更新前 R-A 会保存您的项目，之后在您原来的位置重新打开。",
+        "**Connection：** 每画完一条线缆，下一个 RJ45 端口已自动选好，工具和 preset 保持不变，方便您继续绘制；您可以随时更改任何设置。",
+        "**3D Stage：** 卷尺可吸附到边缘上的任意点和角点，右键框提供 Reset all 并可用于多个选中的屏幕，新舞台按屏幕尺寸创建并居中对齐。"
+      ],
+      "zh-Hant": [
+        "**Projection：** 全新區段，含 Screen 頁面：螢幕尺寸、投影機數量、overlap 和 blend、Panasonic PT-RZ970 鏡頭及投射距離、亮度和耗電，還可 Export 為 PNG、JPEG、PSD 或 PDF。",
+        "**Grid 和延伸螢幕：** Grid 現在位於 Projection 中，延伸螢幕新增 Screen 檢視，即時顯示投影及其 blend。",
+        "**主畫面：** R-A 開啟時顯示主畫面，包含 LED、Projection 和 Tools 三個區段（Signal 在 Tools 中）。新版本會顯示在 Update 按鈕旁；更新前 R-A 會儲存您的專案，之後在您原本的位置重新開啟。",
+        "**Connection：** 每畫完一條線材，下一個 RJ45 連接埠已自動選好，工具和 preset 保持不變，方便您繼續繪製；您可以隨時變更任何設定。",
+        "**3D Stage：** 捲尺可吸附到邊緣上的任意點和角落，右鍵方塊提供 Reset all 並可用於多個選取的螢幕，新舞台依螢幕尺寸建立並置中對齊。"
+      ],
+      "ja": [
+        "**Projection：** Screen ページを備えた新しいセクション：スクリーンサイズ、プロジェクター台数、overlap と blend、投写距離付きの Panasonic PT-RZ970 のレンズ、明るさと消費電力、そして PNG・JPEG・PSD・PDF への Export。",
+        "**Grid と拡張スクリーン：** Grid は Projection に移り、拡張スクリーンには投写と blend をリアルタイムで表示する新しい Screen ビューが加わりました。",
+        "**ホーム画面：** R-A は LED・Projection・Tools のセクションがあるホーム画面で開きます（Signal は Tools 内）。新しいバージョンは Update ボタンの横に表示され、更新前に R-A がプロジェクトを保存し、更新後は作業していた場所で開き直します。",
+        "**Connection：** ケーブルを 1 本引くたびに次の RJ45 ポートが同じツールと preset のまま選択済みになるので、そのまま描き続けられます。いつでも自由に変更できます。",
+        "**3D Stage：** メジャーが辺の任意の点と角にスナップし、右クリックのボックスに Reset all が加わって複数選択したスクリーンにも使えます。新しいステージはスクリーンのサイズで、中央に配置されます。"
+      ],
+      "ko": [
+        "**Projection:** Screen 페이지가 있는 새 섹션: 스크린 크기, 프로젝터 수, overlap과 blend, 투사 거리와 함께 Panasonic PT-RZ970 렌즈, 밝기와 소비 전력, 그리고 PNG, JPEG, PSD 또는 PDF로 Export.",
+        "**Grid와 확장 화면:** Grid가 이제 Projection에 있으며, 확장 화면에 투사와 blend를 실시간으로 보여 주는 새 Screen 보기가 추가되었습니다.",
+        "**시작 화면:** R-A가 LED, Projection, Tools 섹션이 있는 시작 화면으로 열립니다(Signal은 Tools에 있음). 새 버전은 Update 버튼 옆에 표시되며, 업데이트 전에 R-A가 프로젝트를 저장하고 작업하던 위치에서 다시 엽니다.",
+        "**Connection:** 케이블을 하나 그릴 때마다 다음 RJ45 포트가 같은 도구와 preset으로 이미 선택되어 있어 계속 그릴 수 있으며, 언제든지 무엇이든 바꿀 수 있습니다.",
+        "**3D Stage:** 줄자가 가장자리의 모든 지점과 모서리에 스냅되고, 오른쪽 클릭 상자에 Reset all이 생겼으며 여러 선택된 스크린에도 적용되고, 새 무대는 스크린 크기로 가운데에 만들어집니다."
+      ],
+      "ar": [
+        "**Projection:** قسم جديد مع صفحة Screen: حجم الشاشة وعدد أجهزة العرض وoverlap وblends وعدسات Panasonic PT-RZ970 مع مسافة الإسقاط والسطوع واستهلاك الكهرباء، مع Export إلى PNG أو JPEG أو PSD أو PDF.",
+        "**Grid والشاشة الممتدة:** أصبحت Grid الآن في Projection، وللشاشة الممتدة عرض Screen جديد يُظهر الإسقاط وblends مباشرةً.",
+        "**الشاشة الرئيسية:** يفتح R-A على شاشة رئيسية فيها أقسام LED وProjection وTools (Signal موجود في Tools). تظهر الإصدارات الجديدة بجانب زر Update، وقبل التحديث يحفظ R-A مشروعك ثم يعيد فتحه حيث كنت.",
+        "**Connection:** بعد كل كابل يكون منفذ RJ45 التالي مختارًا مسبقًا بنفس الأداة ونفس preset، لتواصل الرسم؛ ويمكنك تغيير أي شيء في أي وقت.",
+        "**3D Stage:** يلتصق شريط القياس بأي نقطة على الحواف وبالزوايا، ومربع النقر بالزر الأيمن فيه Reset all ويعمل على عدة شاشات محددة، والمسرح الجديد يأتي بحجم الشاشات وفي وسطها."
+      ],
+      "th": [
+        "**Projection:** ส่วนใหม่พร้อมหน้า Screen: ขนาดจอ จำนวนโปรเจกเตอร์ overlap และ blend เลนส์ของ Panasonic PT-RZ970 พร้อมระยะฉาย ความสว่างและการใช้ไฟฟ้า รวมถึง Export เป็น PNG, JPEG, PSD หรือ PDF",
+        "**Grid และหน้าจอต่อขยาย:** ตอนนี้ Grid อยู่ใน Projection และหน้าจอต่อขยายมีมุมมอง Screen ใหม่ ที่แสดงภาพฉายและ blend แบบสด",
+        "**หน้าจอหลัก:** R-A เปิดที่หน้าจอหลักซึ่งมีส่วน LED, Projection และ Tools (Signal อยู่ใน Tools) เวอร์ชันใหม่จะแสดงข้างปุ่ม Update และก่อนอัปเดต R-A จะบันทึกโปรเจกต์ของคุณ แล้วเปิดกลับมาตรงที่คุณทำงานอยู่",
+        "**Connection:** หลังสายแต่ละเส้น พอร์ต RJ45 ถัดไปจะถูกเลือกไว้แล้วด้วยเครื่องมือและ preset เดิม เพื่อให้วาดต่อได้ทันที และเปลี่ยนอะไรก็ได้ทุกเมื่อ",
+        "**3D Stage:** ตลับเมตรยึดติดกับจุดใดก็ได้บนขอบและที่มุม กล่องคลิกขวามี Reset all และใช้กับหลายจอที่เลือกได้ และเวทีใหม่จะมีขนาดเท่าจอและอยู่ตรงกลาง"
+      ],
+      "hi": [
+        "**Projection:** Screen पेज वाला नया सेक्शन: स्क्रीन का आकार, प्रोजेक्टरों की संख्या, overlap और blends, थ्रो डिस्टेंस के साथ Panasonic PT-RZ970 के लेंस, ब्राइटनेस और बिजली की खपत, और PNG, JPEG, PSD या PDF में Export।",
+        "**Grid और एक्सटेंडेड स्क्रीन:** Grid अब Projection में है, और एक्सटेंडेड स्क्रीन में नया Screen व्यू है, जिसमें प्रोजेक्शन और उसके blends लाइव दिखते हैं।",
+        "**होम स्क्रीन:** R-A एक होम स्क्रीन पर खुलता है जिसमें LED, Projection और Tools सेक्शन हैं (Signal, Tools में है)। नए वर्ज़न Update बटन के पास दिखते हैं; अपडेट से पहले R-A आपका प्रोजेक्ट सेव करता है और फिर उसे वहीं खोलता है जहाँ आप थे।",
+        "**Connection:** हर केबल के बाद अगला RJ45 पोर्ट उसी टूल और उसी preset के साथ पहले से चुना रहता है, ताकि आप ड्रॉ करते रहें; आप कभी भी कुछ भी बदल सकते हैं।",
+        "**3D Stage:** मापने वाला टेप किनारों के किसी भी बिंदु और कोनों पर चिपक जाता है, राइट-क्लिक बॉक्स में Reset all है और यह कई चुनी गई स्क्रीन पर काम करता है, और नया स्टेज स्क्रीनों के आकार का, उनके बीच में आता है।"
+      ],
+      "vi": [
+        "**Projection:** mục mới với trang Screen: kích thước màn chiếu, số máy chiếu, overlap và blend, các ống kính của Panasonic PT-RZ970 với khoảng cách chiếu, độ sáng và điện năng tiêu thụ, cùng Export sang PNG, JPEG, PSD hoặc PDF.",
+        "**Grid và màn hình mở rộng:** Grid nay nằm trong Projection, và màn hình mở rộng có chế độ xem Screen mới, hiển thị trực tiếp hình chiếu và các blend.",
+        "**Màn hình chính:** R-A mở ra ở màn hình chính với các mục LED, Projection và Tools (Signal nằm trong Tools). Phiên bản mới hiện cạnh nút Update; trước khi cập nhật, R-A lưu dự án của bạn rồi mở lại đúng chỗ bạn đang làm.",
+        "**Connection:** sau mỗi cáp, cổng RJ45 tiếp theo đã được chọn sẵn, với cùng công cụ và cùng preset, để bạn vẽ tiếp; bạn có thể thay đổi mọi thứ bất cứ lúc nào.",
+        "**3D Stage:** thước dây bám vào bất kỳ điểm nào trên cạnh và vào các góc, hộp nhấp chuột phải có Reset all và dùng được cho nhiều màn hình đã chọn, còn sân khấu mới có kích thước bằng các màn hình, nằm giữa chúng."
+      ],
+      "bn": [
+        "**Projection:** Screen পেজসহ নতুন সেকশন: স্ক্রিনের আকার, প্রজেক্টরের সংখ্যা, overlap ও blend, থ্রো দূরত্বসহ Panasonic PT-RZ970-এর লেন্স, উজ্জ্বলতা ও বিদ্যুৎ খরচ, আর PNG, JPEG, PSD বা PDF-এ Export।",
+        "**Grid ও এক্সটেন্ডেড স্ক্রিন:** Grid এখন Projection-এ, আর এক্সটেন্ডেড স্ক্রিনে নতুন Screen ভিউ আছে, যেখানে প্রজেকশন ও তার blend লাইভ দেখা যায়।",
+        "**হোম স্ক্রিন:** R-A একটি হোম স্ক্রিনে খোলে, যেখানে LED, Projection ও Tools সেকশন আছে (Signal আছে Tools-এ)। নতুন ভার্সন Update বোতামের পাশে দেখা যায়; আপডেটের আগে R-A আপনার প্রজেক্ট সেভ করে এবং পরে আপনি যেখানে ছিলেন সেখানেই আবার খোলে।",
+        "**Connection:** প্রতিটি কেবলের পরে পরের RJ45 পোর্ট একই টুল ও একই preset সহ আগে থেকেই বাছাই করা থাকে, যাতে আপনি আঁকতে থাকতে পারেন; যেকোনো সময় যেকোনো কিছু বদলাতে পারেন।",
+        "**3D Stage:** মাপার ফিতা কিনারার যেকোনো বিন্দুতে ও কোণে আটকে যায়, রাইট-ক্লিক বক্সে Reset all আছে এবং একাধিক বাছাই করা স্ক্রিনে কাজ করে, আর নতুন স্টেজ স্ক্রিনগুলোর মাপে, তাদের মাঝখানে আসে।"
+      ],
+      "ms": [
+        "**Projection:** bahagian baharu dengan halaman Screen: saiz skrin, bilangan projektor, overlap dan blend, kanta Panasonic PT-RZ970 dengan jarak unjuran, kecerahan dan penggunaan kuasa, serta Export ke PNG, JPEG, PSD atau PDF.",
+        "**Grid dan skrin lanjutan:** Grid kini berada dalam Projection, dan skrin lanjutan mempunyai paparan Screen baharu, dengan unjuran dan blend secara langsung.",
+        "**Skrin utama:** R-A dibuka pada skrin utama dengan bahagian LED, Projection dan Tools (Signal berada dalam Tools). Versi baharu muncul di sebelah butang Update; sebelum mengemas kini, R-A menyimpan projek anda dan kemudian membukanya semula di tempat anda berada.",
+        "**Connection:** selepas setiap kabel, port RJ45 seterusnya sudah dipilih, dengan alat dan preset yang sama, supaya anda boleh terus melukis; anda boleh menukar apa-apa sahaja pada bila-bila masa.",
+        "**3D Stage:** pita pengukur melekat pada mana-mana titik di tepi dan pada sudut, kotak klik kanan mempunyai Reset all dan berfungsi untuk beberapa skrin yang dipilih, dan pentas baharu dibuat sebesar skrin, di tengah-tengahnya."
+      ],
+      "sv": [
+        "**Projection:** ny sektion med sidan Screen: skärmstorlek, antal projektorer, overlap och blends, objektiven för Panasonic PT-RZ970 med projektionsavståndet, ljusstyrkan och elförbrukningen, samt Export till PNG, JPEG, PSD eller PDF.",
+        "**Grid och utökad skärm:** Grid finns nu i Projection, och den utökade skärmen har den nya vyn Screen, med projektionen och dess blends live.",
+        "**Startskärm:** R-A öppnas på en startskärm med sektionerna LED, Projection och Tools (Signal finns i Tools). Nya versioner visas bredvid knappen Update; före uppdateringen sparar R-A ditt projekt och öppnar det sedan igen där du var.",
+        "**Connection:** efter varje kabel är nästa RJ45-port redan vald, med samma verktyg och samma preset, så att du kan fortsätta rita; du kan ändra vad som helst när som helst.",
+        "**3D Stage:** måttbandet fäster vid valfri punkt på kanterna och vid hörnen, högerklicksrutan har Reset all och fungerar för flera markerade skärmar, och en ny scen får skärmarnas storlek, centrerad mot dem."
+      ],
+      "ur": [
+        "**Projection:** Screen صفحے کے ساتھ نیا سیکشن: اسکرین کا سائز، پروجیکٹرز کی تعداد، overlap اور blends، تھرو فاصلے کے ساتھ Panasonic PT-RZ970 کے لینز، روشنی اور بجلی کی کھپت، اور PNG، JPEG، PSD یا PDF میں Export۔",
+        "**Grid اور ایکسٹینڈڈ اسکرین:** Grid اب Projection میں ہے، اور ایکسٹینڈڈ اسکرین میں نیا Screen ویو ہے، جس میں پروجیکشن اور اس کے blends براہِ راست نظر آتے ہیں۔",
+        "**ہوم اسکرین:** R-A ایک ہوم اسکرین پر کھلتا ہے جس میں LED، Projection اور Tools سیکشن ہیں (Signal، Tools میں ہے)۔ نئے ورژن Update بٹن کے ساتھ نظر آتے ہیں؛ اپ ڈیٹ سے پہلے R-A آپ کا پروجیکٹ محفوظ کرتا ہے اور پھر اسے وہیں کھولتا ہے جہاں آپ تھے۔",
+        "**Connection:** ہر کیبل کے بعد اگلا RJ45 پورٹ اسی ٹول اور اسی preset کے ساتھ پہلے سے منتخب ہوتا ہے، تاکہ آپ ڈرا کرتے رہیں؛ آپ کسی بھی وقت کچھ بھی بدل سکتے ہیں۔",
+        "**3D Stage:** ناپنے والا فیتہ کناروں کے کسی بھی نقطے اور کونوں سے چپک جاتا ہے، رائٹ کلک باکس میں Reset all ہے اور یہ کئی منتخب اسکرینوں پر کام کرتا ہے، اور نیا اسٹیج اسکرینوں کے سائز کا، ان کے بیچ میں آتا ہے۔"
+      ],
+      "sw": [
+        "**Projection:** sehemu mpya yenye ukurasa wa Screen: ukubwa wa skrini, idadi ya projekta, overlap na blend, lenzi za Panasonic PT-RZ970 pamoja na umbali wa kuonyeshea, mwangaza na matumizi ya umeme, na Export kwenda PNG, JPEG, PSD au PDF.",
+        "**Grid na skrini ya ziada:** Grid sasa iko kwenye Projection, na skrini ya ziada ina mwonekano mpya wa Screen, unaoonyesha picha ya projekta na blend zake moja kwa moja.",
+        "**Skrini ya mwanzo:** R-A hufunguka kwenye skrini ya mwanzo yenye sehemu za LED, Projection na Tools (Signal iko kwenye Tools). Matoleo mapya huonekana kando ya kitufe cha Update; kabla ya kusasisha, R-A huhifadhi mradi wako kisha huufungua tena pale ulipokuwa.",
+        "**Connection:** baada ya kila kebo, mlango unaofuata wa RJ45 tayari umechaguliwa, kwa zana ile ile na preset ile ile, ili uendelee kuchora; unaweza kubadilisha chochote wakati wowote.",
+        "**3D Stage:** utepe wa kupimia hunasa kwenye sehemu yoyote ya kingo na kwenye pembe, kisanduku cha kubofya kulia kina Reset all na hufanya kazi kwa skrini kadhaa zilizochaguliwa, na jukwaa jipya huja kwa ukubwa wa skrini, katikati yake."
+      ],
+      "gn": [
+        "**Projection:** sección pyahu Screen kuatiarogue ndive: pantalla tuichakue, mboy proyector, overlap ha blend, Panasonic PT-RZ970 lente-kuéra distancia de proyección ndive, tesape ha electricidad ojepurúva, ha Export PNG, JPEG, PSD térã PDF-pe.",
+        "**Grid ha pantalla jepysokue:** Grid ko'ág̃a oĩ Projection-pe, ha pantalla jepysokue oguereko Screen jehecha pyahu, ohechaukáva proyección ha blend-kuéra ko'ág̃aite.",
+        "**Pantalla ñepyrũ:** R-A ojepe'a peteĩ pantalla ñepyrũme LED, Projection ha Tools sección-kuéra ndive (Signal oĩ Tools-pe). Versión pyahu-kuéra ojehechauka botón Update ykére; oñembopyahu mboyve, R-A oñongatu nde proyecto ha upéi ombojepe'a jey eiméhape.",
+        "**Connection:** cable ha cable rire, puerto RJ45 oúva oñeporavóma, herramienta ha preset peteĩchaguáva ndive, rehai hag̃ua tapiaite; ikatu remoambue opa mba'e araka'eve.",
+        "**3D Stage:** cinta métrica ojejoko oimeraẽ punto ijembe'ýpe ha esquina-kuérape, caja botón akatúa oguereko Reset all ha ojepuru heta pantalla oñeporavóvape, ha escenario pyahu ou pantalla-kuéra tuichakuépe, imbytépe."
+      ],
+      "he": [
+        "**Projection:** מקטע חדש עם הדף Screen: גודל המסך, מספר המקרנים, overlap ו-blends, העדשות של Panasonic PT-RZ970 עם מרחק ההקרנה, הבהירות וצריכת החשמל, ו-Export ל-PNG, JPEG, PSD או PDF.",
+        "**Grid ומסך מורחב:** ה-Grid נמצא עכשיו ב-Projection, ולמסך המורחב יש תצוגת Screen חדשה, עם ההקרנה וה-blends שלה בזמן אמת.",
+        "**מסך הבית:** R-A נפתח במסך בית עם המקטעים LED, Projection ו-Tools (Signal נמצא ב-Tools). גרסאות חדשות מופיעות ליד הכפתור Update, ולפני העדכון R-A שומר את הפרויקט שלכם ואחר כך פותח אותו שוב היכן שהייתם.",
+        "**Connection:** אחרי כל כבל, יציאת ה-RJ45 הבאה כבר נבחרת, עם אותו כלי ואותו preset, כדי שתמשיכו לצייר; אפשר לשנות הכול בכל רגע.",
+        "**3D Stage:** סרט המדידה נצמד לכל נקודה בקצוות ולפינות, בתיבת הלחיצה הימנית יש Reset all והיא פועלת על כמה מסכים נבחרים, ובמה חדשה מגיעה בגודל המסכים, במרכזם."
+      ],
+      "lv": [
+        "**Projection:** jauna sadaļa ar lapu Screen: ekrāna izmērs, projektoru skaits, overlap un blends, Panasonic PT-RZ970 objektīvi ar projicēšanas attālumu, spilgtums un elektroenerģijas patēriņš, kā arī Export uz PNG, JPEG, PSD vai PDF.",
+        "**Grid un paplašinātais ekrāns:** Grid tagad ir Projection, un paplašinātajam ekrānam ir jaunais skats Screen ar projekciju un tās blends tiešraidē.",
+        "**Sākuma ekrāns:** R-A atveras sākuma ekrānā ar sadaļām LED, Projection un Tools (Signal ir sadaļā Tools). Jaunas versijas parādās blakus pogai Update; pirms atjaunināšanas R-A saglabā jūsu projektu un pēc tam to atkal atver tur, kur jūs bijāt.",
+        "**Connection:** pēc katra kabeļa nākamais RJ45 ports jau ir izvēlēts ar to pašu rīku un to pašu preset, lai jūs varētu turpināt zīmēt; jebko var mainīt jebkurā brīdī.",
+        "**3D Stage:** mērlente pielīp jebkuram malu punktam un stūriem, labā klikšķa lodziņā ir Reset all, un tas darbojas vairākiem atlasītiem ekrāniem, bet jauna skatuve tiek izveidota ekrānu izmērā, to vidū."
+      ],
+      "fa": [
+        "**Projection:** بخش جدید با صفحهٔ Screen: اندازهٔ پرده، تعداد پروژکتورها، overlap و blendها، لنزهای Panasonic PT-RZ970 با فاصلهٔ پرتاب، روشنایی و مصرف برق، و Export به PNG، JPEG، PSD یا PDF.",
+        "**Grid و صفحهٔ گسترش‌یافته:** Grid اکنون در Projection است و صفحهٔ گسترش‌یافته نمای جدید Screen را دارد که پروژکشن و blendهای آن را زنده نشان می‌دهد.",
+        "**صفحهٔ خانه:** R-A در یک صفحهٔ خانه با بخش‌های LED، Projection و Tools باز می‌شود (Signal در Tools است). نسخه‌های جدید کنار دکمهٔ Update نمایش داده می‌شوند و پیش از به‌روزرسانی، R-A پروژهٔ شما را ذخیره می‌کند و سپس همان‌جا که بودید دوباره بازش می‌کند.",
+        "**Connection:** پس از هر کابل، پورت RJ45 بعدی با همان ابزار و همان preset از پیش انتخاب شده است تا به رسم ادامه دهید؛ هر چیزی را هر زمان می‌توانید تغییر دهید.",
+        "**3D Stage:** متر نواری به هر نقطه از لبه‌ها و به گوشه‌ها می‌چسبد، کادر کلیک راست Reset all دارد و برای چند صفحهٔ انتخاب‌شده هم کار می‌کند، و صحنهٔ جدید به اندازهٔ صفحه‌ها و در وسط آن‌ها ساخته می‌شود."
+      ],
+      "pl": [
+        "**Projection:** nowa sekcja ze stroną Screen: rozmiar ekranu, liczba projektorów, overlap i blendy, obiektywy Panasonic PT-RZ970 z odległością projekcji, jasność i pobór mocy, a także Export do PNG, JPEG, PSD lub PDF.",
+        "**Grid i ekran rozszerzony:** Grid jest teraz w Projection, a ekran rozszerzony ma nowy widok Screen z projekcją i jej blendami na żywo.",
+        "**Ekran startowy:** R-A otwiera się na ekranie startowym z sekcjami LED, Projection i Tools (Signal jest w Tools). Nowe wersje pojawiają się obok przycisku Update; przed aktualizacją R-A zapisuje projekt, a potem otwiera go ponownie tam, gdzie był otwarty.",
+        "**Connection:** po każdym kablu następny port RJ45 jest już wybrany, z tym samym narzędziem i tym samym presetem, aby można było dalej rysować; wszystko można zmienić w dowolnej chwili.",
+        "**3D Stage:** taśma miernicza przyciąga się do dowolnego punktu krawędzi i do narożników, okno prawego kliknięcia ma Reset all i działa dla kilku zaznaczonych ekranów, a nowa scena ma rozmiar ekranów i jest wyśrodkowana względem nich."
+      ],
+      "uk": [
+        "**Projection:** новий розділ зі сторінкою Screen: розмір екрана, кількість проєкторів, overlap і blends, об'єктиви Panasonic PT-RZ970 з проєкційною відстанню, яскравість і споживання електроенергії, а також Export у PNG, JPEG, PSD або PDF.",
+        "**Grid і розширений екран:** Grid тепер у Projection, а розширений екран має новий вигляд Screen із проєкцією та її blends наживо.",
+        "**Початковий екран:** R-A відкривається на початковому екрані з розділами LED, Projection і Tools (Signal — у Tools). Нові версії з'являються поруч із кнопкою Update; перед оновленням R-A зберігає ваш проєкт, а потім знову відкриває його там, де ви були.",
+        "**Connection:** після кожного кабелю наступний порт RJ45 уже вибрано, з тим самим інструментом і тим самим preset, щоб ви могли малювати далі; будь-що можна змінити будь-коли.",
+        "**3D Stage:** рулетка прилипає до будь-якої точки країв і до кутів, вікно правого клацання має Reset all і працює для кількох вибраних екранів, а нова сцена створюється за розміром екранів, по центру відносно них."
+      ],
+      "ca": [
+        "**Projection:** secció nova amb la pàgina Screen: mida de la pantalla, nombre de projectors, overlap i blends, les òptiques del Panasonic PT-RZ970 amb la distància de projecció, la brillantor i el consum elèctric, i Export a PNG, JPEG, PSD o PDF.",
+        "**Grid i pantalla estesa:** la Grid ara és a la Projection, i la pantalla estesa té la vista nova Screen, amb la projecció i els seus blends en directe.",
+        "**Pantalla d'inici:** R-A s'obre en una pantalla d'inici amb les seccions LED, Projection i Tools (Signal és a Tools). Les versions noves apareixen al costat del botó Update i, abans d'actualitzar, R-A desa el vostre projecte i després el torna a obrir on éreu.",
+        "**Connection:** després de cada cable, el port RJ45 següent ja queda triat, amb la mateixa eina i el mateix preset, per continuar dibuixant; podeu canviar-ho tot en qualsevol moment.",
+        "**3D Stage:** la cinta mètrica s'enganxa a qualsevol punt de les vores i a les cantonades, la caixa del clic dret té Reset all i serveix per a diverses pantalles seleccionades, i l'escenari nou arriba amb la mida de les pantalles, centrat respecte a elles."
+      ],
+      "cs": [
+        "**Projection:** nová sekce se stránkou Screen: velikost plátna, počet projektorů, overlap a blendy, objektivy Panasonic PT-RZ970 s projekční vzdáleností, jas a spotřeba elektřiny a také Export do PNG, JPEG, PSD nebo PDF.",
+        "**Grid a rozšířená obrazovka:** Grid je nyní v Projection a rozšířená obrazovka má nové zobrazení Screen s projekcí a jejími blendy živě.",
+        "**Úvodní obrazovka:** R-A se otevře na úvodní obrazovce se sekcemi LED, Projection a Tools (Signal je v Tools). Nové verze se zobrazují vedle tlačítka Update; před aktualizací R-A uloží váš projekt a potom ho znovu otevře tam, kde jste byli.",
+        "**Connection:** po každém kabelu je další port RJ45 už vybraný, se stejným nástrojem a stejným presetem, abyste mohli dál kreslit; cokoli můžete kdykoli změnit.",
+        "**3D Stage:** svinovací metr se přichytí k libovolnému bodu hran i k rohům, okno pravého kliknutí má Reset all a funguje pro více vybraných obrazovek a nové pódium má velikost obrazovek a je uprostřed nich."
+      ],
+      "fi": [
+        "**Projection:** uusi osio, jossa on Screen-sivu: kankaan koko, projektorien määrä, overlap ja blendit, Panasonic PT-RZ970:n objektiivit heittoetäisyyksineen, kirkkaus ja sähkönkulutus sekä Export PNG-, JPEG-, PSD- tai PDF-muotoon.",
+        "**Grid ja laajennettu näyttö:** Grid on nyt Projectionissa, ja laajennetulla näytöllä on uusi Screen-näkymä, jossa projektio ja sen blendit näkyvät reaaliajassa.",
+        "**Aloitusnäyttö:** R-A avautuu aloitusnäyttöön, jossa ovat osiot LED, Projection ja Tools (Signal on Toolsissa). Uudet versiot näkyvät Update-painikkeen vieressä; ennen päivitystä R-A tallentaa projektisi ja avaa sen sitten uudelleen siihen kohtaan, jossa olit.",
+        "**Connection:** jokaisen kaapelin jälkeen seuraava RJ45-portti on jo valittuna samalla työkalulla ja samalla presetillä, joten voit jatkaa piirtämistä; voit muuttaa mitä tahansa milloin tahansa.",
+        "**3D Stage:** mittanauha tarttuu mihin tahansa reunojen kohtaan ja kulmiin, oikean napsautuksen ruudussa on Reset all ja se toimii useille valituille näytöille, ja uusi lava tulee näyttöjen kokoisena niiden keskelle."
+      ],
+      "el": [
+        "**Projection:** νέα ενότητα με τη σελίδα Screen: μέγεθος οθόνης, αριθμός προβολέων, overlap και blends, οι φακοί του Panasonic PT-RZ970 με την απόσταση προβολής, η φωτεινότητα και η κατανάλωση ρεύματος, καθώς και Export σε PNG, JPEG, PSD ή PDF.",
+        "**Grid και εκτεταμένη οθόνη:** το Grid βρίσκεται πλέον στο Projection, και η εκτεταμένη οθόνη έχει τη νέα προβολή Screen, με την προβολή και τα blends της ζωντανά.",
+        "**Αρχική οθόνη:** το R-A ανοίγει σε μια αρχική οθόνη με τις ενότητες LED, Projection και Tools (το Signal είναι στο Tools). Οι νέες εκδόσεις εμφανίζονται δίπλα στο κουμπί Update· πριν από την ενημέρωση, το R-A αποθηκεύει το έργο σας και μετά το ανοίγει ξανά εκεί που ήσασταν.",
+        "**Connection:** μετά από κάθε καλώδιο, η επόμενη θύρα RJ45 είναι ήδη επιλεγμένη, με το ίδιο εργαλείο και το ίδιο preset, για να συνεχίσετε να σχεδιάζετε· μπορείτε να αλλάξετε οτιδήποτε οποιαδήποτε στιγμή.",
+        "**3D Stage:** η μετροταινία κουμπώνει σε οποιοδήποτε σημείο των άκρων και στις γωνίες, το πλαίσιο του δεξιού κλικ έχει Reset all και λειτουργεί για πολλές επιλεγμένες οθόνες, και η νέα σκηνή έρχεται στο μέγεθος των οθονών, στο κέντρο τους."
+      ],
+      "ha": [
+        "**Projection:** sabon sashe mai shafin Screen: girman allo, yawan na'urorin majigi, overlap da blend, ruwan tabaran Panasonic PT-RZ970 tare da nisan haskawa, haske da amfani da wutar lantarki, da kuma Export zuwa PNG, JPEG, PSD ko PDF.",
+        "**Grid da allo mai faɗaɗawa:** Grid yanzu yana cikin Projection, kuma allo mai faɗaɗawa yana da sabon kallon Screen, wanda ke nuna hoton majigi da blend ɗinsa kai tsaye.",
+        "**Allon farko:** R-A yana buɗewa a allon farko mai sassan LED, Projection da Tools (Signal yana cikin Tools). Sababbin sigogi suna bayyana kusa da maɓallin Update; kafin sabuntawa, R-A yana adana aikinka sannan ya sake buɗe shi inda kake.",
+        "**Connection:** bayan kowane kebul, tashar RJ45 ta gaba an riga an zaɓe ta, da kayan aiki ɗaya da preset ɗaya, don ka ci gaba da zana; za ka iya canza komai a kowane lokaci.",
+        "**3D Stage:** tef ɗin aunawa yana manne wa kowane wuri a gefuna da kuma kusurwoyi, akwatin danna dama yana da Reset all kuma yana aiki a kan allunan da aka zaɓa da yawa, kuma sabon dandali yana zuwa da girman allunan, a tsakiyarsu."
+      ],
+      "ro": [
+        "**Projection:** secțiune nouă cu pagina Screen: dimensiunea ecranului, numărul de proiectoare, overlap și blend-uri, obiectivele Panasonic PT-RZ970 cu distanța de proiecție, luminozitatea și consumul electric, plus Export în PNG, JPEG, PSD sau PDF.",
+        "**Grid și ecranul extins:** Grid este acum în Projection, iar ecranul extins are noua vedere Screen, cu proiecția și blend-urile ei în direct.",
+        "**Ecranul de start:** R-A se deschide pe un ecran de start cu secțiunile LED, Projection și Tools (Signal este în Tools). Versiunile noi apar lângă butonul Update; înainte de actualizare, R-A salvează proiectul și apoi îl redeschide acolo unde erați.",
+        "**Connection:** după fiecare cablu, următorul port RJ45 este deja ales, cu aceeași unealtă și același preset, ca să continuați desenul; puteți schimba orice oricând.",
+        "**3D Stage:** ruleta se lipește de orice punct al marginilor și de colțuri, caseta clicului dreapta are Reset all și funcționează pentru mai multe ecrane selectate, iar scena nouă vine de mărimea ecranelor, centrată pe ele."
+      ],
+      "yo": [
+        "**Projection:** abala tuntun pẹ̀lú ojú-ìwé Screen: ìwọ̀n ìbòjú, iye àwọn projector, overlap àti blend, àwọn lẹ́ńsì Panasonic PT-RZ970 pẹ̀lú jíjìnnà ìtànṣán, ìmọ́lẹ̀ àti lílo iná mànàmáná, àti Export sí PNG, JPEG, PSD tàbí PDF.",
+        "**Grid àti ìbòjú tí a fà gùn:** Grid ti wà nínú Projection báyìí, ìbòjú tí a fà gùn sì ní ìwò Screen tuntun, tí ó ń fi àwòrán projector àti àwọn blend rẹ̀ hàn ní tààrà.",
+        "**Ojú ìbẹ̀rẹ̀:** R-A ń ṣí sí ojú ìbẹ̀rẹ̀ tí ó ní àwọn abala LED, Projection àti Tools (Signal wà nínú Tools). Àwọn ẹ̀yà tuntun ń hàn lẹ́gbẹ̀ẹ́ bọ́tìnnì Update; kí ó tó ṣe ìmúdójúìwọ̀n, R-A ń fi iṣẹ́ rẹ pamọ́, lẹ́yìn náà ó tún ṣí i níbi tí o wà.",
+        "**Connection:** lẹ́yìn okùn kọ̀ọ̀kan, ibùdó RJ45 tí ó tẹ̀lé e ti wà ní yíyàn tẹ́lẹ̀, pẹ̀lú irinṣẹ́ kan náà àti preset kan náà, kí o lè máa yà á lọ; o lè yí ohunkóhun padà nígbàkigbà.",
+        "**3D Stage:** téèpù ìwọ̀n ń lẹ̀ mọ́ ibikíbi lórí àwọn etí àti mọ́ àwọn igun, àpótí títẹ̀ ọ̀tún ní Reset all ó sì ń ṣiṣẹ́ fún ọ̀pọ̀ ìbòjú tí a yàn, pèpéle tuntun sì ń wá ní ìwọ̀n àwọn ìbòjú, ní àárín wọn."
+      ],
+      "zu": [
+        "**Projection:** isigaba esisha esinekhasi le-Screen: usayizi wesikrini, inani lama-projector, i-overlap nama-blend, amalensi e-Panasonic PT-RZ970 nebanga lokuphonsa, ukukhanya nokusetshenziswa kukagesi, kanye ne-Export ku-PNG, JPEG, PSD noma PDF.",
+        "**I-Grid nesikrini esinwetshiwe:** i-Grid manje iku-Projection, futhi isikrini esinwetshiwe sinokubuka okusha kwe-Screen, okubonisa isithombe esiphonswayo nama-blend aso bukhoma.",
+        "**Isikrini sokuqala:** i-R-A ivuleka esikrinini sokuqala esinezigaba ze-LED, Projection ne-Tools (i-Signal iku-Tools). Izinguqulo ezintsha zivela eduze kwenkinobho ethi Update; ngaphambi kokubuyekeza, i-R-A ilondoloza iphrojekthi yakho bese iyivula futhi lapho ubukhona.",
+        "**Connection:** ngemuva kwekhebula ngalinye, i-port ye-RJ45 elandelayo isivele ikhethiwe, ngethuluzi elifanayo ne-preset efanayo, ukuze uqhubeke udweba; ungashintsha noma yini nganoma yisiphi isikhathi.",
+        "**3D Stage:** itheyiphu yokulinganisa inamathela kunoma iliphi iphuzu lemiphetho nasemakhoneni, ibhokisi lokuchofoza kwesokudla line-Reset all futhi lisebenza ezikrinini eziningi ezikhethiwe, futhi isiteji esisha siza ngosayizi wezikrini, phakathi kwazo."
+      ],
+      "fil": [
+        "**Projection:** bagong seksiyon na may pahinang Screen: laki ng screen, bilang ng mga projector, overlap at mga blend, ang mga lens ng Panasonic PT-RZ970 kasama ang throw distance, ang liwanag at ang konsumo ng kuryente, at Export sa PNG, JPEG, PSD o PDF.",
+        "**Grid at extended screen:** nasa Projection na ang Grid, at may bagong Screen view ang extended screen, na ipinapakita nang live ang projection at ang mga blend nito.",
+        "**Home screen:** nagbubukas ang R-A sa isang home screen na may mga seksiyong LED, Projection at Tools (nasa Tools ang Signal). Lumalabas ang mga bagong bersyon sa tabi ng button na Update; bago mag-update, sine-save ng R-A ang iyong proyekto at saka ito binubuksan muli kung saan ka naroon.",
+        "**Connection:** pagkatapos ng bawat cable, nakapili na ang susunod na RJ45 port, gamit ang parehong tool at parehong preset, para tuloy-tuloy kang makaguhit; mababago mo ang kahit ano anumang oras.",
+        "**3D Stage:** kumakapit ang tape measure sa anumang punto ng mga gilid at sa mga sulok, may Reset all ang kahon ng right-click at gumagana ito sa ilang napiling screen, at ang bagong stage ay kasinlaki ng mga screen at nasa gitna nila."
+      ],
+      "ta": [
+        "**Projection:** Screen பக்கத்துடன் புதிய பிரிவு: திரையின் அளவு, ப்ரொஜெக்டர்களின் எண்ணிக்கை, overlap மற்றும் blend, த்ரோ தூரத்துடன் Panasonic PT-RZ970 லென்ஸ்கள், ஒளிர்வு மற்றும் மின் நுகர்வு, மேலும் PNG, JPEG, PSD அல்லது PDF ஆக Export.",
+        "**Grid மற்றும் நீட்டிக்கப்பட்ட திரை:** Grid இப்போது Projection இல் உள்ளது; நீட்டிக்கப்பட்ட திரையில் ப்ரொஜெக்ஷனையும் அதன் blend களையும் நேரலையாகக் காட்டும் புதிய Screen காட்சி உள்ளது.",
+        "**முகப்புத் திரை:** R-A, LED, Projection, Tools பிரிவுகளைக் கொண்ட முகப்புத் திரையில் திறக்கும் (Signal, Tools இல் உள்ளது). புதிய பதிப்புகள் Update பொத்தானுக்கு அருகில் தோன்றும்; புதுப்பிப்பதற்கு முன் R-A உங்கள் திட்டத்தைச் சேமித்து, பின்னர் நீங்கள் இருந்த இடத்திலேயே மீண்டும் திறக்கும்.",
+        "**Connection:** ஒவ்வொரு கேபிளுக்குப் பிறகும் அடுத்த RJ45 போர்ட் அதே கருவி மற்றும் அதே preset உடன் ஏற்கனவே தேர்ந்தெடுக்கப்பட்டிருக்கும், எனவே நீங்கள் தொடர்ந்து வரையலாம்; எதையும் எப்போது வேண்டுமானாலும் மாற்றலாம்.",
+        "**3D Stage:** அளவு நாடா விளிம்புகளின் எந்தப் புள்ளியிலும் மூலைகளிலும் ஒட்டிக்கொள்ளும்; வலது-கிளிக் பெட்டியில் Reset all உள்ளது, அது தேர்ந்தெடுத்த பல திரைகளுக்கும் வேலை செய்யும்; புதிய மேடை திரைகளின் அளவில், அவற்றின் நடுவில் வரும்."
+      ],
+      "te": [
+        "**Projection:** Screen పేజీతో కొత్త విభాగం: స్క్రీన్ పరిమాణం, ప్రొజెక్టర్ల సంఖ్య, overlap మరియు blend, త్రో దూరంతో Panasonic PT-RZ970 లెన్సులు, ప్రకాశం మరియు విద్యుత్ వినియోగం, అలాగే PNG, JPEG, PSD లేదా PDF కి Export.",
+        "**Grid మరియు విస్తరించిన స్క్రీన్:** Grid ఇప్పుడు Projection లో ఉంది, విస్తరించిన స్క్రీన్‌లో ప్రొజెక్షన్ మరియు దాని blend లను ప్రత్యక్షంగా చూపే కొత్త Screen వీక్షణ ఉంది.",
+        "**హోమ్ స్క్రీన్:** R-A, LED, Projection మరియు Tools విభాగాలు ఉన్న హోమ్ స్క్రీన్‌లో తెరుచుకుంటుంది (Signal, Tools లో ఉంది). కొత్త వెర్షన్లు Update బటన్ పక్కన కనిపిస్తాయి; అప్‌డేట్ చేసే ముందు R-A మీ ప్రాజెక్ట్‌ను సేవ్ చేసి, ఆ తర్వాత మీరు ఉన్న చోటే మళ్లీ తెరుస్తుంది.",
+        "**Connection:** ప్రతి కేబుల్ తర్వాత తదుపరి RJ45 పోర్ట్ అదే సాధనం మరియు అదే preset తో ఇప్పటికే ఎంచుకోబడి ఉంటుంది, కాబట్టి మీరు గీయడం కొనసాగించవచ్చు; ఎప్పుడైనా ఏదైనా మార్చవచ్చు.",
+        "**3D Stage:** కొలత టేప్ అంచుల ఏ బిందువుకైనా మరియు మూలలకు అతుక్కుంటుంది, రైట్-క్లిక్ పెట్టెలో Reset all ఉంది మరియు అది ఎంచుకున్న అనేక స్క్రీన్‌లకు పనిచేస్తుంది, కొత్త వేదిక స్క్రీన్‌ల పరిమాణంలో, వాటి మధ్యలో వస్తుంది."
+      ],
+      "mr": [
+        "**Projection:** Screen पानासह नवीन विभाग: स्क्रीनचा आकार, प्रोजेक्टरची संख्या, overlap आणि blends, थ्रो अंतरासह Panasonic PT-RZ970 चे लेन्स, प्रखरता आणि वीज वापर, तसेच PNG, JPEG, PSD किंवा PDF मध्ये Export.",
+        "**Grid आणि विस्तारित स्क्रीन:** Grid आता Projection मध्ये आहे, आणि विस्तारित स्क्रीनवर प्रोजेक्शन व त्याचे blends थेट दाखवणारे नवीन Screen दृश्य आहे.",
+        "**होम स्क्रीन:** R-A, LED, Projection आणि Tools विभाग असलेल्या होम स्क्रीनवर उघडते (Signal, Tools मध्ये आहे). नवीन आवृत्त्या Update बटणाशेजारी दिसतात; अपडेट करण्यापूर्वी R-A तुमचा प्रकल्प सेव्ह करते आणि नंतर तुम्ही जिथे होता तिथेच तो पुन्हा उघडते.",
+        "**Connection:** प्रत्येक केबलनंतर पुढचा RJ45 पोर्ट त्याच टूल आणि त्याच preset सह आधीच निवडलेला असतो, म्हणजे तुम्ही काढणे चालू ठेवू शकता; कधीही काहीही बदलता येते.",
+        "**3D Stage:** मोजपट्टी कडांच्या कोणत्याही बिंदूला आणि कोपऱ्यांना चिकटते, राइट-क्लिक बॉक्समध्ये Reset all आहे आणि तो निवडलेल्या अनेक स्क्रीनसाठी चालतो, आणि नवीन स्टेज स्क्रीनच्या आकाराचा, त्यांच्या मध्यभागी येतो."
+      ],
+      "da": [
+        "**Projection:** ny sektion med siden Screen: skærmstørrelse, antal projektorer, overlap og blends, objektiverne til Panasonic PT-RZ970 med projektionsafstanden, lysstyrken og strømforbruget, samt Export til PNG, JPEG, PSD eller PDF.",
+        "**Grid og udvidet skærm:** Grid ligger nu i Projection, og den udvidede skærm har den nye visning Screen med projektionen og dens blends live.",
+        "**Startskærm:** R-A åbner på en startskærm med sektionerne LED, Projection og Tools (Signal ligger i Tools). Nye versioner vises ved siden af knappen Update; før opdateringen gemmer R-A dit projekt og åbner det derefter igen, hvor du var.",
+        "**Connection:** efter hvert kabel er den næste RJ45-port allerede valgt, med samme værktøj og samme preset, så du kan fortsætte med at tegne; du kan ændre alt når som helst.",
+        "**3D Stage:** målebåndet fanger ethvert punkt på kanterne og hjørnerne, højreklik-boksen har Reset all og virker på flere valgte skærme, og en ny scene får skærmenes størrelse, centreret ud for dem."
+      ],
+      "nb": [
+        "**Projection:** ny seksjon med siden Screen: skjermstørrelse, antall projektorer, overlap og blends, objektivene til Panasonic PT-RZ970 med projeksjonsavstanden, lysstyrken og strømforbruket, samt Export til PNG, JPEG, PSD eller PDF.",
+        "**Grid og utvidet skjerm:** Grid ligger nå i Projection, og den utvidede skjermen har den nye visningen Screen med projeksjonen og blendene live.",
+        "**Startskjerm:** R-A åpner på en startskjerm med seksjonene LED, Projection og Tools (Signal ligger i Tools). Nye versjoner vises ved siden av knappen Update; før oppdateringen lagrer R-A prosjektet ditt og åpner det deretter igjen der du var.",
+        "**Connection:** etter hver kabel er neste RJ45-port allerede valgt, med samme verktøy og samme preset, slik at du kan fortsette å tegne; du kan endre alt når som helst.",
+        "**3D Stage:** målebåndet fester seg til ethvert punkt på kantene og til hjørnene, høyreklikkboksen har Reset all og virker på flere valgte skjermer, og en ny scene får skjermenes størrelse, sentrert etter dem."
+      ],
+      "lt": [
+        "**Projection:** naujas skyrius su puslapiu Screen: ekrano dydis, projektorių skaičius, overlap ir blend, Panasonic PT-RZ970 objektyvai su projekcijos atstumu, ryškumas ir elektros sąnaudos, taip pat Export į PNG, JPEG, PSD arba PDF.",
+        "**Grid ir išplėstinis ekranas:** Grid dabar yra Projection, o išplėstinis ekranas turi naują vaizdą Screen su projekcija ir jos blend tiesiogiai.",
+        "**Pradžios ekranas:** R-A atsidaro pradžios ekrane su skyriais LED, Projection ir Tools (Signal yra Tools). Naujos versijos rodomos šalia mygtuko Update; prieš atnaujindama R-A įrašo jūsų projektą ir paskui vėl jį atidaro ten, kur buvote.",
+        "**Connection:** po kiekvieno kabelio kitas RJ45 prievadas jau pasirinktas, su tuo pačiu įrankiu ir tuo pačiu preset, kad galėtumėte toliau piešti; bet ką galima pakeisti bet kada.",
+        "**3D Stage:** matavimo juosta prilimpa prie bet kurio kraštų taško ir prie kampų, dešiniojo spustelėjimo langelyje yra Reset all ir jis veikia keliems pasirinktiems ekranams, o nauja scena sukuriama ekranų dydžio, jų viduryje."
+      ],
+      "et": [
+        "**Projection:** uus jaotis lehega Screen: ekraani suurus, projektorite arv, overlap ja blendid, Panasonic PT-RZ970 objektiivid koos projektsioonikaugusega, heledus ja voolutarve ning Export PNG-, JPEG-, PSD- või PDF-vormingusse.",
+        "**Grid ja laiendatud ekraan:** Grid on nüüd Projectionis ja laiendatud ekraanil on uus vaade Screen, kus projektsioon ja selle blendid on näha otse.",
+        "**Avakuva:** R-A avaneb avakuval, kus on jaotised LED, Projection ja Tools (Signal on Toolsis). Uued versioonid ilmuvad nupu Update kõrvale; enne uuendamist salvestab R-A teie projekti ja avab selle siis uuesti seal, kus te olite.",
+        "**Connection:** pärast iga kaablit on järgmine RJ45-port juba valitud sama tööriista ja sama presetiga, et saaksite edasi joonistada; kõike saab igal ajal muuta.",
+        "**3D Stage:** mõõdulint haakub servade mis tahes punkti ja nurkade külge, paremklõpsu kastis on Reset all ja see töötab mitme valitud ekraani puhul ning uus lava tuleb ekraanide suuruses, nende keskele."
+      ],
+      "sk": [
+        "**Projection:** nová sekcia so stránkou Screen: veľkosť plátna, počet projektorov, overlap a blendy, objektívy Panasonic PT-RZ970 s projekčnou vzdialenosťou, jas a spotreba elektriny a tiež Export do PNG, JPEG, PSD alebo PDF.",
+        "**Grid a rozšírená obrazovka:** Grid je teraz v Projection a rozšírená obrazovka má nové zobrazenie Screen s projekciou a jej blendmi naživo.",
+        "**Úvodná obrazovka:** R-A sa otvorí na úvodnej obrazovke so sekciami LED, Projection a Tools (Signal je v Tools). Nové verzie sa zobrazujú vedľa tlačidla Update; pred aktualizáciou R-A uloží váš projekt a potom ho znova otvorí tam, kde ste boli.",
+        "**Connection:** po každom kábli je ďalší port RJ45 už vybraný, s tým istým nástrojom a tým istým presetom, aby ste mohli ďalej kresliť; čokoľvek môžete kedykoľvek zmeniť.",
+        "**3D Stage:** zvinovací meter sa prichytí k ľubovoľnému bodu hrán aj k rohom, okno pravého kliknutia má Reset all a funguje pre viac vybraných obrazoviek a nové pódium má veľkosť obrazoviek a je v ich strede."
+      ],
+      "bg": [
+        "**Projection:** нов раздел със страницата Screen: размер на екрана, брой проектори, overlap и blends, обективите на Panasonic PT-RZ970 с проекционното разстояние, яркостта и консумацията на ток, както и Export в PNG, JPEG, PSD или PDF.",
+        "**Grid и разширен екран:** Grid вече е в Projection, а разширеният екран има новия изглед Screen с проекцията и нейните blends на живо.",
+        "**Начален екран:** R-A се отваря на начален екран с разделите LED, Projection и Tools (Signal е в Tools). Новите версии се появяват до бутона Update; преди обновяването R-A запазва проекта ви и след това го отваря отново там, където бяхте.",
+        "**Connection:** след всеки кабел следващият порт RJ45 вече е избран, със същия инструмент и същия preset, за да продължите да рисувате; можете да промените всичко по всяко време.",
+        "**3D Stage:** ролетката залепва за всяка точка от ръбовете и за ъглите, полето на десния бутон има Reset all и работи за няколко избрани екрана, а новата сцена идва с размера на екраните, центрирана спрямо тях."
+      ],
+      "sr": [
+        "**Projection:** нови одељак са страницом Screen: величина екрана, број пројектора, overlap и blends, објективи за Panasonic PT-RZ970 са растојањем пројекције, осветљеност и потрошња струје, као и Export у PNG, JPEG, PSD или PDF.",
+        "**Grid и проширени екран:** Grid је сада у Projection, а проширени екран има нови приказ Screen, са пројекцијом и њеним blends уживо.",
+        "**Почетни екран:** R-A се отвара на почетном екрану са одељцима LED, Projection и Tools (Signal је у Tools). Нове верзије се појављују поред дугмета Update; пре ажурирања R-A чува ваш пројекат, а затим га поново отвара тамо где сте били.",
+        "**Connection:** после сваког кабла следећи RJ45 порт је већ изабран, са истим алатом и истим preset, да бисте наставили да цртате; било шта можете да промените у било ком тренутку.",
+        "**3D Stage:** метар се лепи за било коју тачку ивица и за углове, поље десног клика има Reset all и ради за више изабраних екрана, а нова бина долази у величини екрана, у њиховом средишту."
+      ],
+      "hr": [
+        "**Projection:** novi odjeljak sa stranicom Screen: veličina platna, broj projektora, overlap i blendovi, objektivi za Panasonic PT-RZ970 s udaljenošću projekcije, svjetlina i potrošnja struje te Export u PNG, JPEG, PSD ili PDF.",
+        "**Grid i prošireni zaslon:** Grid je sada u Projection, a prošireni zaslon ima novi prikaz Screen s projekcijom i njezinim blendovima uživo.",
+        "**Početni zaslon:** R-A se otvara na početnom zaslonu s odjeljcima LED, Projection i Tools (Signal je u Tools). Nove verzije pojavljuju se pokraj gumba Update; prije ažuriranja R-A sprema vaš projekt, a zatim ga ponovno otvara ondje gdje ste bili.",
+        "**Connection:** nakon svakog kabela sljedeći RJ45 priključak već je odabran, s istim alatom i istim presetom, kako biste nastavili crtati; bilo što možete promijeniti u bilo kojem trenutku.",
+        "**3D Stage:** metar se lijepi za bilo koju točku rubova i za kutove, okvir desnog klika ima Reset all i radi za više odabranih zaslona, a nova pozornica dolazi u veličini zaslona, u njihovoj sredini."
+      ],
+      "gu": [
+        "**Projection:** Screen પેજ સાથે નવો વિભાગ: સ્ક્રીનનું કદ, પ્રોજેક્ટરની સંખ્યા, overlap અને blends, થ્રો અંતર સાથે Panasonic PT-RZ970ના લેન્સ, તેજ અને વીજ વપરાશ, તેમ જ PNG, JPEG, PSD અથવા PDFમાં Export.",
+        "**Grid અને વિસ્તૃત સ્ક્રીન:** Grid હવે Projectionમાં છે, અને વિસ્તૃત સ્ક્રીનમાં પ્રોજેક્શન અને તેના blends લાઇવ બતાવતો નવો Screen વ્યૂ છે.",
+        "**હોમ સ્ક્રીન:** R-A, LED, Projection અને Tools વિભાગોવાળી હોમ સ્ક્રીન પર ખૂલે છે (Signal, Toolsમાં છે). નવી આવૃત્તિઓ Update બટનની બાજુમાં દેખાય છે; અપડેટ પહેલાં R-A તમારો પ્રોજેક્ટ સેવ કરે છે અને પછી તમે જ્યાં હતા ત્યાં જ તેને ફરી ખોલે છે.",
+        "**Connection:** દરેક કેબલ પછી આગળનો RJ45 પોર્ટ એ જ ટૂલ અને એ જ preset સાથે પહેલેથી પસંદ થયેલો હોય છે, જેથી તમે દોરવાનું ચાલુ રાખી શકો; ક્યારેય પણ કંઈ પણ બદલી શકો છો.",
+        "**3D Stage:** માપપટ્ટી કિનારીઓના કોઈ પણ બિંદુ અને ખૂણાઓ સાથે ચોંટી જાય છે, રાઇટ-ક્લિક બોક્સમાં Reset all છે અને તે પસંદ કરેલી ઘણી સ્ક્રીન માટે કામ કરે છે, અને નવો સ્ટેજ સ્ક્રીનના કદનો, તેમની વચ્ચે આવે છે."
+      ],
+      "pa": [
+        "**Projection:** Screen ਪੰਨੇ ਵਾਲਾ ਨਵਾਂ ਭਾਗ: ਸਕ੍ਰੀਨ ਦਾ ਆਕਾਰ, ਪ੍ਰੋਜੈਕਟਰਾਂ ਦੀ ਗਿਣਤੀ, overlap ਅਤੇ blends, ਥ੍ਰੋ ਦੂਰੀ ਸਮੇਤ Panasonic PT-RZ970 ਦੇ ਲੈਂਜ਼, ਚਮਕ ਅਤੇ ਬਿਜਲੀ ਦੀ ਖਪਤ, ਨਾਲ ਹੀ PNG, JPEG, PSD ਜਾਂ PDF ਵਿੱਚ Export।",
+        "**Grid ਅਤੇ ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ:** Grid ਹੁਣ Projection ਵਿੱਚ ਹੈ, ਅਤੇ ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ ਵਿੱਚ ਨਵਾਂ Screen ਵਿਊ ਹੈ, ਜੋ ਪ੍ਰੋਜੈਕਸ਼ਨ ਅਤੇ ਇਸਦੇ blends ਲਾਈਵ ਦਿਖਾਉਂਦਾ ਹੈ।",
+        "**ਹੋਮ ਸਕ੍ਰੀਨ:** R-A ਇੱਕ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ ਜਿਸ ਵਿੱਚ LED, Projection ਅਤੇ Tools ਭਾਗ ਹਨ (Signal, Tools ਵਿੱਚ ਹੈ)। ਨਵੇਂ ਵਰਜਨ Update ਬਟਨ ਦੇ ਕੋਲ ਦਿਖਦੇ ਹਨ; ਅੱਪਡੇਟ ਤੋਂ ਪਹਿਲਾਂ R-A ਤੁਹਾਡਾ ਪ੍ਰੋਜੈਕਟ ਸੇਵ ਕਰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਉਸਨੂੰ ਉੱਥੇ ਹੀ ਖੋਲ੍ਹਦਾ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਸੀ।",
+        "**Connection:** ਹਰ ਕੇਬਲ ਤੋਂ ਬਾਅਦ ਅਗਲਾ RJ45 ਪੋਰਟ ਉਸੇ ਟੂਲ ਅਤੇ ਉਸੇ preset ਨਾਲ ਪਹਿਲਾਂ ਹੀ ਚੁਣਿਆ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਡਰਾਅ ਕਰਦੇ ਰਹੋ; ਤੁਸੀਂ ਕਦੇ ਵੀ ਕੁਝ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।",
+        "**3D Stage:** ਮਾਪਣ ਵਾਲੀ ਟੇਪ ਕਿਨਾਰਿਆਂ ਦੇ ਕਿਸੇ ਵੀ ਬਿੰਦੂ ਅਤੇ ਕੋਨਿਆਂ ਨਾਲ ਚਿਪਕ ਜਾਂਦੀ ਹੈ, ਰਾਈਟ-ਕਲਿੱਕ ਬਾਕਸ ਵਿੱਚ Reset all ਹੈ ਅਤੇ ਇਹ ਕਈ ਚੁਣੀਆਂ ਸਕ੍ਰੀਨਾਂ 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ, ਅਤੇ ਨਵਾਂ ਸਟੇਜ ਸਕ੍ਰੀਨਾਂ ਦੇ ਆਕਾਰ ਦਾ, ਉਹਨਾਂ ਦੇ ਵਿਚਕਾਰ ਆਉਂਦਾ ਹੈ।"
+      ],
+      "kn": [
+        "**Projection:** Screen ಪುಟದೊಂದಿಗೆ ಹೊಸ ವಿಭಾಗ: ಪರದೆಯ ಗಾತ್ರ, ಪ್ರೊಜೆಕ್ಟರ್‌ಗಳ ಸಂಖ್ಯೆ, overlap ಮತ್ತು blend, ಥ್ರೋ ದೂರದೊಂದಿಗೆ Panasonic PT-RZ970 ಲೆನ್ಸ್‌ಗಳು, ಪ್ರಕಾಶ ಮತ್ತು ವಿದ್ಯುತ್ ಬಳಕೆ, ಜೊತೆಗೆ PNG, JPEG, PSD ಅಥವಾ PDF ಗೆ Export.",
+        "**Grid ಮತ್ತು ವಿಸ್ತೃತ ಪರದೆ:** Grid ಈಗ Projection ನಲ್ಲಿದೆ, ಮತ್ತು ವಿಸ್ತೃತ ಪರದೆಯಲ್ಲಿ ಪ್ರೊಜೆಕ್ಷನ್ ಹಾಗೂ ಅದರ blend ಗಳನ್ನು ನೇರವಾಗಿ ತೋರಿಸುವ ಹೊಸ Screen ನೋಟವಿದೆ.",
+        "**ಮುಖಪುಟ ಪರದೆ:** R-A, LED, Projection ಮತ್ತು Tools ವಿಭಾಗಗಳಿರುವ ಮುಖಪುಟ ಪರದೆಯಲ್ಲಿ ತೆರೆಯುತ್ತದೆ (Signal, Tools ನಲ್ಲಿದೆ). ಹೊಸ ಆವೃತ್ತಿಗಳು Update ಬಟನ್ ಪಕ್ಕದಲ್ಲಿ ಕಾಣುತ್ತವೆ; ನವೀಕರಿಸುವ ಮೊದಲು R-A ನಿಮ್ಮ ಯೋಜನೆಯನ್ನು ಉಳಿಸುತ್ತದೆ, ನಂತರ ನೀವು ಇದ್ದ ಸ್ಥಳದಲ್ಲೇ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ.",
+        "**Connection:** ಪ್ರತಿ ಕೇಬಲ್ ನಂತರ ಮುಂದಿನ RJ45 ಪೋರ್ಟ್ ಅದೇ ಉಪಕರಣ ಮತ್ತು ಅದೇ preset ಜೊತೆಗೆ ಈಗಾಗಲೇ ಆಯ್ಕೆಯಾಗಿರುತ್ತದೆ, ಹೀಗಾಗಿ ನೀವು ಚಿತ್ರಿಸುವುದನ್ನು ಮುಂದುವರಿಸಬಹುದು; ಯಾವಾಗ ಬೇಕಾದರೂ ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಬಹುದು.",
+        "**3D Stage:** ಅಳತೆ ಟೇಪ್ ಅಂಚುಗಳ ಯಾವುದೇ ಬಿಂದುವಿಗೆ ಮತ್ತು ಮೂಲೆಗಳಿಗೆ ಅಂಟಿಕೊಳ್ಳುತ್ತದೆ, ರೈಟ್-ಕ್ಲಿಕ್ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ Reset all ಇದೆ ಮತ್ತು ಅದು ಆಯ್ಕೆ ಮಾಡಿದ ಹಲವು ಪರದೆಗಳಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಹಾಗೂ ಹೊಸ ವೇದಿಕೆ ಪರದೆಗಳ ಗಾತ್ರದಲ್ಲಿ, ಅವುಗಳ ಮಧ್ಯದಲ್ಲಿ ಬರುತ್ತದೆ."
+      ],
+      "ne": [
+        "**Projection:** Screen पृष्ठसहितको नयाँ खण्ड: स्क्रिनको आकार, प्रोजेक्टरको संख्या, overlap र blends, थ्रो दूरीसहित Panasonic PT-RZ970 का लेन्सहरू, उज्यालोपन र बिजुली खपत, साथै PNG, JPEG, PSD वा PDF मा Export।",
+        "**Grid र विस्तारित स्क्रिन:** Grid अब Projection मा छ, र विस्तारित स्क्रिनमा प्रोजेक्सन र यसका blends प्रत्यक्ष देखाउने नयाँ Screen दृश्य छ।",
+        "**गृह स्क्रिन:** R-A, LED, Projection र Tools खण्डहरू भएको गृह स्क्रिनमा खुल्छ (Signal, Tools मा छ)। नयाँ संस्करणहरू Update बटनको छेउमा देखिन्छन्; अद्यावधिक गर्नुअघि R-A ले तपाईंको परियोजना सेभ गर्छ र त्यसपछि तपाईं जहाँ हुनुहुन्थ्यो त्यहीँ फेरि खोल्छ।",
+        "**Connection:** हरेक केबलपछि अर्को RJ45 पोर्ट उही उपकरण र उही preset सँग पहिल्यै छानिएको हुन्छ, ताकि तपाईं कोर्न जारी राख्न सक्नुहुन्छ; जुनसुकै बेला जे पनि बदल्न सकिन्छ।",
+        "**3D Stage:** नाप्ने टेप किनाराको कुनै पनि बिन्दु र कुनाहरूमा टाँसिन्छ, दायाँ-क्लिक बाकसमा Reset all छ र यो छानिएका धेरै स्क्रिनमा काम गर्छ, र नयाँ स्टेज स्क्रिनहरूको आकारमा, तिनीहरूको बीचमा आउँछ।"
+      ],
+      "km": [
+        "**Projection:** ផ្នែកថ្មីដែលមានទំព័រ Screen៖ ទំហំអេក្រង់ ចំនួនម៉ាស៊ីនបញ្ចាំង overlap និង blend កញ្ចក់របស់ Panasonic PT-RZ970 ជាមួយចម្ងាយបញ្ចាំង ពន្លឺ និងការប្រើប្រាស់អគ្គិសនី ព្រមទាំង Export ទៅ PNG, JPEG, PSD ឬ PDF។",
+        "**Grid និងអេក្រង់ពង្រីក:** ឥឡូវ Grid នៅក្នុង Projection ហើយអេក្រង់ពង្រីកមានទិដ្ឋភាព Screen ថ្មី ដែលបង្ហាញការបញ្ចាំង និង blend របស់វាផ្ទាល់។",
+        "**អេក្រង់ដើម:** R-A បើកនៅអេក្រង់ដើមដែលមានផ្នែក LED, Projection និង Tools (Signal នៅក្នុង Tools)។ កំណែថ្មីបង្ហាញនៅក្បែរប៊ូតុង Update ហើយមុនពេលធ្វើបច្ចុប្បន្នភាព R-A រក្សាទុកគម្រោងរបស់អ្នក រួចបើកវាឡើងវិញនៅកន្លែងដែលអ្នកនៅ។",
+        "**Connection:** បន្ទាប់ពីខ្សែនីមួយៗ ច្រក RJ45 បន្ទាប់ត្រូវបានជ្រើសរួចជាស្រេច ជាមួយឧបករណ៍ដដែល និង preset ដដែល ដើម្បីឱ្យអ្នកគូរបន្ត ហើយអ្នកអាចផ្លាស់ប្តូរអ្វីៗបានគ្រប់ពេល។",
+        "**3D Stage:** ខ្សែវាស់ជាប់នឹងចំណុចណាមួយនៃគែម និងនៅជ្រុង ប្រអប់ចុចខាងស្តាំមាន Reset all ហើយប្រើបានសម្រាប់អេក្រង់ច្រើនដែលបានជ្រើស ហើយឆាកថ្មីមានទំហំស្មើអេក្រង់ នៅចំកណ្តាលពួកវា។"
+      ],
+      "kk": [
+        "**Projection:** Screen беті бар жаңа бөлім: экран өлшемі, проекторлар саны, overlap және blends, проекция қашықтығымен бірге Panasonic PT-RZ970 объективтері, жарықтық және электр тұтынуы, сондай-ақ PNG, JPEG, PSD немесе PDF пішіміне Export.",
+        "**Grid және кеңейтілген экран:** Grid енді Projection ішінде, ал кеңейтілген экранда проекция мен оның blends тікелей көрсетілетін жаңа Screen көрінісі бар.",
+        "**Бастапқы экран:** R-A LED, Projection және Tools бөлімдері бар бастапқы экранда ашылады (Signal Tools ішінде). Жаңа нұсқалар Update түймесінің жанында көрінеді; жаңартудан бұрын R-A жобаңызды сақтайды, содан кейін оны сіз болған жерде қайта ашады.",
+        "**Connection:** әр кабельден кейін келесі RJ45 порты сол құралмен және сол preset-пен алдын ала таңдалып тұрады, сондықтан сызуды жалғастыра бересіз; кез келгенін кез келген уақытта өзгерте аласыз.",
+        "**3D Stage:** өлшеуіш таспа жиектердің кез келген нүктесіне және бұрыштарға жабысады, оң жақ шерту терезесінде Reset all бар және ол бірнеше таңдалған экранға жұмыс істейді, ал жаңа сахна экрандардың өлшемінде, олардың ортасында пайда болады."
+      ],
+      "uz": [
+        "**Projection:** Screen sahifali yangi bo‘lim: ekran o‘lchami, proyektorlar soni, overlap va blendlar, proyeksiya masofasi bilan Panasonic PT-RZ970 obyektivlari, yorqinlik va elektr sarfi, shuningdek PNG, JPEG, PSD yoki PDF’ga Export.",
+        "**Grid va kengaytirilgan ekran:** Grid endi Projection’da, kengaytirilgan ekranda esa proyeksiya va uning blendlarini jonli ko‘rsatadigan yangi Screen ko‘rinishi bor.",
+        "**Bosh ekran:** R-A LED, Projection va Tools bo‘limlari bo‘lgan bosh ekranda ochiladi (Signal Tools’da). Yangi versiyalar Update tugmasi yonida ko‘rinadi; yangilashdan oldin R-A loyihangizni saqlaydi va keyin uni siz turgan joyda qayta ochadi.",
+        "**Connection:** har bir kabeldan keyin keyingi RJ45 port o‘sha asbob va o‘sha preset bilan allaqachon tanlangan bo‘ladi, shuning uchun chizishda davom etasiz; istalgan narsani istalgan vaqtda o‘zgartirishingiz mumkin.",
+        "**3D Stage:** o‘lchov lentasi qirralarning istalgan nuqtasiga va burchaklarga yopishadi, o‘ng tugma oynasida Reset all bor va u bir nechta tanlangan ekranlar uchun ishlaydi, yangi sahna esa ekranlar o‘lchamida, ularning o‘rtasida paydo bo‘ladi."
+      ],
+      "am": [
+        "**Projection:** Screen ገጽ ያለው አዲስ ክፍል፦ የማያ መጠን፣ የፕሮጀክተሮች ብዛት፣ overlap እና blend፣ የPanasonic PT-RZ970 ሌንሶች ከመወርወሪያ ርቀት ጋር፣ ብሩህነት እና የኤሌክትሪክ ፍጆታ፣ እንዲሁም ወደ PNG፣ JPEG፣ PSD ወይም PDF Export።",
+        "**Grid እና የተዘረጋው ማያ:** Grid አሁን በProjection ውስጥ ነው፣ የተዘረጋው ማያም ፕሮጀክሽኑን እና blendዎቹን በቀጥታ የሚያሳይ አዲስ Screen እይታ አለው።",
+        "**የመነሻ ማያ:** R-A የLED፣ Projection እና Tools ክፍሎች ባሉት የመነሻ ማያ ላይ ይከፈታል (Signal በTools ውስጥ ነው)። አዳዲስ ስሪቶች ከUpdate አዝራሩ አጠገብ ይታያሉ፤ ከማዘመኑ በፊት R-A ፕሮጀክትዎን ያስቀምጣል፣ ከዚያም ባሉበት ቦታ እንደገና ይከፍተዋል።",
+        "**Connection:** ከእያንዳንዱ ገመድ በኋላ ቀጣዩ RJ45 ወደብ በዚያው መሣሪያ እና በዚያው preset አስቀድሞ ተመርጦ ይቆያል፣ ስለዚህ መሳልዎን መቀጠል ይችላሉ፤ ማንኛውንም ነገር በማንኛውም ጊዜ መቀየር ይችላሉ።",
+        "**3D Stage:** የመለኪያ ቴፑ ከጠርዞቹ ማንኛውም ነጥብ እና ከማዕዘኖቹ ጋር ይጣበቃል፣ የቀኝ ጠቅታ ሳጥኑ Reset all አለው እና ለብዙ የተመረጡ ማያዎች ይሠራል፣ አዲሱ መድረክም በማያዎቹ መጠን በመሃላቸው ይመጣል።"
+      ],
+      "sl": [
+        "**Projection:** nov razdelek s stranjo Screen: velikost platna, število projektorjev, overlap in blendi, objektivi za Panasonic PT-RZ970 z razdaljo projekcije, svetlost in poraba elektrike ter Export v PNG, JPEG, PSD ali PDF.",
+        "**Grid in razširjeni zaslon:** Grid je zdaj v Projection, razširjeni zaslon pa ima nov pogled Screen s projekcijo in njenimi blendi v živo.",
+        "**Začetni zaslon:** R-A se odpre na začetnem zaslonu z razdelki LED, Projection in Tools (Signal je v Tools). Nove različice se prikažejo ob gumbu Update; pred posodobitvijo R-A shrani vaš projekt in ga nato znova odpre tam, kjer ste bili.",
+        "**Connection:** po vsakem kablu so naslednja vrata RJ45 že izbrana, z istim orodjem in istim presetom, da lahko nadaljujete z risanjem; karkoli lahko kadarkoli spremenite.",
+        "**3D Stage:** merilni trak se pripne na katero koli točko robov in na vogale, okno desnega klika ima Reset all in deluje za več izbranih zaslonov, nov oder pa pride v velikosti zaslonov, na sredini med njimi."
+      ],
+      "kab": [
+        "**Projection:** tigezmi tamaynutt s usebter Screen: tiddi n ugdil, amḍan n yiprojecteurs, overlap d blend, tilentiyin n Panasonic PT-RZ970 d ubeɛɛed n usenɛet, tafat d trisiti yettwaseqdacen, akked Export ɣer PNG, JPEG, PSD neɣ PDF.",
+        "**Grid d ugdil yettwasmeɣren:** Grid tura atan deg Projection, ugdil yettwasmeɣren yesɛa tamuɣli tamaynutt Screen, s usenɛet d yiblend-is srid.",
+        "**Agdil n tazwara:** R-A yettweldi ɣef ugdil n tazwara s tgezmiwin LED, Projection d Tools (Signal atan deg Tools). Ileqman imaynuten ttbanen ɣer yidis n tqeffalt Update; send aleqqem, R-A ad isekles asenfar-ik, syin ad t-yeldi tikkelt nniḍen anda tellid.",
+        "**Connection:** deffir yal akabl, tawwurt RJ45 i d-iteddun tettwafren yakan, s yiwen n ufecku d yiwen n preset, akken ad tkemmleḍ asuneɣ; tzemreḍ ad tbeddleḍ kullec melmi i tebɣiḍ.",
+        "**3D Stage:** tasfift n uktazal tetteṭṭef deg yal tanqiḍt n yiran d tiɣmar, tanaka n usiti ayeffus tesɛa Reset all u tleḥḥu i kra n yigdilen yettwafernen, asayes amaynut ad d-yili s tiddi n yigdilen, deg tlemmast-nsen."
+      ]
+    },
     "2.10.0": {
       "en": [
         "**Faster:** the Pixel Mapping is drawn by the graphics card, the idle program barely uses the processor and the Drawing is several times faster.",
@@ -726,368 +1148,6 @@
         "**Grid:** tanaka Lines tesɛa Red, Green, Blue d White, yerna tanaka Effects tuɣal d Radar: afeggag n tafat aberkan ɣef ugilal amellal (ula deg ugdil yettwasnernin) d usekles MP4 deg File format.",
         "**Drawing d Connection:** tiferkiwin n usiggez (A4, A3, 1920 x 1080, 4K) s tiddi Custom s milimitr neɣ s santimitr, yerna Ctrl+C / Ctrl+V n igdilen ad yessenɣel ula d Device-nsen s umḍan ameɣtu n tewwura.",
         "**Tazzla d tɣellist:** Drawing yettazzal azal n 3 n tikkal ugar, yerna isenfaren imeqqranen ttarran-d deg Connection 4 ar 5 n tikkal s tazzla ugar. Isenfaren imeqqranen aṭas ur ssegrasen ara akk aselkim mi ara tneqqes tkatut, yerna aneqqis n uɣelluy yettwasekles i wakken ad yeɛiwen tallalt."
-      ]
-    },
-    "2.9.95": {
-      "en": [
-        "**Speed:** the Connection opens about 34% faster and the Drawing about 43% faster, and the Drawing animation is smoother.",
-        "**NovaStar rules:** new Output line in the Wiring box (8-bit 650,000, 10/12-bit HDR 320,000 or 3D 325,000 pixels per Ethernet port) and Free topology.",
-        "**Connection and Drawing:** a sweep that reaches another screen continues as a cable, the Pixel Mapping strip shows the RJ45 ports in use, and deleting the Custom device no longer shows a second Device 1.",
-        "**Animation:** new speed box with arrows that move one step at a time, technicians help each other without stretching their arms, and a shorter handshake. New screens start at 1 × 1."
-      ],
-      "pt": [
-        "**Velocidade:** a Connection abre cerca de 34% mais rápido e o Drawing cerca de 43% mais rápido, e a animação do Drawing ficou mais suave.",
-        "**Regras NovaStar:** nova linha Output na caixa Wiring (8-bit 650.000, 10/12-bit HDR 320.000 ou 3D 325.000 pixels por porta Ethernet) e Free topology.",
-        "**Connection e Drawing:** a varredura que chega a outra tela continua como cabo, a faixa do Pixel Mapping mostra as portas RJ45 em uso, e apagar o Custom device não mostra mais um segundo Device 1.",
-        "**Animação:** nova caixa de velocidade com setas que andam um passo por vez, os técnicos se ajudam sem esticar o braço e o aperto de mão ficou mais curto. Telas novas começam em 1 × 1."
-      ],
-      "es": [
-        "**Velocidad:** la Connection abre cerca de un 34% más rápido y el Drawing cerca de un 43% más rápido, y la animación del Drawing es más fluida.",
-        "**Reglas NovaStar:** nueva línea Output en el cuadro Wiring (8-bit 650.000, 10/12-bit HDR 320.000 o 3D 325.000 píxeles por puerto Ethernet) y Free topology.",
-        "**Connection y Drawing:** un barrido que llega a otra pantalla continúa como cable, la franja del Pixel Mapping muestra los puertos RJ45 en uso y borrar el Custom device ya no muestra un segundo Device 1.",
-        "**Animación:** nuevo cuadro de velocidad con flechas que avanzan un paso a la vez, los técnicos se ayudan sin estirar el brazo y el apretón de manos es más corto. Las pantallas nuevas empiezan en 1 × 1."
-      ],
-      "fr": [
-        "**Vitesse :** la Connection s’ouvre environ 34 % plus vite et le Drawing environ 43 % plus vite, et l’animation du Drawing est plus fluide.",
-        "**Règles NovaStar :** nouvelle ligne Output dans le cadre Wiring (8-bit 650 000, 10/12-bit HDR 320 000 ou 3D 325 000 pixels par port Ethernet) et Free topology.",
-        "**Connection et Drawing :** un balayage qui atteint un autre écran continue en câble, la bande du Pixel Mapping montre les ports RJ45 utilisés, et supprimer le Custom device n’affiche plus un second Device 1.",
-        "**Animation :** nouveau cadre de vitesse avec des flèches qui avancent d’un pas à la fois, les techniciens s’entraident sans étirer le bras et la poignée de main est plus courte. Les nouveaux écrans commencent à 1 × 1."
-      ],
-      "de": [
-        "**Geschwindigkeit:** die Connection öffnet etwa 34 % schneller und das Drawing etwa 43 % schneller, und die Drawing-Animation läuft flüssiger.",
-        "**NovaStar-Regeln:** neue Zeile Output im Wiring-Feld (8-bit 650.000, 10/12-bit HDR 320.000 oder 3D 325.000 Pixel pro Ethernet-Port) und Free topology.",
-        "**Connection und Drawing:** ein Wischen, das einen anderen Bildschirm erreicht, wird als Kabel fortgesetzt, die Pixel-Mapping-Leiste zeigt die belegten RJ45-Ports, und das Löschen des Custom device zeigt kein zweites Device 1 mehr.",
-        "**Animation:** neues Geschwindigkeitsfeld mit Pfeilen, die jeweils einen Schritt weitergehen, die Techniker helfen sich gegenseitig, ohne den Arm zu strecken, und der Händedruck ist kürzer. Neue Bildschirme beginnen bei 1 × 1."
-      ],
-      "it": [
-        "**Velocità:** la Connection si apre circa il 34% più velocemente e il Drawing circa il 43% più velocemente, e l’animazione del Drawing è più fluida.",
-        "**Regole NovaStar:** nuova riga Output nel riquadro Wiring (8-bit 650.000, 10/12-bit HDR 320.000 o 3D 325.000 pixel per porta Ethernet) e Free topology.",
-        "**Connection e Drawing:** una selezione a trascinamento che raggiunge un altro schermo continua come cavo, la striscia del Pixel Mapping mostra le porte RJ45 in uso e cancellare il Custom device non mostra più un secondo Device 1.",
-        "**Animazione:** nuovo riquadro della velocità con frecce che avanzano di un passo alla volta, i tecnici si aiutano senza allungare il braccio e la stretta di mano è più breve. I nuovi schermi partono da 1 × 1."
-      ],
-      "nl": [
-        "**Snelheid:** de Connection opent ongeveer 34% sneller en de Drawing ongeveer 43% sneller, en de Drawing-animatie loopt soepeler.",
-        "**NovaStar-regels:** nieuwe regel Output in het Wiring-vak (8-bit 650.000, 10/12-bit HDR 320.000 of 3D 325.000 pixels per Ethernet-poort) en Free topology.",
-        "**Connection en Drawing:** een veegselectie die een ander scherm bereikt gaat verder als kabel, de Pixel Mapping-strook toont de gebruikte RJ45-poorten en het verwijderen van het Custom device toont geen tweede Device 1 meer.",
-        "**Animatie:** nieuw snelheidsvak met pijlen die één stap per keer gaan, de technici helpen elkaar zonder hun arm te strekken en de handdruk is korter. Nieuwe schermen beginnen op 1 × 1."
-      ],
-      "ru": [
-        "**Скорость:** Connection открывается примерно на 34% быстрее, а Drawing — примерно на 43% быстрее; анимация в Drawing стала плавнее.",
-        "**Правила NovaStar:** новая строка Output в блоке Wiring (8-bit 650 000, 10/12-bit HDR 320 000 или 3D 325 000 пикселей на порт Ethernet) и Free topology.",
-        "**Connection и Drawing:** выделение протяжкой, дошедшее до другого экрана, продолжается как кабель; полоса Pixel Mapping показывает занятые порты RJ45; удаление Custom device больше не показывает второй Device 1.",
-        "**Анимация:** новый блок скорости со стрелками, которые сдвигают на один шаг; техники помогают друг другу, не вытягивая руку, а рукопожатие стало короче. Новые экраны начинаются с 1 × 1."
-      ],
-      "tr": [
-        "**Hız:** Connection yaklaşık %34, Drawing yaklaşık %43 daha hızlı açılıyor ve Drawing animasyonu daha akıcı.",
-        "**NovaStar kuralları:** Wiring kutusunda yeni Output satırı (Ethernet portu başına 8-bit 650.000, 10/12-bit HDR 320.000 veya 3D 325.000 piksel) ve Free topology.",
-        "**Connection ve Drawing:** başka bir ekrana ulaşan tarama kablo olarak devam eder, Pixel Mapping şeridi kullanılan RJ45 portlarını gösterir ve Custom device silindiğinde artık ikinci bir Device 1 görünmez.",
-        "**Animasyon:** her seferinde bir adım ilerleyen oklarla yeni hız kutusu, teknisyenler kollarını uzatmadan birbirine yardım ediyor ve tokalaşma daha kısa. Yeni ekranlar 1 × 1 ile başlar."
-      ],
-      "id": [
-        "**Kecepatan:** Connection terbuka sekitar 34% lebih cepat dan Drawing sekitar 43% lebih cepat, dan animasi Drawing lebih mulus.",
-        "**Aturan NovaStar:** baris Output baru di kotak Wiring (8-bit 650.000, 10/12-bit HDR 320.000 atau 3D 325.000 piksel per port Ethernet) dan Free topology.",
-        "**Connection dan Drawing:** sapuan yang mencapai layar lain berlanjut sebagai kabel, strip Pixel Mapping menampilkan port RJ45 yang dipakai, dan menghapus Custom device tidak lagi memunculkan Device 1 kedua.",
-        "**Animasi:** kotak kecepatan baru dengan panah yang maju satu langkah setiap kali, para teknisi saling membantu tanpa merentangkan lengan, dan jabat tangan lebih singkat. Layar baru dimulai dari 1 × 1."
-      ],
-      "hu": [
-        "**Sebesség:** a Connection kb. 34%-kal, a Drawing kb. 43%-kal gyorsabban nyílik meg, és a Drawing animációja simább.",
-        "**NovaStar-szabályok:** új Output sor a Wiring dobozban (Ethernet-portonként 8-bit 650 000, 10/12-bit HDR 320 000 vagy 3D 325 000 pixel) és Free topology.",
-        "**Connection és Drawing:** a másik képernyőig érő húzásos kijelölés kábelként folytatódik, a Pixel Mapping sáv mutatja a használt RJ45 portokat, és a Custom device törlése után már nem jelenik meg egy második Device 1.",
-        "**Animáció:** új sebességdoboz nyilakkal, amelyek egyszerre egy lépést lépnek, a technikusok kar nyújtása nélkül segítenek egymásnak, és rövidebb a kézfogás. Az új képernyők 1 × 1-ről indulnak."
-      ],
-      "zh-Hans": [
-        "**速度：** Connection 打开快约 34%，Drawing 打开快约 43%，Drawing 动画更流畅。",
-        "**NovaStar 规则：** Wiring 框中新增 Output 行（每个以太网口 8-bit 650,000、10/12-bit HDR 320,000 或 3D 325,000 像素）和 Free topology。",
-        "**Connection 与 Drawing：** 拖选到达另一块屏幕时会继续作为线缆绘制，Pixel Mapping 条显示正在使用的 RJ45 端口，删除 Custom device 后不再出现第二个 Device 1。",
-        "**动画：** 新的速度框，箭头每次前进一步；技术人员互相帮助时不再拉长手臂；握手更短。新屏幕从 1 × 1 开始。"
-      ],
-      "zh-Hant": [
-        "**速度：** Connection 開啟快約 34%，Drawing 開啟快約 43%，Drawing 動畫更流暢。",
-        "**NovaStar 規則：** Wiring 框中新增 Output 行（每個乙太網路埠 8-bit 650,000、10/12-bit HDR 320,000 或 3D 325,000 像素）與 Free topology。",
-        "**Connection 與 Drawing：** 拖選到達另一塊螢幕時會繼續作為線材繪製，Pixel Mapping 條顯示使用中的 RJ45 連接埠，刪除 Custom device 後不再出現第二個 Device 1。",
-        "**動畫：** 新的速度框，箭頭每次前進一步；技術人員互相幫忙時不再拉長手臂；握手更短。新螢幕從 1 × 1 開始。"
-      ],
-      "ja": [
-        "**速度：** Connection は約 34%、Drawing は約 43% 速く開き、Drawing のアニメーションもなめらかになりました。",
-        "**NovaStar のルール：** Wiring ボックスに新しい Output 行（Ethernet ポートあたり 8-bit 650,000、10/12-bit HDR 320,000、3D 325,000 ピクセル）と Free topology を追加しました。",
-        "**Connection と Drawing：** 別の画面に届いたスイープはケーブルとして続き、Pixel Mapping の帯は使用中の RJ45 ポートを表示し、Custom device を削除しても 2 つ目の Device 1 は表示されなくなりました。",
-        "**アニメーション：** 1 ステップずつ進む矢印付きの新しい速度ボックス、腕を伸ばさずに助け合う技術者、短くなった握手。新しい画面は 1 × 1 から始まります。"
-      ],
-      "ko": [
-        "**속도:** Connection은 약 34%, Drawing은 약 43% 더 빨리 열리고, Drawing 애니메이션이 더 부드러워졌습니다.",
-        "**NovaStar 규칙:** Wiring 상자에 새 Output 줄(이더넷 포트당 8-bit 650,000, 10/12-bit HDR 320,000 또는 3D 325,000 픽셀)과 Free topology가 추가되었습니다.",
-        "**Connection과 Drawing:** 다른 화면까지 이어진 스윕은 케이블로 계속되고, Pixel Mapping 띠에 사용 중인 RJ45 포트가 표시되며, Custom device를 삭제해도 두 번째 Device 1이 더 이상 나타나지 않습니다.",
-        "**애니메이션:** 한 번에 한 단계씩 움직이는 화살표가 있는 새 속도 상자, 팔을 늘이지 않고 서로 돕는 기술자, 더 짧아진 악수. 새 화면은 1 × 1에서 시작합니다."
-      ],
-      "ar": [
-        "**السرعة:** يفتح Connection أسرع بنحو 34% ويفتح Drawing أسرع بنحو 43%، وأصبحت الحركة في Drawing أكثر سلاسة.",
-        "**قواعد NovaStar:** سطر Output جديد في مربع Wiring (8-bit 650,000 أو 10/12-bit HDR 320,000 أو 3D 325,000 بكسل لكل منفذ Ethernet) وFree topology.",
-        "**Connection وDrawing:** المسح الذي يصل إلى شاشة أخرى يستمر ككابل، وشريط Pixel Mapping يعرض منافذ RJ45 المستخدمة، وحذف Custom device لم يعد يُظهر Device 1 ثانيًا.",
-        "**الحركة:** مربع سرعة جديد بأسهم تتقدم خطوة واحدة في كل مرة، والفنيون يساعدون بعضهم دون مد الذراع، ومصافحة أقصر. تبدأ الشاشات الجديدة بـ 1 × 1."
-      ],
-      "th": [
-        "**ความเร็ว:** Connection เปิดเร็วขึ้นราว 34% และ Drawing เร็วขึ้นราว 43% และแอนิเมชันใน Drawing ลื่นไหลขึ้น",
-        "**กฎของ NovaStar:** บรรทัด Output ใหม่ในกล่อง Wiring (8-bit 650,000, 10/12-bit HDR 320,000 หรือ 3D 325,000 พิกเซลต่อพอร์ต Ethernet) และ Free topology",
-        "**Connection และ Drawing:** การลากเลือกที่ไปถึงอีกจอหนึ่งจะต่อเป็นสายเคเบิล แถบ Pixel Mapping แสดงพอร์ต RJ45 ที่ใช้อยู่ และการลบ Custom device จะไม่แสดง Device 1 ตัวที่สองอีก",
-        "**แอนิเมชัน:** กล่องความเร็วใหม่พร้อมลูกศรที่เลื่อนทีละขั้น ช่างช่วยกันโดยไม่ยืดแขน และการจับมือสั้นลง จอใหม่เริ่มที่ 1 × 1"
-      ],
-      "hi": [
-        "**गति:** Connection लगभग 34% और Drawing लगभग 43% तेज़ खुलता है, और Drawing का एनिमेशन ज़्यादा सहज है।",
-        "**NovaStar नियम:** Wiring बॉक्स में नई Output पंक्ति (प्रति Ethernet पोर्ट 8-bit 650,000, 10/12-bit HDR 320,000 या 3D 325,000 पिक्सेल) और Free topology।",
-        "**Connection और Drawing:** दूसरी स्क्रीन तक पहुँचने वाला स्वीप केबल के रूप में जारी रहता है, Pixel Mapping पट्टी उपयोग में RJ45 पोर्ट दिखाती है, और Custom device हटाने पर अब दूसरा Device 1 नहीं दिखता।",
-        "**एनिमेशन:** एक बार में एक कदम चलने वाले तीरों के साथ नया गति बॉक्स, तकनीशियन बाँह खींचे बिना एक-दूसरे की मदद करते हैं, और हाथ मिलाना छोटा हुआ। नई स्क्रीन 1 × 1 से शुरू होती हैं।"
-      ],
-      "vi": [
-        "**Tốc độ:** Connection mở nhanh hơn khoảng 34% và Drawing nhanh hơn khoảng 43%, hoạt ảnh của Drawing mượt hơn.",
-        "**Quy tắc NovaStar:** dòng Output mới trong hộp Wiring (8-bit 650.000, 10/12-bit HDR 320.000 hoặc 3D 325.000 điểm ảnh mỗi cổng Ethernet) và Free topology.",
-        "**Connection và Drawing:** thao tác quét chạm tới màn hình khác sẽ tiếp tục thành cáp, dải Pixel Mapping hiển thị các cổng RJ45 đang dùng, và xóa Custom device không còn hiện Device 1 thứ hai.",
-        "**Hoạt ảnh:** hộp tốc độ mới với mũi tên tiến từng bước, các kỹ thuật viên giúp nhau mà không duỗi dài tay, và cái bắt tay ngắn hơn. Màn hình mới bắt đầu ở 1 × 1."
-      ],
-      "bn": [
-        "**গতি:** Connection প্রায় 34% এবং Drawing প্রায় 43% দ্রুত খোলে, আর Drawing-এর অ্যানিমেশন আরও মসৃণ।",
-        "**NovaStar নিয়ম:** Wiring বাক্সে নতুন Output সারি (প্রতি Ethernet পোর্টে 8-bit 650,000, 10/12-bit HDR 320,000 বা 3D 325,000 পিক্সেল) এবং Free topology।",
-        "**Connection ও Drawing:** অন্য স্ক্রিনে পৌঁছানো সুইপ কেবল হিসেবে চলতে থাকে, Pixel Mapping স্ট্রিপ ব্যবহৃত RJ45 পোর্ট দেখায়, আর Custom device মুছলে আর দ্বিতীয় Device 1 দেখা যায় না।",
-        "**অ্যানিমেশন:** একবারে এক ধাপ এগোনো তীরসহ নতুন গতির বাক্স, টেকনিশিয়ানরা হাত না টেনে একে অপরকে সাহায্য করে, আর করমর্দন ছোট হয়েছে। নতুন স্ক্রিন 1 × 1 থেকে শুরু হয়।"
-      ],
-      "ms": [
-        "**Kelajuan:** Connection dibuka kira-kira 34% lebih pantas dan Drawing kira-kira 43% lebih pantas, dan animasi Drawing lebih lancar.",
-        "**Peraturan NovaStar:** baris Output baharu dalam kotak Wiring (8-bit 650,000, 10/12-bit HDR 320,000 atau 3D 325,000 piksel bagi setiap port Ethernet) dan Free topology.",
-        "**Connection dan Drawing:** sapuan yang sampai ke skrin lain diteruskan sebagai kabel, jalur Pixel Mapping menunjukkan port RJ45 yang digunakan, dan memadam Custom device tidak lagi memaparkan Device 1 kedua.",
-        "**Animasi:** kotak kelajuan baharu dengan anak panah yang bergerak satu langkah setiap kali, juruteknik saling membantu tanpa memanjangkan lengan, dan jabat tangan lebih singkat. Skrin baharu bermula pada 1 × 1."
-      ],
-      "sv": [
-        "**Hastighet:** Connection öppnas cirka 34 % snabbare och Drawing cirka 43 % snabbare, och animationen i Drawing är mjukare.",
-        "**NovaStar-regler:** ny rad Output i Wiring-rutan (8-bit 650 000, 10/12-bit HDR 320 000 eller 3D 325 000 pixlar per Ethernet-port) och Free topology.",
-        "**Connection och Drawing:** ett svep som når en annan skärm fortsätter som kabel, Pixel Mapping-remsan visar RJ45-portarna som används, och att ta bort Custom device visar inte längre en andra Device 1.",
-        "**Animation:** ny hastighetsruta med pilar som går ett steg i taget, teknikerna hjälper varandra utan att sträcka ut armen, och handslaget är kortare. Nya skärmar börjar på 1 × 1."
-      ],
-      "ur": [
-        "**رفتار:** Connection تقریباً 34% اور Drawing تقریباً 43% تیزی سے کھلتا ہے، اور Drawing کی اینیمیشن زیادہ ہموار ہے۔",
-        "**NovaStar کے اصول:** Wiring خانے میں نئی Output سطر (ہر Ethernet پورٹ پر 8-bit 650,000، 10/12-bit HDR 320,000 یا 3D 325,000 پکسل) اور Free topology۔",
-        "**Connection اور Drawing:** دوسری اسکرین تک پہنچنے والا سویپ کیبل کے طور پر جاری رہتا ہے، Pixel Mapping پٹی استعمال میں RJ45 پورٹس دکھاتی ہے، اور Custom device حذف کرنے پر اب دوسرا Device 1 نظر نہیں آتا۔",
-        "**اینیمیشن:** ایک وقت میں ایک قدم چلنے والے تیروں کے ساتھ نیا رفتار خانہ، تکنیکی کارکن بازو کھینچے بغیر ایک دوسرے کی مدد کرتے ہیں، اور مصافحہ مختصر ہو گیا۔ نئی اسکرینیں 1 × 1 سے شروع ہوتی ہیں۔"
-      ],
-      "sw": [
-        "**Kasi:** Connection hufunguka takriban 34% haraka zaidi na Drawing takriban 43% haraka zaidi, na uhuishaji wa Drawing ni laini zaidi.",
-        "**Kanuni za NovaStar:** mstari mpya wa Output kwenye kisanduku cha Wiring (8-bit 650,000, 10/12-bit HDR 320,000 au 3D 325,000 pikseli kwa kila mlango wa Ethernet) na Free topology.",
-        "**Connection na Drawing:** ufagiaji unaofika skrini nyingine huendelea kama kebo, ukanda wa Pixel Mapping huonyesha milango ya RJ45 inayotumika, na kufuta Custom device hakuonyeshi tena Device 1 ya pili.",
-        "**Uhuishaji:** kisanduku kipya cha kasi chenye mishale inayosogea hatua moja kwa wakati, mafundi husaidiana bila kunyoosha mkono, na kupeana mikono ni kufupi zaidi. Skrini mpya huanza kwa 1 × 1."
-      ],
-      "gn": [
-        "**Pya’ekue:** Connection ojepe’a 34% rupi pya’eve ha Drawing 43% rupi pya’eve, ha Drawing animación oiko porãve.",
-        "**NovaStar rembiapoukapy:** Output línea pyahu Wiring caja-pe (8-bit 650.000, 10/12-bit HDR 320.000 térã 3D 325.000 píxel peteĩteĩ puerto Ethernet-pe) ha Free topology.",
-        "**Connection ha Drawing:** pe barrido og̃uahẽva ambue pantalla-pe osegi cable ramo, Pixel Mapping franja ohechauka umi puerto RJ45 ojeporúva, ha Custom device ojeguenohẽvo ndojehechaukavéima mokõiha Device 1.",
-        "**Animación:** caja pyahu velocidad-pe g̃uarã umi flecha ndive oguatáva peteĩ paso peteĩ jey, técnico-kuéra oipytyvõ ojupe ipo oipysóre’ỹ, ha pe ñopoano mbyky’ive. Pantalla pyahu oñepyrũ 1 × 1-pe."
-      ],
-      "he": [
-        "**מהירות:** ה-Connection נפתח מהר יותר בכ-34% וה-Drawing מהר יותר בכ-43%, והאנימציה ב-Drawing חלקה יותר.",
-        "**כללי NovaStar:** שורת Output חדשה בתיבת Wiring (8-bit 650,000, 10/12-bit HDR 320,000 או 3D 325,000 פיקסלים לכל יציאת Ethernet) ו-Free topology.",
-        "**Connection ו-Drawing:** סריקה שמגיעה למסך אחר ממשיכה ככבל, רצועת ה-Pixel Mapping מציגה את יציאות ה-RJ45 שבשימוש, ומחיקת ה-Custom device כבר לא מציגה Device 1 שני.",
-        "**אנימציה:** תיבת מהירות חדשה עם חצים שמתקדמים צעד אחד בכל פעם, הטכנאים עוזרים זה לזה בלי למתוח את היד, ולחיצת היד קצרה יותר. מסכים חדשים מתחילים ב-1 × 1."
-      ],
-      "lv": [
-        "**Ātrums:** Connection atveras aptuveni par 34% ātrāk un Drawing aptuveni par 43% ātrāk, un Drawing animācija ir plūdenāka.",
-        "**NovaStar noteikumi:** jauna rinda Output lodziņā Wiring (8-bit 650 000, 10/12-bit HDR 320 000 vai 3D 325 000 pikseļu uz Ethernet portu) un Free topology.",
-        "**Connection un Drawing:** vilkšana, kas sasniedz citu ekrānu, turpinās kā kabelis, Pixel Mapping josla rāda izmantotos RJ45 portus, un Custom device dzēšana vairs nerāda otru Device 1.",
-        "**Animācija:** jauns ātruma lodziņš ar bultiņām, kas pārvietojas pa vienam solim, tehniķi palīdz viens otram, nestiepjot roku, un rokasspiediens ir īsāks. Jauni ekrāni sākas ar 1 × 1."
-      ],
-      "fa": [
-        "**سرعت:** Connection حدود 34% و Drawing حدود 43% سریع‌تر باز می‌شوند و انیمیشن Drawing روان‌تر است.",
-        "**قوانین NovaStar:** سطر جدید Output در کادر Wiring (8-bit 650,000، 10/12-bit HDR 320,000 یا 3D 325,000 پیکسل برای هر پورت Ethernet) و Free topology.",
-        "**Connection و Drawing:** کشیدنی که به صفحه‌ای دیگر برسد به‌صورت کابل ادامه می‌یابد، نوار Pixel Mapping پورت‌های RJ45 در حال استفاده را نشان می‌دهد و حذف Custom device دیگر Device 1 دوم نشان نمی‌دهد.",
-        "**انیمیشن:** کادر سرعت جدید با پیکان‌هایی که هر بار یک گام جلو می‌روند، تکنسین‌ها بدون کشیدن دست به هم کمک می‌کنند و دست دادن کوتاه‌تر شده است. صفحه‌های جدید از 1 × 1 شروع می‌شوند."
-      ],
-      "pl": [
-        "**Szybkość:** Connection otwiera się o około 34% szybciej, a Drawing o około 43% szybciej, a animacja w Drawing jest płynniejsza.",
-        "**Zasady NovaStar:** nowy wiersz Output w polu Wiring (8-bit 650 000, 10/12-bit HDR 320 000 lub 3D 325 000 pikseli na port Ethernet) oraz Free topology.",
-        "**Connection i Drawing:** przeciągnięcie, które dochodzi do innego ekranu, kontynuuje się jako kabel, pasek Pixel Mapping pokazuje używane porty RJ45, a usunięcie Custom device nie pokazuje już drugiego Device 1.",
-        "**Animacja:** nowe pole prędkości ze strzałkami przesuwającymi o jeden krok, technicy pomagają sobie bez wyciągania ręki, a uścisk dłoni jest krótszy. Nowe ekrany zaczynają się od 1 × 1."
-      ],
-      "uk": [
-        "**Швидкість:** Connection відкривається приблизно на 34% швидше, а Drawing — приблизно на 43% швидше; анімація в Drawing плавніша.",
-        "**Правила NovaStar:** новий рядок Output у блоці Wiring (8-bit 650 000, 10/12-bit HDR 320 000 або 3D 325 000 пікселів на порт Ethernet) і Free topology.",
-        "**Connection і Drawing:** виділення протягуванням, що доходить до іншого екрана, продовжується як кабель; смуга Pixel Mapping показує зайняті порти RJ45; видалення Custom device більше не показує другий Device 1.",
-        "**Анімація:** новий блок швидкості зі стрілками, що зсувають на один крок; техніки допомагають одне одному, не витягуючи руку, а рукостискання коротше. Нові екрани починаються з 1 × 1."
-      ],
-      "ca": [
-        "**Velocitat:** la Connection s’obre prop d’un 34% més ràpid i el Drawing prop d’un 43% més ràpid, i l’animació del Drawing és més fluida.",
-        "**Regles NovaStar:** nova línia Output al quadre Wiring (8-bit 650.000, 10/12-bit HDR 320.000 o 3D 325.000 píxels per port Ethernet) i Free topology.",
-        "**Connection i Drawing:** un escombratge que arriba a una altra pantalla continua com a cable, la franja del Pixel Mapping mostra els ports RJ45 en ús i esborrar el Custom device ja no mostra un segon Device 1.",
-        "**Animació:** nou quadre de velocitat amb fletxes que avancen un pas cada vegada, els tècnics s’ajuden sense estirar el braç i l’encaixada de mans és més curta. Les pantalles noves comencen en 1 × 1."
-      ],
-      "cs": [
-        "**Rychlost:** Connection se otevírá asi o 34 % rychleji a Drawing asi o 43 % rychleji a animace v Drawing je plynulejší.",
-        "**Pravidla NovaStar:** nový řádek Output v poli Wiring (8-bit 650 000, 10/12-bit HDR 320 000 nebo 3D 325 000 pixelů na port Ethernet) a Free topology.",
-        "**Connection a Drawing:** tažení, které dosáhne jiné obrazovky, pokračuje jako kabel, pruh Pixel Mapping ukazuje použité porty RJ45 a smazání Custom device už nezobrazí druhé Device 1.",
-        "**Animace:** nové pole rychlosti se šipkami, které posouvají o jeden krok, technici si pomáhají bez natahování paže a podání ruky je kratší. Nové obrazovky začínají na 1 × 1."
-      ],
-      "fi": [
-        "**Nopeus:** Connection avautuu noin 34 % ja Drawing noin 43 % nopeammin, ja Drawingin animaatio on sujuvampi.",
-        "**NovaStar-säännöt:** uusi Output-rivi Wiring-ruudussa (8-bit 650 000, 10/12-bit HDR 320 000 tai 3D 325 000 pikseliä Ethernet-porttia kohden) ja Free topology.",
-        "**Connection ja Drawing:** toiselle näytölle ulottuva pyyhkäisy jatkuu kaapelina, Pixel Mapping -nauha näyttää käytössä olevat RJ45-portit, eikä Custom devicen poistaminen enää näytä toista Device 1:tä.",
-        "**Animaatio:** uusi nopeusruutu nuolilla, jotka siirtyvät askeleen kerrallaan, teknikot auttavat toisiaan venyttämättä kättä, ja kättely on lyhyempi. Uudet näytöt alkavat koosta 1 × 1."
-      ],
-      "el": [
-        "**Ταχύτητα:** το Connection ανοίγει περίπου 34% πιο γρήγορα και το Drawing περίπου 43% πιο γρήγορα, και η κίνηση στο Drawing είναι πιο ομαλή.",
-        "**Κανόνες NovaStar:** νέα γραμμή Output στο πλαίσιο Wiring (8-bit 650.000, 10/12-bit HDR 320.000 ή 3D 325.000 pixel ανά θύρα Ethernet) και Free topology.",
-        "**Connection και Drawing:** μια σάρωση που φτάνει σε άλλη οθόνη συνεχίζει ως καλώδιο, η λωρίδα του Pixel Mapping δείχνει τις θύρες RJ45 σε χρήση, και η διαγραφή του Custom device δεν εμφανίζει πια δεύτερο Device 1.",
-        "**Κίνηση:** νέο πλαίσιο ταχύτητας με βέλη που προχωρούν ένα βήμα τη φορά, οι τεχνικοί βοηθούν ο ένας τον άλλον χωρίς να τεντώνουν το χέρι, και η χειραψία είναι πιο σύντομη. Οι νέες οθόνες ξεκινούν από 1 × 1."
-      ],
-      "ha": [
-        "**Sauri:** Connection yana buɗewa da kusan 34% da sauri, Drawing kuma da kusan 43%, kuma motsin Drawing ya fi santsi.",
-        "**Dokokin NovaStar:** sabon layin Output a akwatin Wiring (8-bit 650,000, 10/12-bit HDR 320,000 ko 3D 325,000 pikseli a kowace tashar Ethernet) da Free topology.",
-        "**Connection da Drawing:** jan zaɓi da ya kai wani allo yana ci gaba a matsayin kebul, zirin Pixel Mapping yana nuna tashoshin RJ45 da ake amfani da su, kuma share Custom device ba ya ƙara nuna Device 1 na biyu.",
-        "**Motsi:** sabon akwatin sauri mai kibiyoyi da ke tafiya mataki ɗaya a lokaci guda, masu fasaha suna taimakon juna ba tare da miƙa hannu ba, kuma musafaha ta fi gajarta. Sabbin allo suna farawa daga 1 × 1."
-      ],
-      "ro": [
-        "**Viteză:** Connection se deschide cu aproximativ 34% mai repede și Drawing cu aproximativ 43% mai repede, iar animația din Drawing este mai fluidă.",
-        "**Reguli NovaStar:** linie nouă Output în caseta Wiring (8-bit 650.000, 10/12-bit HDR 320.000 sau 3D 325.000 pixeli pe port Ethernet) și Free topology.",
-        "**Connection și Drawing:** o selecție prin glisare care ajunge la alt ecran continuă ca un cablu, banda Pixel Mapping arată porturile RJ45 folosite, iar ștergerea Custom device nu mai afișează un al doilea Device 1.",
-        "**Animație:** casetă nouă de viteză cu săgeți care avansează câte un pas, tehnicienii se ajută fără să-și întindă brațul, iar strângerea de mână este mai scurtă. Ecranele noi încep de la 1 × 1."
-      ],
-      "yo": [
-        "**Iyára:** Connection ń ṣí ní nǹkan bí 34% yára jù, Drawing sì ń ṣí ní nǹkan bí 43% yára jù, ìṣípòpadà Drawing sì ti dán mọ́rán sí i.",
-        "**Àwọn òfin NovaStar:** ìlà Output tuntun nínú àpótí Wiring (8-bit 650,000, 10/12-bit HDR 320,000 tàbí 3D 325,000 píksẹ́ẹ̀lì fún ibùdó Ethernet kọ̀ọ̀kan) àti Free topology.",
-        "**Connection àti Drawing:** fífà tí ó dé ojú-ìbòjú mìíràn ń tẹ̀síwájú bí kébù, ìlà Pixel Mapping ń fi àwọn ibùdó RJ45 tí a ń lò hàn, píparẹ́ Custom device kò sì tún fi Device 1 kejì hàn mọ́.",
-        "**Ìṣípòpadà:** àpótí iyára tuntun pẹ̀lú àwọn ọfà tí ń lọ ní ìgbésẹ̀ kan ní àkókò kan, àwọn onímọ̀-ẹ̀rọ ń ran ara wọn lọ́wọ́ láìna apá wọn, ìbọwọ́ sì ti kúrú sí i. Àwọn ojú-ìbòjú tuntun ń bẹ̀rẹ̀ ní 1 × 1."
-      ],
-      "zu": [
-        "**Isivinini:** i-Connection ivuleka cishe ngo-34% ngokushesha kanti i-Drawing cishe ngo-43%, futhi i-animation ye-Drawing ibushelelezi kakhulu.",
-        "**Imithetho ye-NovaStar:** umugqa omusha we-Output ebhokisini le-Wiring (8-bit 650,000, 10/12-bit HDR 320,000 noma 3D 325,000 amaphikseli ngembobo ngayinye ye-Ethernet) ne-Free topology.",
-        "**I-Connection ne-Drawing:** ukushanela okufika kwesinye isikrini kuqhubeka njengekhebula, umucu we-Pixel Mapping ukhombisa izimbobo ze-RJ45 ezisetshenziswayo, futhi ukususa i-Custom device akusabonisi i-Device 1 yesibili.",
-        "**I-animation:** ibhokisi elisha lesivinini elinemicibisholo ehamba isinyathelo esisodwa ngesikhathi, ochwepheshe basizana ngaphandle kokwelula ingalo, futhi ukubingelelana ngezandla kufushane. Izikrini ezintsha ziqala ku-1 × 1."
-      ],
-      "fil": [
-        "**Bilis:** mga 34% na mas mabilis bumukas ang Connection at mga 43% na mas mabilis ang Drawing, at mas makinis ang animation ng Drawing.",
-        "**Mga patakaran ng NovaStar:** bagong linyang Output sa kahon ng Wiring (8-bit 650,000, 10/12-bit HDR 320,000 o 3D 325,000 pixel bawat Ethernet port) at Free topology.",
-        "**Connection at Drawing:** ang sweep na umaabot sa ibang screen ay nagpapatuloy bilang kable, ipinapakita ng strip ng Pixel Mapping ang mga RJ45 port na ginagamit, at ang pagbura sa Custom device ay hindi na nagpapakita ng ikalawang Device 1.",
-        "**Animation:** bagong kahon ng bilis na may mga arrow na umuusad nang isang hakbang bawat pindot, nagtutulungan ang mga technician nang hindi iniuunat ang braso, at mas maikli ang pakikipagkamay. Nagsisimula sa 1 × 1 ang mga bagong screen."
-      ],
-      "ta": [
-        "**வேகம்:** Connection சுமார் 34% வேகமாகவும் Drawing சுமார் 43% வேகமாகவும் திறக்கின்றன; Drawing அனிமேஷன் மேலும் மென்மையாக உள்ளது.",
-        "**NovaStar விதிகள்:** Wiring பெட்டியில் புதிய Output வரி (ஒவ்வொரு Ethernet போர்ட்டிற்கும் 8-bit 650,000, 10/12-bit HDR 320,000 அல்லது 3D 325,000 பிக்சல்கள்) மற்றும் Free topology.",
-        "**Connection மற்றும் Drawing:** வேறொரு திரையை அடையும் இழுப்பு கேபிளாகத் தொடர்கிறது, Pixel Mapping பட்டை பயன்பாட்டில் உள்ள RJ45 போர்ட்களைக் காட்டுகிறது, Custom device-ஐ நீக்கினால் இரண்டாவது Device 1 இனி தோன்றாது.",
-        "**அனிமேஷன்:** ஒரு நேரத்தில் ஒரு படி நகரும் அம்புகளுடன் புதிய வேகப் பெட்டி, தொழில்நுட்பவியலாளர்கள் கையை நீட்டாமல் ஒருவருக்கொருவர் உதவுகிறார்கள், கைகுலுக்கல் சுருக்கமாகியுள்ளது. புதிய திரைகள் 1 × 1 இல் தொடங்குகின்றன."
-      ],
-      "te": [
-        "**వేగం:** Connection సుమారు 34% వేగంగా, Drawing సుమారు 43% వేగంగా తెరుచుకుంటాయి; Drawing యానిమేషన్ మరింత సాఫీగా ఉంటుంది.",
-        "**NovaStar నియమాలు:** Wiring పెట్టెలో కొత్త Output వరుస (ప్రతి Ethernet పోర్ట్‌కు 8-bit 650,000, 10/12-bit HDR 320,000 లేదా 3D 325,000 పిక్సెల్‌లు) మరియు Free topology.",
-        "**Connection, Drawing:** మరో స్క్రీన్‌ను చేరే స్వీప్ కేబుల్‌గా కొనసాగుతుంది, Pixel Mapping పట్టీ వాడుకలో ఉన్న RJ45 పోర్ట్‌లను చూపిస్తుంది, Custom device ను తొలగిస్తే ఇక రెండో Device 1 కనిపించదు.",
-        "**యానిమేషన్:** ఒక్కోసారి ఒక అడుగు కదిలే బాణాలతో కొత్త వేగం పెట్టె, సాంకేతిక నిపుణులు చేయి చాచకుండా ఒకరికొకరు సహాయం చేస్తారు, కరచాలనం చిన్నదైంది. కొత్త స్క్రీన్‌లు 1 × 1 నుండి మొదలవుతాయి."
-      ],
-      "mr": [
-        "**वेग:** Connection सुमारे 34% आणि Drawing सुमारे 43% वेगाने उघडतो, आणि Drawing चे अ‍ॅनिमेशन अधिक सहज आहे.",
-        "**NovaStar नियम:** Wiring चौकटीत नवी Output ओळ (प्रत्येक Ethernet पोर्टसाठी 8-bit 650,000, 10/12-bit HDR 320,000 किंवा 3D 325,000 पिक्सेल) आणि Free topology.",
-        "**Connection आणि Drawing:** दुसऱ्या स्क्रीनपर्यंत पोहोचणारा स्वीप केबल म्हणून पुढे चालू राहतो, Pixel Mapping पट्टी वापरात असलेले RJ45 पोर्ट दाखवते, आणि Custom device हटवल्यावर आता दुसरा Device 1 दिसत नाही.",
-        "**अ‍ॅनिमेशन:** एका वेळी एक पाऊल पुढे सरकणाऱ्या बाणांसह नवी वेग चौकट, तंत्रज्ञ हात न ताणता एकमेकांना मदत करतात, आणि हस्तांदोलन लहान झाले आहे. नवे स्क्रीन 1 × 1 पासून सुरू होतात."
-      ],
-      "da": [
-        "**Hastighed:** Connection åbner ca. 34 % hurtigere og Drawing ca. 43 % hurtigere, og animationen i Drawing er mere glidende.",
-        "**NovaStar-regler:** ny linje Output i Wiring-feltet (8-bit 650.000, 10/12-bit HDR 320.000 eller 3D 325.000 pixels pr. Ethernet-port) og Free topology.",
-        "**Connection og Drawing:** et træk, der når en anden skærm, fortsætter som kabel, Pixel Mapping-båndet viser de RJ45-porte, der er i brug, og sletning af Custom device viser ikke længere en anden Device 1.",
-        "**Animation:** nyt hastighedsfelt med pile, der går ét trin ad gangen, teknikerne hjælper hinanden uden at strække armen, og håndtrykket er kortere. Nye skærme starter på 1 × 1."
-      ],
-      "nb": [
-        "**Hastighet:** Connection åpnes omtrent 34 % raskere og Drawing omtrent 43 % raskere, og animasjonen i Drawing er jevnere.",
-        "**NovaStar-regler:** ny linje Output i Wiring-boksen (8-bit 650 000, 10/12-bit HDR 320 000 eller 3D 325 000 piksler per Ethernet-port) og Free topology.",
-        "**Connection og Drawing:** et sveip som når en annen skjerm, fortsetter som kabel, Pixel Mapping-stripen viser RJ45-portene som er i bruk, og sletting av Custom device viser ikke lenger en andre Device 1.",
-        "**Animasjon:** ny hastighetsboks med piler som går ett steg om gangen, teknikerne hjelper hverandre uten å strekke armen, og håndtrykket er kortere. Nye skjermer starter på 1 × 1."
-      ],
-      "lt": [
-        "**Greitis:** Connection atsidaro maždaug 34 % greičiau, o Drawing – maždaug 43 % greičiau, ir Drawing animacija sklandesnė.",
-        "**NovaStar taisyklės:** nauja eilutė Output langelyje Wiring (8-bit 650 000, 10/12-bit HDR 320 000 arba 3D 325 000 pikselių vienam Ethernet prievadui) ir Free topology.",
-        "**Connection ir Drawing:** braukimas, pasiekęs kitą ekraną, tęsiasi kaip kabelis, Pixel Mapping juosta rodo naudojamus RJ45 prievadus, o ištrynus Custom device nebeatsiranda antras Device 1.",
-        "**Animacija:** naujas greičio langelis su rodyklėmis, kurios juda po vieną žingsnį, technikai padeda vienas kitam neištiesdami rankos, o rankos paspaudimas trumpesnis. Nauji ekranai prasideda nuo 1 × 1."
-      ],
-      "et": [
-        "**Kiirus:** Connection avaneb umbes 34% ja Drawing umbes 43% kiiremini ning Drawingu animatsioon on sujuvam.",
-        "**NovaStari reeglid:** uus Output rida Wiring-kastis (8-bit 650 000, 10/12-bit HDR 320 000 või 3D 325 000 pikslit Etherneti pordi kohta) ja Free topology.",
-        "**Connection ja Drawing:** teise ekraanini ulatuv lohistus jätkub kaablina, Pixel Mapping riba näitab kasutusel olevaid RJ45 porte ning Custom device’i kustutamine ei näita enam teist Device 1.",
-        "**Animatsioon:** uus kiiruse kast nooltega, mis liiguvad ühe sammu korraga, tehnikud aitavad üksteist kätt välja sirutamata ja käepigistus on lühem. Uued ekraanid algavad suurusest 1 × 1."
-      ],
-      "sk": [
-        "**Rýchlosť:** Connection sa otvára asi o 34 % rýchlejšie a Drawing asi o 43 % rýchlejšie a animácia v Drawing je plynulejšia.",
-        "**Pravidlá NovaStar:** nový riadok Output v poli Wiring (8-bit 650 000, 10/12-bit HDR 320 000 alebo 3D 325 000 pixelov na port Ethernet) a Free topology.",
-        "**Connection a Drawing:** ťahanie, ktoré dosiahne inú obrazovku, pokračuje ako kábel, pás Pixel Mapping ukazuje používané porty RJ45 a zmazanie Custom device už nezobrazí druhé Device 1.",
-        "**Animácia:** nové pole rýchlosti so šípkami, ktoré posúvajú o jeden krok, technici si pomáhajú bez naťahovania ruky a podanie ruky je kratšie. Nové obrazovky začínajú na 1 × 1."
-      ],
-      "bg": [
-        "**Скорост:** Connection се отваря с около 34% по-бързо, а Drawing — с около 43% по-бързо, и анимацията в Drawing е по-плавна.",
-        "**Правила на NovaStar:** нов ред Output в полето Wiring (8-bit 650 000, 10/12-bit HDR 320 000 или 3D 325 000 пиксела на Ethernet порт) и Free topology.",
-        "**Connection и Drawing:** плъзгане, което достигне друг екран, продължава като кабел, лентата на Pixel Mapping показва използваните RJ45 портове, а изтриването на Custom device вече не показва втори Device 1.",
-        "**Анимация:** ново поле за скорост със стрелки, които местят с една стъпка, техниците си помагат, без да протягат ръка, а ръкостискането е по-кратко. Новите екрани започват от 1 × 1."
-      ],
-      "sr": [
-        "**Брзина:** Connection се отвара око 34% брже, а Drawing око 43% брже, и анимација у Drawing-у је глаткија.",
-        "**Правила NovaStar:** нови ред Output у пољу Wiring (8-bit 650.000, 10/12-bit HDR 320.000 или 3D 325.000 пиксела по Ethernet порту) и Free topology.",
-        "**Connection и Drawing:** превлачење које стигне до другог екрана наставља се као кабл, трака Pixel Mapping приказује RJ45 портове у употреби, а брисање Custom device више не приказује други Device 1.",
-        "**Анимација:** ново поље брзине са стрелицама које померају за један корак, техничари помажу један другом без истезања руке, а руковање је краће. Нови екрани почињу од 1 × 1."
-      ],
-      "hr": [
-        "**Brzina:** Connection se otvara oko 34 % brže, a Drawing oko 43 % brže, i animacija u Drawingu je glađa.",
-        "**Pravila NovaStar:** novi redak Output u okviru Wiring (8-bit 650.000, 10/12-bit HDR 320.000 ili 3D 325.000 piksela po Ethernet priključku) i Free topology.",
-        "**Connection i Drawing:** povlačenje koje dosegne drugi zaslon nastavlja se kao kabel, traka Pixel Mapping prikazuje RJ45 priključke u upotrebi, a brisanje Custom devicea više ne prikazuje drugi Device 1.",
-        "**Animacija:** novi okvir brzine sa strelicama koje pomiču za jedan korak, tehničari si pomažu bez istezanja ruke, a rukovanje je kraće. Novi zasloni počinju od 1 × 1."
-      ],
-      "gu": [
-        "**ઝડપ:** Connection લગભગ 34% અને Drawing લગભગ 43% ઝડપથી ખૂલે છે, અને Drawing નું એનિમેશન વધુ સરળ છે.",
-        "**NovaStar નિયમો:** Wiring બૉક્સમાં નવી Output પંક્તિ (દરેક Ethernet પોર્ટ માટે 8-bit 650,000, 10/12-bit HDR 320,000 અથવા 3D 325,000 પિક્સેલ) અને Free topology.",
-        "**Connection અને Drawing:** બીજી સ્ક્રીન સુધી પહોંચતી સ્વીપ કેબલ તરીકે ચાલુ રહે છે, Pixel Mapping પટ્ટી વપરાશમાં રહેલા RJ45 પોર્ટ બતાવે છે, અને Custom device કાઢી નાખવાથી હવે બીજું Device 1 દેખાતું નથી.",
-        "**એનિમેશન:** એક વખતમાં એક પગલું ખસતા તીર સાથે નવું ઝડપ બૉક્સ, ટેકનિશિયન હાથ ખેંચ્યા વગર એકબીજાને મદદ કરે છે, અને હાથ મિલાવવું ટૂંકું થયું છે. નવી સ્ક્રીન 1 × 1 થી શરૂ થાય છે."
-      ],
-      "pa": [
-        "**ਰਫ਼ਤਾਰ:** Connection ਲਗਭਗ 34% ਅਤੇ Drawing ਲਗਭਗ 43% ਤੇਜ਼ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਅਤੇ Drawing ਦੀ ਐਨੀਮੇਸ਼ਨ ਹੋਰ ਸੁਚੱਜੀ ਹੈ।",
-        "**NovaStar ਨਿਯਮ:** Wiring ਡੱਬੇ ਵਿੱਚ ਨਵੀਂ Output ਲਾਈਨ (ਹਰ Ethernet ਪੋਰਟ ਲਈ 8-bit 650,000, 10/12-bit HDR 320,000 ਜਾਂ 3D 325,000 ਪਿਕਸਲ) ਅਤੇ Free topology।",
-        "**Connection ਅਤੇ Drawing:** ਦੂਜੀ ਸਕ੍ਰੀਨ ਤੱਕ ਪਹੁੰਚਣ ਵਾਲਾ ਸਵੀਪ ਕੇਬਲ ਵਜੋਂ ਜਾਰੀ ਰਹਿੰਦਾ ਹੈ, Pixel Mapping ਪੱਟੀ ਵਰਤੋਂ ਵਿੱਚ RJ45 ਪੋਰਟ ਦਿਖਾਉਂਦੀ ਹੈ, ਅਤੇ Custom device ਮਿਟਾਉਣ ਨਾਲ ਹੁਣ ਦੂਜਾ Device 1 ਨਹੀਂ ਦਿਸਦਾ।",
-        "**ਐਨੀਮੇਸ਼ਨ:** ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਕਦਮ ਚੱਲਣ ਵਾਲੇ ਤੀਰਾਂ ਨਾਲ ਨਵਾਂ ਰਫ਼ਤਾਰ ਡੱਬਾ, ਤਕਨੀਸ਼ੀਅਨ ਬਾਂਹ ਖਿੱਚੇ ਬਿਨਾਂ ਇੱਕ-ਦੂਜੇ ਦੀ ਮਦਦ ਕਰਦੇ ਹਨ, ਅਤੇ ਹੱਥ ਮਿਲਾਉਣਾ ਛੋਟਾ ਹੋਇਆ। ਨਵੀਆਂ ਸਕ੍ਰੀਨਾਂ 1 × 1 ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।"
-      ],
-      "kn": [
-        "**ವೇಗ:** Connection ಸುಮಾರು 34% ಮತ್ತು Drawing ಸುಮಾರು 43% ವೇಗವಾಗಿ ತೆರೆಯುತ್ತವೆ, ಮತ್ತು Drawing ಅನಿಮೇಶನ್ ಇನ್ನಷ್ಟು ಸುಗಮವಾಗಿದೆ.",
-        "**NovaStar ನಿಯಮಗಳು:** Wiring ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಹೊಸ Output ಸಾಲು (ಪ್ರತಿ Ethernet ಪೋರ್ಟ್‌ಗೆ 8-bit 650,000, 10/12-bit HDR 320,000 ಅಥವಾ 3D 325,000 ಪಿಕ್ಸೆಲ್‌ಗಳು) ಮತ್ತು Free topology.",
-        "**Connection ಮತ್ತು Drawing:** ಇನ್ನೊಂದು ಪರದೆಯನ್ನು ತಲುಪುವ ಸ್ವೀಪ್ ಕೇಬಲ್ ಆಗಿ ಮುಂದುವರಿಯುತ್ತದೆ, Pixel Mapping ಪಟ್ಟಿ ಬಳಕೆಯಲ್ಲಿರುವ RJ45 ಪೋರ್ಟ್‌ಗಳನ್ನು ತೋರಿಸುತ್ತದೆ, ಮತ್ತು Custom device ಅಳಿಸಿದರೆ ಇನ್ನು ಎರಡನೇ Device 1 ಕಾಣುವುದಿಲ್ಲ.",
-        "**ಅನಿಮೇಶನ್:** ಒಂದು ಬಾರಿಗೆ ಒಂದು ಹೆಜ್ಜೆ ಚಲಿಸುವ ಬಾಣಗಳೊಂದಿಗೆ ಹೊಸ ವೇಗದ ಪೆಟ್ಟಿಗೆ, ತಂತ್ರಜ್ಞರು ಕೈ ಚಾಚದೆ ಪರಸ್ಪರ ಸಹಾಯ ಮಾಡುತ್ತಾರೆ, ಮತ್ತು ಹಸ್ತಲಾಘವ ಚಿಕ್ಕದಾಗಿದೆ. ಹೊಸ ಪರದೆಗಳು 1 × 1 ರಿಂದ ಆರಂಭವಾಗುತ್ತವೆ."
-      ],
-      "ne": [
-        "**गति:** Connection लगभग 34% र Drawing लगभग 43% छिटो खुल्छ, र Drawing को एनिमेसन अझ सहज छ।",
-        "**NovaStar नियमहरू:** Wiring बाकसमा नयाँ Output पङ्क्ति (प्रत्येक Ethernet पोर्टमा 8-bit 650,000, 10/12-bit HDR 320,000 वा 3D 325,000 पिक्सेल) र Free topology।",
-        "**Connection र Drawing:** अर्को स्क्रिनसम्म पुग्ने स्वीप केबलको रूपमा जारी रहन्छ, Pixel Mapping पट्टीले प्रयोगमा रहेका RJ45 पोर्टहरू देखाउँछ, र Custom device मेटाउँदा अब दोस्रो Device 1 देखिँदैन।",
-        "**एनिमेसन:** एक पटकमा एक कदम सर्ने तीरसहितको नयाँ गति बाकस, प्राविधिकहरू हात नतानी एकअर्कालाई सहयोग गर्छन्, र हात मिलाउने छोटो भयो। नयाँ स्क्रिनहरू 1 × 1 बाट सुरु हुन्छन्।"
-      ],
-      "km": [
-        "**ល្បឿន:** Connection បើកលឿនជាងប្រហែល 34% ហើយ Drawing លឿនជាងប្រហែល 43% ហើយចលនានៅក្នុង Drawing រលូនជាងមុន។",
-        "**ច្បាប់ NovaStar:** បន្ទាត់ Output ថ្មីក្នុងប្រអប់ Wiring (8-bit 650,000, 10/12-bit HDR 320,000 ឬ 3D 325,000 ភីកសែលក្នុងមួយច្រក Ethernet) និង Free topology។",
-        "**Connection និង Drawing:** ការអូសដែលទៅដល់អេក្រង់ផ្សេងបន្តជាខ្សែកាប ឆ្នូត Pixel Mapping បង្ហាញច្រក RJ45 ដែលកំពុងប្រើ ហើយការលុប Custom device លែងបង្ហាញ Device 1 ទីពីរទៀតហើយ។",
-        "**ចលនា:** ប្រអប់ល្បឿនថ្មីមានព្រួញដែលផ្លាស់ទីម្តងមួយជំហាន អ្នកបច្ចេកទេសជួយគ្នាដោយមិនលាតដៃ ហើយការចាប់ដៃខ្លីជាងមុន។ អេក្រង់ថ្មីចាប់ផ្តើមពី 1 × 1។"
-      ],
-      "kk": [
-        "**Жылдамдық:** Connection шамамен 34%, Drawing шамамен 43% жылдамырақ ашылады, ал Drawing анимациясы бірқалыпты болды.",
-        "**NovaStar ережелері:** Wiring өрісінде жаңа Output жолы (әр Ethernet портына 8-bit 650 000, 10/12-bit HDR 320 000 немесе 3D 325 000 пиксель) және Free topology.",
-        "**Connection және Drawing:** басқа экранға жеткен сүйреу кабель ретінде жалғасады, Pixel Mapping жолағы пайдаланылып жатқан RJ45 порттарын көрсетеді, ал Custom device жойылғанда екінші Device 1 енді көрінбейді.",
-        "**Анимация:** бір қадамнан жылжитын көрсеткілері бар жаңа жылдамдық өрісі, техниктер қолын созбай бір-біріне көмектеседі, қол алысу қысқарды. Жаңа экрандар 1 × 1-ден басталады."
-      ],
-      "uz": [
-        "**Tezlik:** Connection taxminan 34% va Drawing taxminan 43% tezroq ochiladi, Drawing animatsiyasi esa silliqroq.",
-        "**NovaStar qoidalari:** Wiring oynasida yangi Output qatori (har bir Ethernet porti uchun 8-bit 650 000, 10/12-bit HDR 320 000 yoki 3D 325 000 piksel) va Free topology.",
-        "**Connection va Drawing:** boshqa ekranga yetgan surish kabel sifatida davom etadi, Pixel Mapping tasmasi ishlatilayotgan RJ45 portlarini ko‘rsatadi, Custom device o‘chirilganda endi ikkinchi Device 1 paydo bo‘lmaydi.",
-        "**Animatsiya:** bir vaqtda bir qadam suradigan o‘qli yangi tezlik oynasi, texniklar qo‘lini cho‘zmasdan bir-biriga yordam beradi, qo‘l berib ko‘rishish qisqardi. Yangi ekranlar 1 × 1 dan boshlanadi."
-      ],
-      "am": [
-        "**ፍጥነት:** Connection በግምት 34% እና Drawing በግምት 43% በፍጥነት ይከፈታሉ፣ የDrawing እንቅስቃሴም ይበልጥ ለስላሳ ሆኗል።",
-        "**የNovaStar ደንቦች:** በWiring ሳጥን ውስጥ አዲስ የOutput መስመር (ለእያንዳንዱ Ethernet ወደብ 8-bit 650,000፣ 10/12-bit HDR 320,000 ወይም 3D 325,000 ፒክሰል) እና Free topology።",
-        "**Connection እና Drawing:** ሌላ ማያ የሚደርስ መጥረግ እንደ ገመድ ይቀጥላል፣ የPixel Mapping ሰንበር በጥቅም ላይ ያሉትን RJ45 ወደቦች ያሳያል፣ Custom device ሲሰረዝም ሁለተኛ Device 1 ከእንግዲህ አይታይም።",
-        "**እንቅስቃሴ:** በአንድ ጊዜ አንድ እርምጃ የሚሄዱ ቀስቶች ያሉት አዲስ የፍጥነት ሳጥን፣ ቴክኒሻኖቹ ክንዳቸውን ሳይዘረጉ ይረዳዳሉ፣ መጨባበጡም አጭር ሆኗል። አዲስ ማያዎች ከ1 × 1 ይጀምራሉ።"
-      ],
-      "sl": [
-        "**Hitrost:** Connection se odpre približno 34 % hitreje, Drawing pa približno 43 % hitreje, animacija v Drawing pa je bolj gladka.",
-        "**Pravila NovaStar:** nova vrstica Output v polju Wiring (8-bit 650.000, 10/12-bit HDR 320.000 ali 3D 325.000 slikovnih pik na vrata Ethernet) in Free topology.",
-        "**Connection in Drawing:** vlečenje, ki doseže drug zaslon, se nadaljuje kot kabel, trak Pixel Mapping prikaže uporabljena vrata RJ45, brisanje Custom device pa ne prikaže več drugega Device 1.",
-        "**Animacija:** novo polje hitrosti s puščicami, ki se premikajo po en korak, tehniki si pomagajo, ne da bi raztegovali roko, rokovanje pa je krajše. Novi zasloni se začnejo pri 1 × 1."
-      ],
-      "kab": [
-        "**Tazzla:** Connection yetteldi azal n 34% s tazzla ugar, Drawing azal n 43%, yerna asmussu n Drawing yelha ugar.",
-        "**Ilugan n NovaStar:** izirig amaynut Output deg tenkult Wiring (8-bit 650 000, 10/12-bit HDR 320 000 neɣ 3D 325 000 n yipiksilen i yal tawwurt Ethernet) d Free topology.",
-        "**Connection d Drawing:** azuɣer yewwḍen ɣer ugdil-nniḍen ad ikemmel am cable, afeggag n Pixel Mapping yesskanay tiwwura RJ45 yettwasqedcen, yerna mi ara tekkseḍ Custom device ur d-yettban ara Device 1 wis sin.",
-        "**Asmussu:** tanaka tamaynut n tezzla s tneccabin i yetteddun yiwen n ukatar, imeskaren ttɛawanen war ma zelden afus, yerna asalam s ufus yewzel. Igdilen imaynuten bdan s 1 × 1."
       ]
     }
   }
