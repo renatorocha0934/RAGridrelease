@@ -1,9 +1,371 @@
 {
-  "version": "3.0.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.0.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.0.0/RAGrid-Mac.dmg",
+  "version": "3.1.2",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.2/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.2/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "3.1.2": {
+      "en": [
+        "**Throw:** new Projector switch: Generic, to type the throw ratio from the spec sheet (the same number at both ends is a fixed lens), or Database, with the Panasonic PT-RZ970 lenses by group. New projects start on Generic, and Reset brings both sides back.",
+        "**Properties:** a single Step box for Width and Height, to the right of the two lines.",
+        "**Shortcuts:** the Projection top bar now has the Shortcuts menu, between Settings and Help, as in the LED.",
+        "**Projection:** the project remembers the open tab (Screen or Grid) and reopens on it, and the Screen page has the margins of the Grid, with more room for the Throw."
+      ],
+      "pt": [
+        "**Throw:** chave nova do projetor: Generic, para digitar o throw ratio da ficha técnica (o mesmo número nas duas pontas é uma lente fixa), ou Database, com as lentes do Panasonic PT-RZ970 por grupo. Os projetos novos começam no Generic, e o Reset volta os dois lados.",
+        "**Properties:** uma caixa Step só para o Width e o Height, à direita das duas linhas.",
+        "**Shortcuts:** a barra de cima da Projection agora tem o menu Shortcuts, entre o Settings e o Help, como no LED.",
+        "**Projection:** o projeto lembra a aba aberta (Screen ou Grid) e reabre nela, e a página Screen tem as margens da Grid, com mais espaço para o Throw."
+      ],
+      "es": [
+        "**Throw:** nuevo interruptor del proyector: Generic, para escribir el throw ratio de la ficha técnica (el mismo número en los dos extremos es una lente fija), o Database, con las lentes del Panasonic PT-RZ970 por grupo. Los proyectos nuevos empiezan en Generic, y Reset restablece los dos lados.",
+        "**Properties:** una sola casilla Step para Width y Height, a la derecha de las dos líneas.",
+        "**Shortcuts:** la barra superior de la Projection ahora tiene el menú Shortcuts, entre Settings y Help, como en el LED.",
+        "**Projection:** el proyecto recuerda la pestaña abierta (Screen o Grid) y se vuelve a abrir en ella, y la página Screen tiene los márgenes de la Grid, con más espacio para el Throw."
+      ],
+      "fr": [
+        "**Throw :** nouvel interrupteur du projecteur : Generic, pour saisir le throw ratio de la fiche technique (le même nombre aux deux bouts est un objectif fixe), ou Database, avec les objectifs du Panasonic PT-RZ970 par groupe. Les nouveaux projets démarrent sur Generic, et Reset rétablit les deux côtés.",
+        "**Properties :** une seule case Step pour Width et Height, à droite des deux lignes.",
+        "**Shortcuts :** la barre du haut de la Projection a maintenant le menu Shortcuts, entre Settings et Help, comme dans le LED.",
+        "**Projection :** le projet retient l'onglet ouvert (Screen ou Grid) et se rouvre dessus, et la page Screen a les marges de la Grid, avec plus de place pour le Throw."
+      ],
+      "de": [
+        "**Throw:** neuer Projektor-Schalter: Generic, um das Throw Ratio aus dem Datenblatt einzugeben (dieselbe Zahl an beiden Enden ist ein Festobjektiv), oder Database, mit den Objektiven des Panasonic PT-RZ970 nach Gruppen. Neue Projekte starten mit Generic, und Reset setzt beide Seiten zurück.",
+        "**Properties:** ein einziges Step-Feld für Width und Height, rechts neben den beiden Zeilen.",
+        "**Shortcuts:** die obere Leiste der Projection hat jetzt das Menü Shortcuts, zwischen Settings und Help, wie beim LED.",
+        "**Projection:** das Projekt merkt sich den offenen Reiter (Screen oder Grid) und öffnet wieder darauf, und die Seite Screen hat die Ränder der Grid, mit mehr Platz für den Throw."
+      ],
+      "it": [
+        "**Throw:** nuovo interruttore del proiettore: Generic, per inserire il throw ratio dalla scheda tecnica (lo stesso numero ai due estremi è un'ottica fissa), o Database, con le ottiche del Panasonic PT-RZ970 per gruppo. I nuovi progetti partono da Generic, e Reset riporta entrambi i lati.",
+        "**Properties:** una sola casella Step per Width e Height, a destra delle due righe.",
+        "**Shortcuts:** la barra in alto della Projection ora ha il menu Shortcuts, tra Settings e Help, come nel LED.",
+        "**Projection:** il progetto ricorda la scheda aperta (Screen o Grid) e si riapre lì, e la pagina Screen ha i margini della Grid, con più spazio per il Throw."
+      ],
+      "nl": [
+        "**Throw:** nieuwe projectorschakelaar: Generic, om de throw ratio uit het specificatieblad in te voeren (hetzelfde getal aan beide kanten is een vaste lens), of Database, met de lenzen van de Panasonic PT-RZ970 per groep. Nieuwe projecten beginnen op Generic, en Reset zet beide kanten terug.",
+        "**Properties:** één Step-vak voor Width en Height, rechts van de twee regels.",
+        "**Shortcuts:** de bovenste balk van de Projection heeft nu het menu Shortcuts, tussen Settings en Help, zoals bij het LED.",
+        "**Projection:** het project onthoudt het open tabblad (Screen of Grid) en opent daar weer, en de pagina Screen heeft de marges van de Grid, met meer ruimte voor de Throw."
+      ],
+      "ru": [
+        "**Throw:** новый переключатель проектора: Generic, чтобы ввести throw ratio из паспорта (одно и то же число на обоих концах — фиксированный объектив), или Database, с объективами Panasonic PT-RZ970 по группам. Новые проекты начинаются с Generic, а Reset возвращает обе стороны.",
+        "**Properties:** одно поле Step для Width и Height, справа от двух строк.",
+        "**Shortcuts:** в верхней панели Projection теперь есть меню Shortcuts, между Settings и Help, как в LED.",
+        "**Projection:** проект запоминает открытую вкладку (Screen или Grid) и открывается на ней, а у страницы Screen поля как у Grid, и больше места для Throw."
+      ],
+      "tr": [
+        "**Throw:** yeni projektör anahtarı: teknik föydeki throw ratio değerini yazmak için Generic (iki uçta aynı sayı sabit lens demektir) veya Panasonic PT-RZ970 lenslerinin gruplara göre listelendiği Database. Yeni projeler Generic ile başlar ve Reset iki tarafı da sıfırlar.",
+        "**Properties:** Width ve Height için iki satırın sağında tek bir Step kutusu.",
+        "**Shortcuts:** Projection üst çubuğunda artık LED'deki gibi Settings ile Help arasında Shortcuts menüsü var.",
+        "**Projection:** proje açık sekmeyi (Screen veya Grid) hatırlar ve onda yeniden açılır; Screen sayfası Grid'in kenar boşluklarına sahip ve Throw için daha fazla yer var."
+      ],
+      "id": [
+        "**Throw:** sakelar proyektor baru: Generic, untuk mengetik throw ratio dari lembar spesifikasi (angka yang sama di kedua ujung berarti lensa tetap), atau Database, dengan lensa Panasonic PT-RZ970 per kelompok. Proyek baru dimulai di Generic, dan Reset mengembalikan kedua sisi.",
+        "**Properties:** satu kotak Step untuk Width dan Height, di sebelah kanan kedua baris.",
+        "**Shortcuts:** bilah atas Projection kini memiliki menu Shortcuts, di antara Settings dan Help, seperti di LED.",
+        "**Projection:** proyek mengingat tab yang terbuka (Screen atau Grid) dan dibuka kembali di sana, dan halaman Screen memakai margin Grid, dengan ruang lebih untuk Throw."
+      ],
+      "hu": [
+        "**Throw:** új projektorkapcsoló: Generic, hogy beírja az adatlap throw ratio értékét (ugyanaz a szám mindkét végén fix objektívet jelent), vagy Database, a Panasonic PT-RZ970 objektívjeivel csoportonként. Az új projektek Generic állásban indulnak, a Reset pedig mindkét oldalt visszaállítja.",
+        "**Properties:** egyetlen Step mező a Width és a Height számára, a két sor jobb oldalán.",
+        "**Shortcuts:** a Projection felső sávjában most ott a Shortcuts menü a Settings és a Help között, mint a LED-nél.",
+        "**Projection:** a projekt megjegyzi a nyitott fület (Screen vagy Grid), és azon nyílik meg újra, a Screen oldal pedig a Grid margóit kapta, több hellyel a Throw számára."
+      ],
+      "zh-Hans": [
+        "**Throw:** 新的投影机开关:Generic 用于输入规格书中的 throw ratio(两端数字相同即为定焦镜头),Database 则按组列出 Panasonic PT-RZ970 的镜头。新项目从 Generic 开始,Reset 会恢复两边。",
+        "**Properties:** Width 和 Height 共用一个 Step 框,位于两行右侧。",
+        "**Shortcuts:** Projection 顶部栏现在有 Shortcuts 菜单,位于 Settings 和 Help 之间,与 LED 相同。",
+        "**Projection:** 项目会记住打开的标签页(Screen 或 Grid)并在其中重新打开,Screen 页面采用 Grid 的边距,为 Throw 留出更多空间。"
+      ],
+      "zh-Hant": [
+        "**Throw:** 新的投影機開關:Generic 用於輸入規格書中的 throw ratio(兩端數字相同即為定焦鏡頭),Database 則依群組列出 Panasonic PT-RZ970 的鏡頭。新專案從 Generic 開始,Reset 會還原兩邊。",
+        "**Properties:** Width 與 Height 共用一個 Step 方塊,位於兩列右側。",
+        "**Shortcuts:** Projection 上方列現在有 Shortcuts 選單,位於 Settings 與 Help 之間,與 LED 相同。",
+        "**Projection:** 專案會記住開啟的分頁(Screen 或 Grid)並在其中重新開啟,Screen 頁面採用 Grid 的邊界,為 Throw 留出更多空間。"
+      ],
+      "ja": [
+        "**Throw:** プロジェクターの新しいスイッチ:仕様書の throw ratio を入力する Generic(両端が同じ数値なら固定レンズ)と、Panasonic PT-RZ970 のレンズをグループ別に並べた Database。新しいプロジェクトは Generic で始まり、Reset で両方が元に戻ります。",
+        "**Properties:** Width と Height に共通の Step ボックスを 1 つ、2 行の右側に配置。",
+        "**Shortcuts:** Projection の上部バーに、LED と同じく Settings と Help の間に Shortcuts メニューが加わりました。",
+        "**Projection:** プロジェクトは開いていたタブ(Screen または Grid)を覚えてそこで開き直し、Screen ページは Grid と同じ余白になり、Throw の場所が広がりました。"
+      ],
+      "ko": [
+        "**Throw:** 새 프로젝터 스위치: 사양서의 throw ratio를 입력하는 Generic(양쪽 끝 숫자가 같으면 고정 렌즈) 또는 Panasonic PT-RZ970 렌즈를 그룹별로 보여 주는 Database. 새 프로젝트는 Generic으로 시작하며 Reset은 양쪽을 모두 되돌립니다.",
+        "**Properties:** Width와 Height에 하나의 Step 상자가 두 줄 오른쪽에 있습니다.",
+        "**Shortcuts:** Projection 상단 막대에 LED처럼 Settings와 Help 사이에 Shortcuts 메뉴가 생겼습니다.",
+        "**Projection:** 프로젝트가 열려 있던 탭(Screen 또는 Grid)을 기억해 그 탭으로 다시 열리며, Screen 페이지는 Grid의 여백을 사용해 Throw 공간이 넓어졌습니다."
+      ],
+      "ar": [
+        "**Throw:** مفتاح جديد للبروجكتور: Generic لكتابة throw ratio من ورقة المواصفات (الرقم نفسه في الطرفين يعني عدسة ثابتة)، أو Database مع عدسات Panasonic PT-RZ970 حسب المجموعة. تبدأ المشاريع الجديدة على Generic، ويعيد Reset الجانبين معًا.",
+        "**Properties:** خانة Step واحدة لـ Width وHeight، على يمين السطرين.",
+        "**Shortcuts:** أصبح في الشريط العلوي لـ Projection قائمة Shortcuts بين Settings وHelp، كما في LED.",
+        "**Projection:** يتذكر المشروع التبويب المفتوح (Screen أو Grid) ويُفتح عليه من جديد، وصارت لصفحة Screen هوامش Grid مع مساحة أكبر لـ Throw."
+      ],
+      "th": [
+        "**Throw:** สวิตช์โปรเจกเตอร์ใหม่: Generic สำหรับพิมพ์ throw ratio จากสเปกชีต (ตัวเลขเท่ากันทั้งสองปลายคือเลนส์คงที่) หรือ Database ที่มีเลนส์ของ Panasonic PT-RZ970 แยกตามกลุ่ม โปรเจกต์ใหม่เริ่มที่ Generic และ Reset จะคืนค่าทั้งสองฝั่ง",
+        "**Properties:** ช่อง Step ช่องเดียวสำหรับ Width และ Height อยู่ทางขวาของทั้งสองบรรทัด",
+        "**Shortcuts:** แถบด้านบนของ Projection มีเมนู Shortcuts แล้ว อยู่ระหว่าง Settings กับ Help เหมือนใน LED",
+        "**Projection:** โปรเจกต์จำแท็บที่เปิดอยู่ (Screen หรือ Grid) และเปิดกลับมาที่แท็บนั้น ส่วนหน้า Screen ใช้ขอบแบบเดียวกับ Grid และมีพื้นที่ให้ Throw มากขึ้น"
+      ],
+      "hi": [
+        "**Throw:** प्रोजेक्टर का नया स्विच: Generic, स्पेक शीट से throw ratio लिखने के लिए (दोनों सिरों पर एक ही संख्या का मतलब फ़िक्स्ड लेंस), या Database, जिसमें Panasonic PT-RZ970 के लेंस समूह के अनुसार हैं। नए प्रोजेक्ट Generic पर शुरू होते हैं, और Reset दोनों तरफ़ को वापस लाता है।",
+        "**Properties:** Width और Height के लिए एक ही Step बॉक्स, दोनों पंक्तियों के दाईं ओर।",
+        "**Shortcuts:** Projection की ऊपरी पट्टी में अब LED की तरह Settings और Help के बीच Shortcuts मेनू है।",
+        "**Projection:** प्रोजेक्ट खुले टैब (Screen या Grid) को याद रखता है और उसी पर दोबारा खुलता है, और Screen पेज में Grid जैसे मार्जिन हैं, Throw के लिए ज़्यादा जगह के साथ।"
+      ],
+      "vi": [
+        "**Throw:** công tắc máy chiếu mới: Generic để nhập throw ratio từ bảng thông số (cùng một số ở hai đầu là ống kính cố định), hoặc Database với các ống kính của Panasonic PT-RZ970 theo nhóm. Dự án mới bắt đầu ở Generic, và Reset đưa cả hai bên về như cũ.",
+        "**Properties:** một ô Step duy nhất cho Width và Height, ở bên phải hai dòng.",
+        "**Shortcuts:** thanh trên cùng của Projection nay có menu Shortcuts, giữa Settings và Help, giống như ở LED.",
+        "**Projection:** dự án nhớ thẻ đang mở (Screen hoặc Grid) và mở lại ở đó, còn trang Screen có lề như Grid, với nhiều chỗ hơn cho Throw."
+      ],
+      "bn": [
+        "**Throw:** প্রজেক্টরের নতুন সুইচ: Generic, স্পেক শিট থেকে throw ratio লেখার জন্য (দুই প্রান্তে একই সংখ্যা মানে ফিক্সড লেন্স), অথবা Database, যেখানে Panasonic PT-RZ970-এর লেন্স গ্রুপ অনুযায়ী আছে। নতুন প্রজেক্ট Generic-এ শুরু হয়, আর Reset দুই দিকই আগের মতো করে দেয়।",
+        "**Properties:** Width ও Height-এর জন্য একটিই Step বাক্স, দুই লাইনের ডান পাশে।",
+        "**Shortcuts:** Projection-এর ওপরের বারে এখন LED-এর মতো Settings ও Help-এর মাঝে Shortcuts মেনু আছে।",
+        "**Projection:** প্রজেক্ট খোলা ট্যাব (Screen বা Grid) মনে রাখে এবং সেখানেই আবার খোলে, আর Screen পাতায় Grid-এর মতো মার্জিন, Throw-এর জন্য বেশি জায়গা সহ।"
+      ],
+      "ms": [
+        "**Throw:** suis projektor baharu: Generic, untuk menaip throw ratio daripada helaian spesifikasi (nombor yang sama di kedua-dua hujung ialah kanta tetap), atau Database, dengan kanta Panasonic PT-RZ970 mengikut kumpulan. Projek baharu bermula pada Generic, dan Reset mengembalikan kedua-dua belah.",
+        "**Properties:** satu kotak Step untuk Width dan Height, di sebelah kanan kedua-dua baris.",
+        "**Shortcuts:** bar atas Projection kini mempunyai menu Shortcuts, di antara Settings dan Help, seperti dalam LED.",
+        "**Projection:** projek mengingati tab yang terbuka (Screen atau Grid) dan dibuka semula di situ, dan halaman Screen menggunakan margin Grid, dengan lebih ruang untuk Throw."
+      ],
+      "sv": [
+        "**Throw:** ny projektoromkopplare: Generic, för att skriva in throw ratio från databladet (samma tal i båda ändarna är ett fast objektiv), eller Database, med objektiven till Panasonic PT-RZ970 per grupp. Nya projekt börjar på Generic, och Reset återställer båda sidorna.",
+        "**Properties:** en enda Step-ruta för Width och Height, till höger om de två raderna.",
+        "**Shortcuts:** den övre raden i Projection har nu menyn Shortcuts, mellan Settings och Help, som i LED.",
+        "**Projection:** projektet minns den öppna fliken (Screen eller Grid) och öppnas där igen, och sidan Screen har Grid-marginalerna, med mer plats för Throw."
+      ],
+      "ur": [
+        "**Throw:** پروجیکٹر کا نیا سوئچ: Generic، اسپیک شیٹ سے throw ratio لکھنے کے لیے (دونوں سروں پر ایک ہی عدد کا مطلب فکسڈ لینز)، یا Database، جس میں Panasonic PT-RZ970 کے لینز گروپ کے لحاظ سے ہیں۔ نئے پروجیکٹ Generic پر شروع ہوتے ہیں، اور Reset دونوں طرف واپس لے آتا ہے۔",
+        "**Properties:** Width اور Height کے لیے ایک ہی Step خانہ، دونوں سطروں کے دائیں جانب۔",
+        "**Shortcuts:** Projection کی اوپری پٹی میں اب LED کی طرح Settings اور Help کے درمیان Shortcuts مینو ہے۔",
+        "**Projection:** پروجیکٹ کھلا ہوا ٹیب (Screen یا Grid) یاد رکھتا ہے اور اسی پر دوبارہ کھلتا ہے، اور Screen صفحے کے حاشیے Grid جیسے ہیں، Throw کے لیے زیادہ جگہ کے ساتھ۔"
+      ],
+      "sw": [
+        "**Throw:** swichi mpya ya projekta: Generic, kuandika throw ratio kutoka kwenye karatasi ya vipimo (namba ileile pande zote mbili ni lenzi isiyobadilika), au Database, yenye lenzi za Panasonic PT-RZ970 kwa makundi. Miradi mipya huanza kwenye Generic, na Reset hurudisha pande zote mbili.",
+        "**Properties:** kisanduku kimoja cha Step kwa Width na Height, upande wa kulia wa mistari miwili.",
+        "**Shortcuts:** upau wa juu wa Projection sasa una menyu ya Shortcuts, kati ya Settings na Help, kama kwenye LED.",
+        "**Projection:** mradi hukumbuka kichupo kilichofunguliwa (Screen au Grid) na kufunguka tena hapo, na ukurasa wa Screen una pambizo za Grid, na nafasi zaidi kwa Throw."
+      ],
+      "gn": [
+        "**Throw:** proyector rehegua llave pyahu: Generic, rehai hag̃ua throw ratio ficha técnica-gui (pe número peteĩchagua mokõive ladope ha'e lente fija), térã Database, oguerekóva Panasonic PT-RZ970 lente-kuéra aty rupi. Proyecto pyahukuéra oñepyrũ Generic-pe, ha Reset ombojevy mokõive lado.",
+        "**Properties:** peteĩ caja Step añoite Width ha Height-pe g̃uarã, mokõi línea akatúa gotyo.",
+        "**Shortcuts:** Projection barra yvategua oguereko ko'ágã menú Shortcuts, Settings ha Help mbytépe, LED-pe ojapoháicha.",
+        "**Projection:** proyecto imandu'a pestaña ojeipe'áva rehe (Screen térã Grid) ha ojepe'a jey upépe, ha página Screen oguereko Grid margen, tenda hetavéva Throw-pe g̃uarã."
+      ],
+      "he": [
+        "**Throw:** מתג מקרן חדש: Generic, להקלדת ה-throw ratio מדף המפרט (אותו מספר בשני הקצוות הוא עדשה קבועה), או Database, עם העדשות של Panasonic PT-RZ970 לפי קבוצה. פרויקטים חדשים מתחילים ב-Generic, ו-Reset מחזיר את שני הצדדים.",
+        "**Properties:** תיבת Step אחת ל-Width ול-Height, מימין לשתי השורות.",
+        "**Shortcuts:** בסרגל העליון של Projection יש עכשיו תפריט Shortcuts, בין Settings ל-Help, כמו ב-LED.",
+        "**Projection:** הפרויקט זוכר את הלשונית הפתוחה (Screen או Grid) ונפתח בה מחדש, ולעמוד Screen יש את השוליים של Grid, עם יותר מקום ל-Throw."
+      ],
+      "lv": [
+        "**Throw:** jauns projektora slēdzis: Generic, lai ievadītu throw ratio no specifikācijas lapas (vienāds skaitlis abos galos nozīmē fiksētu objektīvu), vai Database ar Panasonic PT-RZ970 objektīviem pa grupām. Jaunie projekti sākas ar Generic, un Reset atjauno abas puses.",
+        "**Properties:** viens Step lodziņš gan Width, gan Height, pa labi no abām rindām.",
+        "**Shortcuts:** Projection augšējā joslā tagad ir izvēlne Shortcuts starp Settings un Help, tāpat kā LED.",
+        "**Projection:** projekts atceras atvērto cilni (Screen vai Grid) un atveras tajā atkal, un lapai Screen ir Grid malas ar vairāk vietas priekš Throw."
+      ],
+      "fa": [
+        "**Throw:** کلید تازهٔ پروژکتور: Generic برای وارد کردن throw ratio از برگهٔ مشخصات (یک عدد در هر دو سر یعنی لنز ثابت) یا Database با لنزهای Panasonic PT-RZ970 به تفکیک گروه. پروژه‌های تازه با Generic شروع می‌شوند و Reset هر دو طرف را برمی‌گرداند.",
+        "**Properties:** یک کادر Step برای Width و Height، سمت راست دو سطر.",
+        "**Shortcuts:** نوار بالای Projection اکنون منوی Shortcuts را میان Settings و Help دارد، مانند LED.",
+        "**Projection:** پروژه زبانهٔ باز (Screen یا Grid) را به یاد می‌سپارد و دوباره روی همان باز می‌شود، و صفحهٔ Screen حاشیه‌های Grid را دارد، با جای بیشتر برای Throw."
+      ],
+      "pl": [
+        "**Throw:** nowy przełącznik projektora: Generic, aby wpisać throw ratio z karty katalogowej (ta sama liczba na obu końcach to obiektyw stały), lub Database, z obiektywami Panasonic PT-RZ970 według grup. Nowe projekty zaczynają od Generic, a Reset przywraca obie strony.",
+        "**Properties:** jedno pole Step dla Width i Height, po prawej stronie obu wierszy.",
+        "**Shortcuts:** górny pasek Projection ma teraz menu Shortcuts, między Settings a Help, jak w LED.",
+        "**Projection:** projekt pamięta otwartą kartę (Screen lub Grid) i otwiera się na niej ponownie, a strona Screen ma marginesy Grid, z większą ilością miejsca na Throw."
+      ],
+      "uk": [
+        "**Throw:** новий перемикач проєктора: Generic, щоб ввести throw ratio з паспорта (однакове число на обох кінцях — фіксований об'єктив), або Database, з об'єктивами Panasonic PT-RZ970 за групами. Нові проєкти починаються з Generic, а Reset повертає обидві сторони.",
+        "**Properties:** одне поле Step для Width і Height, праворуч від двох рядків.",
+        "**Shortcuts:** у верхній панелі Projection тепер є меню Shortcuts, між Settings і Help, як у LED.",
+        "**Projection:** проєкт пам'ятає відкриту вкладку (Screen або Grid) і відкривається на ній знову, а сторінка Screen має поля Grid, з більшим місцем для Throw."
+      ],
+      "ca": [
+        "**Throw:** nou interruptor del projector: Generic, per escriure el throw ratio de la fitxa tècnica (el mateix número als dos extrems és una òptica fixa), o Database, amb les òptiques del Panasonic PT-RZ970 per grups. Els projectes nous comencen a Generic, i Reset restableix els dos costats.",
+        "**Properties:** una sola casella Step per a Width i Height, a la dreta de les dues línies.",
+        "**Shortcuts:** la barra superior de la Projection ara té el menú Shortcuts, entre Settings i Help, com al LED.",
+        "**Projection:** el projecte recorda la pestanya oberta (Screen o Grid) i es torna a obrir en ella, i la pàgina Screen té els marges de la Grid, amb més espai per al Throw."
+      ],
+      "cs": [
+        "**Throw:** nový přepínač projektoru: Generic pro zadání throw ratio z technického listu (stejné číslo na obou koncích je pevný objektiv), nebo Database s objektivy Panasonic PT-RZ970 podle skupin. Nové projekty začínají na Generic a Reset vrátí obě strany.",
+        "**Properties:** jediné pole Step pro Width i Height, vpravo od obou řádků.",
+        "**Shortcuts:** horní lišta Projection má nyní nabídku Shortcuts mezi Settings a Help, stejně jako LED.",
+        "**Projection:** projekt si pamatuje otevřenou kartu (Screen nebo Grid) a znovu se na ní otevře, a stránka Screen má okraje jako Grid, s více místem pro Throw."
+      ],
+      "fi": [
+        "**Throw:** uusi projektorikytkin: Generic, jolla syötetään tekniseltä tietolehdeltä throw ratio (sama luku molemmissa päissä tarkoittaa kiinteää objektiivia), tai Database, jossa Panasonic PT-RZ970 -objektiivit ryhmittäin. Uudet projektit alkavat Generic-tilassa, ja Reset palauttaa molemmat puolet.",
+        "**Properties:** yksi Step-ruutu sekä Width- että Height-arvolle kahden rivin oikealla puolella.",
+        "**Shortcuts:** Projection-yläpalkissa on nyt Shortcuts-valikko Settingsin ja Helpin välissä, kuten LED-osiossa.",
+        "**Projection:** projekti muistaa avoimen välilehden (Screen tai Grid) ja avautuu siihen uudelleen, ja Screen-sivulla on Gridin marginaalit, jolloin Throw saa enemmän tilaa."
+      ],
+      "el": [
+        "**Throw:** νέος διακόπτης προβολέα: Generic, για να γράψετε το throw ratio από το φύλλο προδιαγραφών (ίδιος αριθμός και στα δύο άκρα σημαίνει σταθερό φακό), ή Database, με τους φακούς του Panasonic PT-RZ970 ανά ομάδα. Τα νέα έργα ξεκινούν στο Generic, και το Reset επαναφέρει και τις δύο πλευρές.",
+        "**Properties:** ένα μόνο πεδίο Step για Width και Height, δεξιά από τις δύο γραμμές.",
+        "**Shortcuts:** η πάνω γραμμή της Projection έχει τώρα το μενού Shortcuts, ανάμεσα σε Settings και Help, όπως στο LED.",
+        "**Projection:** το έργο θυμάται την ανοιχτή καρτέλα (Screen ή Grid) και ανοίγει ξανά σε αυτήν, και η σελίδα Screen έχει τα περιθώρια της Grid, με περισσότερο χώρο για το Throw."
+      ],
+      "ha": [
+        "**Throw:** sabon makunnin na'urar majigi: Generic, don rubuta throw ratio daga takardar bayanai (lamba ɗaya a ɓangarorin biyu tana nufin ruwan tabarau mai tsayayye), ko Database, tare da ruwan tabarau na Panasonic PT-RZ970 bisa rukuni. Sabbin ayyuka suna farawa a Generic, kuma Reset yana mayar da ɓangarorin biyu.",
+        "**Properties:** akwatin Step guda ɗaya don Width da Height, a dama da layuka biyu.",
+        "**Shortcuts:** sandar sama ta Projection yanzu tana da menu Shortcuts, tsakanin Settings da Help, kamar a LED.",
+        "**Projection:** aikin yana tuna shafin da aka buɗe (Screen ko Grid) kuma yana sake buɗewa a kansa, kuma shafin Screen yana da gefuna kamar Grid, da ƙarin wuri don Throw."
+      ],
+      "ro": [
+        "**Throw:** comutator nou de proiector: Generic, pentru a introduce throw ratio din fișa tehnică (același număr la ambele capete înseamnă obiectiv fix), sau Database, cu obiectivele Panasonic PT-RZ970 pe grupe. Proiectele noi încep pe Generic, iar Reset readuce ambele părți.",
+        "**Properties:** o singură casetă Step pentru Width și Height, în dreapta celor două rânduri.",
+        "**Shortcuts:** bara de sus a Projection are acum meniul Shortcuts, între Settings și Help, ca la LED.",
+        "**Projection:** proiectul ține minte fila deschisă (Screen sau Grid) și se redeschide pe ea, iar pagina Screen are marginile Grid, cu mai mult loc pentru Throw."
+      ],
+      "yo": [
+        "**Throw:** ìyípadà tuntun fún pirojẹ́kítọ̀: Generic, láti tẹ throw ratio láti inú ìwé àlàyé (nọ́ńbà kan náà ní òpin méjèèjì túmọ̀ sí lẹ́ńsì tí kì í yí padà), tàbí Database, pẹ̀lú àwọn lẹ́ńsì Panasonic PT-RZ970 ní ẹgbẹẹgbẹ́. Àwọn iṣẹ́ tuntun máa ń bẹ̀rẹ̀ lórí Generic, Reset sì máa ń dá ẹ̀gbẹ́ méjèèjì padà.",
+        "**Properties:** àpótí Step kan ṣoṣo fún Width àti Height, ní apá ọ̀tún àwọn ìlà méjèèjì.",
+        "**Shortcuts:** ọ̀pá òkè Projection ní àkójọ Shortcuts báyìí, láàrin Settings àti Help, gẹ́gẹ́ bí ti LED.",
+        "**Projection:** iṣẹ́ náà máa ń rántí táàbù tó ṣí (Screen tàbí Grid), á sì tún ṣí sórí rẹ̀, ojú-ìwé Screen sì ní ààlà bíi ti Grid, pẹ̀lú àyè púpọ̀ sí i fún Throw."
+      ],
+      "zu": [
+        "**Throw:** iswishi entsha ye-projector: i-Generic, ukuze uthayiphe i-throw ratio esuka eshidini lemininingwane (inombolo efanayo emaphethelweni omabili iyilensi engashintshi), noma i-Database, enamalensi e-Panasonic PT-RZ970 ngamaqembu. Amaphrojekthi amasha aqala ku-Generic, futhi i-Reset ibuyisela izinhlangothi zombili.",
+        "**Properties:** ibhokisi elilodwa le-Step le-Width ne-Height, ngakwesokudla semigqa emibili.",
+        "**Shortcuts:** ibha engaphezulu ye-Projection manje inemenyu ye-Shortcuts, phakathi kwe-Settings ne-Help, njengaku-LED.",
+        "**Projection:** iphrojekthi ikhumbula ithebhu evuliwe (Screen noma Grid) bese iphinde ivuleke kuyo, futhi ikhasi le-Screen linemiphetho ye-Grid, nesikhala esengeziwe se-Throw."
+      ],
+      "fil": [
+        "**Throw:** bagong switch ng projector: Generic, para i-type ang throw ratio mula sa spec sheet (parehong numero sa magkabilang dulo ay fixed lens), o Database, kasama ang mga lens ng Panasonic PT-RZ970 ayon sa grupo. Nagsisimula sa Generic ang mga bagong proyekto, at ibinabalik ng Reset ang dalawang panig.",
+        "**Properties:** iisang kahon na Step para sa Width at Height, sa kanan ng dalawang linya.",
+        "**Shortcuts:** may menu na Shortcuts na ngayon ang itaas na bar ng Projection, sa pagitan ng Settings at Help, gaya sa LED.",
+        "**Projection:** naaalala ng proyekto ang bukas na tab (Screen o Grid) at doon ito muling nagbubukas, at ang pahinang Screen ay may mga margin ng Grid, na may mas maraming puwang para sa Throw."
+      ],
+      "ta": [
+        "**Throw:** புதிய புரொஜெக்டர் சுவிட்ச்: ஸ்பெக் ஷீட்டில் உள்ள throw ratio-வை உள்ளிட Generic (இரு முனைகளிலும் ஒரே எண் என்றால் நிலையான லென்ஸ்), அல்லது Panasonic PT-RZ970 லென்ஸ்களைக் குழுவாரியாகக் காட்டும் Database. புதிய திட்டங்கள் Generic-இல் தொடங்கும், Reset இரு பக்கங்களையும் திருப்பிக் கொண்டுவரும்.",
+        "**Properties:** Width மற்றும் Height-க்கு ஒரே Step பெட்டி, இரண்டு வரிகளின் வலப்புறம்.",
+        "**Shortcuts:** Projection மேல் பட்டையில் இப்போது LED-இல் உள்ளதுபோல் Settings மற்றும் Help இடையே Shortcuts மெனு உள்ளது.",
+        "**Projection:** திட்டம் திறந்திருந்த தாவலை (Screen அல்லது Grid) நினைவில் வைத்து அதிலேயே மீண்டும் திறக்கும், Screen பக்கத்துக்கு Grid-இன் ஓரங்கள், Throw-க்கு அதிக இடத்துடன்."
+      ],
+      "te": [
+        "**Throw:** కొత్త ప్రొజెక్టర్ స్విచ్: స్పెక్ షీట్‌లోని throw ratio టైప్ చేయడానికి Generic (రెండు చివర్లలో ఒకే సంఖ్య అంటే ఫిక్స్‌డ్ లెన్స్), లేదా Panasonic PT-RZ970 లెన్స్‌లు గ్రూపుల వారీగా ఉన్న Database. కొత్త ప్రాజెక్టులు Generic‌తో మొదలవుతాయి, Reset రెండు వైపులనూ వెనక్కి తెస్తుంది.",
+        "**Properties:** Width, Height కోసం ఒకే Step పెట్టె, రెండు లైన్ల కుడివైపు.",
+        "**Shortcuts:** Projection పై బార్‌లో ఇప్పుడు LED‌లో లాగే Settings, Help మధ్య Shortcuts మెనూ ఉంది.",
+        "**Projection:** ప్రాజెక్ట్ తెరిచిన ట్యాబ్‌ను (Screen లేదా Grid) గుర్తుంచుకుని దానిలోనే మళ్లీ తెరుచుకుంటుంది, Screen పేజీకి Grid మార్జిన్లు, Throw‌కి ఎక్కువ చోటుతో."
+      ],
+      "mr": [
+        "**Throw:** प्रोजेक्टरचा नवा स्विच: Generic, स्पेक शीटमधील throw ratio लिहिण्यासाठी (दोन्ही टोकांना एकच आकडा म्हणजे फिक्स्ड लेन्स), किंवा Database, ज्यात Panasonic PT-RZ970 चे लेन्स गटानुसार आहेत. नवे प्रोजेक्ट Generic वर सुरू होतात, आणि Reset दोन्ही बाजू परत आणते.",
+        "**Properties:** Width आणि Height साठी एकच Step बॉक्स, दोन्ही ओळींच्या उजवीकडे.",
+        "**Shortcuts:** Projection च्या वरच्या पट्टीत आता LED प्रमाणे Settings आणि Help मध्ये Shortcuts मेनू आहे.",
+        "**Projection:** प्रोजेक्ट उघडा टॅब (Screen किंवा Grid) लक्षात ठेवतो आणि त्यावरच पुन्हा उघडतो, आणि Screen पानाला Grid चे मार्जिन आहेत, Throw साठी जास्त जागेसह."
+      ],
+      "da": [
+        "**Throw:** ny projektorkontakt: Generic, til at skrive throw ratio fra databladet (samme tal i begge ender er et fast objektiv), eller Database, med objektiverne til Panasonic PT-RZ970 efter gruppe. Nye projekter starter på Generic, og Reset nulstiller begge sider.",
+        "**Properties:** én Step-boks til Width og Height, til højre for de to linjer.",
+        "**Shortcuts:** den øverste bjælke i Projection har nu menuen Shortcuts, mellem Settings og Help, som i LED.",
+        "**Projection:** projektet husker den åbne fane (Screen eller Grid) og åbner der igen, og siden Screen har Grid-margenerne, med mere plads til Throw."
+      ],
+      "nb": [
+        "**Throw:** ny projektorbryter: Generic, for å skrive inn throw ratio fra databladet (samme tall i begge ender er et fast objektiv), eller Database, med objektivene til Panasonic PT-RZ970 etter gruppe. Nye prosjekter starter på Generic, og Reset tilbakestiller begge sider.",
+        "**Properties:** én Step-boks for Width og Height, til høyre for de to linjene.",
+        "**Shortcuts:** den øverste linjen i Projection har nå menyen Shortcuts, mellom Settings og Help, som i LED.",
+        "**Projection:** prosjektet husker den åpne fanen (Screen eller Grid) og åpnes der igjen, og siden Screen har Grid-margene, med mer plass til Throw."
+      ],
+      "lt": [
+        "**Throw:** naujas projektoriaus jungiklis: Generic, kad įvestumėte throw ratio iš techninio lapo (tas pats skaičius abiejuose galuose reiškia fiksuotą objektyvą), arba Database su Panasonic PT-RZ970 objektyvais pagal grupes. Nauji projektai prasideda nuo Generic, o Reset atkuria abi puses.",
+        "**Properties:** vienas Step laukelis Width ir Height, abiejų eilučių dešinėje.",
+        "**Shortcuts:** Projection viršutinėje juostoje dabar yra meniu Shortcuts tarp Settings ir Help, kaip ir LED.",
+        "**Projection:** projektas įsimena atidarytą skirtuką (Screen arba Grid) ir vėl jame atsidaro, o puslapis Screen turi Grid paraštes, su daugiau vietos Throw."
+      ],
+      "et": [
+        "**Throw:** uus projektori lüliti: Generic, et sisestada andmelehe throw ratio (sama number mõlemas otsas tähendab fikseeritud objektiivi), või Database, kus on Panasonic PT-RZ970 objektiivid rühmade kaupa. Uued projektid algavad Genericuga ja Reset taastab mõlemad pooled.",
+        "**Properties:** üks Step-kast nii Widthi kui ka Heighti jaoks, kahe rea paremal.",
+        "**Shortcuts:** Projectioni ülaribal on nüüd Shortcuts-menüü Settingsi ja Helpi vahel, nagu LED-is.",
+        "**Projection:** projekt jätab meelde avatud vahekaardi (Screen või Grid) ja avaneb sellel uuesti ning Screeni lehel on Gridi veerised, rohkem ruumi Throw jaoks."
+      ],
+      "sk": [
+        "**Throw:** nový prepínač projektora: Generic na zadanie throw ratio z technického listu (rovnaké číslo na oboch koncoch je pevný objektív), alebo Database s objektívmi Panasonic PT-RZ970 podľa skupín. Nové projekty začínajú na Generic a Reset vráti obe strany.",
+        "**Properties:** jediné pole Step pre Width aj Height, vpravo od oboch riadkov.",
+        "**Shortcuts:** horná lišta Projection má teraz ponuku Shortcuts medzi Settings a Help, rovnako ako LED.",
+        "**Projection:** projekt si pamätá otvorenú kartu (Screen alebo Grid) a znova sa na nej otvorí, a stránka Screen má okraje ako Grid, s väčším miestom pre Throw."
+      ],
+      "bg": [
+        "**Throw:** нов превключвател на проектора: Generic, за да въведете throw ratio от техническия лист (едно и също число в двата края е фиксиран обектив), или Database, с обективите на Panasonic PT-RZ970 по групи. Новите проекти започват с Generic, а Reset връща двете страни.",
+        "**Properties:** едно поле Step за Width и Height, вдясно от двата реда.",
+        "**Shortcuts:** горната лента на Projection вече има менюто Shortcuts, между Settings и Help, както в LED.",
+        "**Projection:** проектът помни отворения раздел (Screen или Grid) и се отваря отново в него, а страницата Screen има полетата на Grid, с повече място за Throw."
+      ],
+      "sr": [
+        "**Throw:** нови прекидач пројектора: Generic, за унос throw ratio из техничког листа (исти број на оба краја је фиксни објектив), или Database, са објективима Panasonic PT-RZ970 по групама. Нови пројекти почињу на Generic, а Reset враћа обе стране.",
+        "**Properties:** једно поље Step за Width и Height, десно од два реда.",
+        "**Shortcuts:** горња трака Projection сада има мени Shortcuts, између Settings и Help, као у LED.",
+        "**Projection:** пројекат памти отворену картицу (Screen или Grid) и поново се отвара на њој, а страница Screen има маргине као Grid, са више места за Throw."
+      ],
+      "hr": [
+        "**Throw:** novi prekidač projektora: Generic, za unos throw ratio iz tehničkog lista (isti broj na oba kraja je fiksni objektiv), ili Database, s objektivima Panasonic PT-RZ970 po grupama. Novi projekti počinju na Generic, a Reset vraća obje strane.",
+        "**Properties:** jedno polje Step za Width i Height, desno od dvaju redaka.",
+        "**Shortcuts:** gornja traka Projection sada ima izbornik Shortcuts, između Settings i Help, kao u LED-u.",
+        "**Projection:** projekt pamti otvorenu karticu (Screen ili Grid) i ponovno se otvara na njoj, a stranica Screen ima margine kao Grid, s više mjesta za Throw."
+      ],
+      "gu": [
+        "**Throw:** પ્રોજેક્ટરની નવી સ્વિચ: Generic, સ્પેક શીટમાંથી throw ratio લખવા માટે (બંને છેડે એક જ સંખ્યા એટલે ફિક્સ્ડ લેન્સ), અથવા Database, જેમાં Panasonic PT-RZ970 ના લેન્સ જૂથ પ્રમાણે છે. નવા પ્રોજેક્ટ Generic પર શરૂ થાય છે, અને Reset બંને બાજુ પાછી લાવે છે.",
+        "**Properties:** Width અને Height માટે એક જ Step બોક્સ, બંને લાઇનની જમણી બાજુએ.",
+        "**Shortcuts:** Projection ની ઉપરની પટ્ટીમાં હવે LED ની જેમ Settings અને Help વચ્ચે Shortcuts મેનુ છે.",
+        "**Projection:** પ્રોજેક્ટ ખુલ્લું ટેબ (Screen અથવા Grid) યાદ રાખે છે અને તેમાં જ ફરી ખૂલે છે, અને Screen પાનાને Grid જેવા માર્જિન છે, Throw માટે વધુ જગ્યા સાથે."
+      ],
+      "pa": [
+        "**Throw:** ਪ੍ਰੋਜੈਕਟਰ ਦਾ ਨਵਾਂ ਸਵਿੱਚ: Generic, ਸਪੈਕ ਸ਼ੀਟ ਤੋਂ throw ratio ਲਿਖਣ ਲਈ (ਦੋਵਾਂ ਸਿਰਿਆਂ ਤੇ ਇੱਕੋ ਨੰਬਰ ਦਾ ਮਤਲਬ ਫ਼ਿਕਸਡ ਲੈਂਜ਼), ਜਾਂ Database, ਜਿਸ ਵਿੱਚ Panasonic PT-RZ970 ਦੇ ਲੈਂਜ਼ ਸਮੂਹ ਅਨੁਸਾਰ ਹਨ। ਨਵੇਂ ਪ੍ਰੋਜੈਕਟ Generic ਤੇ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ, ਅਤੇ Reset ਦੋਵੇਂ ਪਾਸੇ ਵਾਪਸ ਲਿਆਉਂਦਾ ਹੈ।",
+        "**Properties:** Width ਅਤੇ Height ਲਈ ਇੱਕੋ Step ਡੱਬਾ, ਦੋਵਾਂ ਲਾਈਨਾਂ ਦੇ ਸੱਜੇ ਪਾਸੇ।",
+        "**Shortcuts:** Projection ਦੀ ਉੱਪਰਲੀ ਪੱਟੀ ਵਿੱਚ ਹੁਣ LED ਵਾਂਗ Settings ਅਤੇ Help ਵਿਚਕਾਰ Shortcuts ਮੀਨੂ ਹੈ।",
+        "**Projection:** ਪ੍ਰੋਜੈਕਟ ਖੁੱਲ੍ਹੀ ਟੈਬ (Screen ਜਾਂ Grid) ਯਾਦ ਰੱਖਦਾ ਹੈ ਅਤੇ ਉਸੇ ਤੇ ਮੁੜ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਅਤੇ Screen ਪੰਨੇ ਦੇ ਹਾਸ਼ੀਏ Grid ਵਰਗੇ ਹਨ, Throw ਲਈ ਵੱਧ ਥਾਂ ਨਾਲ।"
+      ],
+      "kn": [
+        "**Throw:** ಹೊಸ ಪ್ರೊಜೆಕ್ಟರ್ ಸ್ವಿಚ್: ಸ್ಪೆಕ್ ಶೀಟ್‌ನ throw ratio ಟೈಪ್ ಮಾಡಲು Generic (ಎರಡೂ ತುದಿಗಳಲ್ಲಿ ಒಂದೇ ಸಂಖ್ಯೆ ಎಂದರೆ ಸ್ಥಿರ ಲೆನ್ಸ್), ಅಥವಾ Panasonic PT-RZ970 ಲೆನ್ಸ್‌ಗಳು ಗುಂಪುವಾರು ಇರುವ Database. ಹೊಸ ಯೋಜನೆಗಳು Generic‌ನಿಂದ ಆರಂಭವಾಗುತ್ತವೆ, Reset ಎರಡೂ ಬದಿಗಳನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ.",
+        "**Properties:** Width ಮತ್ತು Height ಗೆ ಒಂದೇ Step ಪೆಟ್ಟಿಗೆ, ಎರಡೂ ಸಾಲುಗಳ ಬಲಕ್ಕೆ.",
+        "**Shortcuts:** Projection ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿ ಈಗ LED ಯಂತೆ Settings ಮತ್ತು Help ನಡುವೆ Shortcuts ಮೆನು ಇದೆ.",
+        "**Projection:** ಯೋಜನೆ ತೆರೆದ ಟ್ಯಾಬ್ ಅನ್ನು (Screen ಅಥವಾ Grid) ನೆನಪಿಟ್ಟು ಅದರಲ್ಲೇ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ, Screen ಪುಟಕ್ಕೆ Grid ನ ಅಂಚುಗಳಿವೆ, Throw ಗೆ ಹೆಚ್ಚು ಜಾಗದೊಂದಿಗೆ."
+      ],
+      "ne": [
+        "**Throw:** प्रोजेक्टरको नयाँ स्विच: Generic, स्पेक सिटबाट throw ratio लेख्न (दुवै छेउमा एउटै अङ्क भनेको फिक्स्ड लेन्स), वा Database, जसमा Panasonic PT-RZ970 का लेन्स समूहअनुसार छन्। नयाँ प्रोजेक्ट Generic मा सुरु हुन्छन्, र Reset ले दुवै पक्ष फर्काउँछ।",
+        "**Properties:** Width र Height का लागि एउटै Step बाकस, दुई लाइनको दायाँपट्टि।",
+        "**Shortcuts:** Projection को माथिल्लो पट्टीमा अब LED मा जस्तै Settings र Help बीच Shortcuts मेनु छ।",
+        "**Projection:** प्रोजेक्टले खुला ट्याब (Screen वा Grid) सम्झन्छ र त्यसैमा फेरि खुल्छ, र Screen पृष्ठमा Grid का मार्जिन छन्, Throw का लागि बढी ठाउँसहित।"
+      ],
+      "km": [
+        "**Throw:** កុងតាក់ម៉ាស៊ីនបញ្ចាំងថ្មី៖ Generic សម្រាប់វាយ throw ratio ពីសន្លឹកលក្ខណៈបច្ចេកទេស (លេខដូចគ្នានៅចុងទាំងពីរ គឺកែវថតថេរ) ឬ Database ដែលមានកែវថតរបស់ Panasonic PT-RZ970 តាមក្រុម។ គម្រោងថ្មីចាប់ផ្ដើមនៅ Generic ហើយ Reset នាំភាគីទាំងពីរត្រឡប់មកវិញ។",
+        "**Properties:** ប្រអប់ Step តែមួយសម្រាប់ Width និង Height នៅខាងស្ដាំបន្ទាត់ទាំងពីរ។",
+        "**Shortcuts:** របារខាងលើនៃ Projection ឥឡូវមានម៉ឺនុយ Shortcuts នៅចន្លោះ Settings និង Help ដូចនៅក្នុង LED។",
+        "**Projection:** គម្រោងចងចាំផ្ទាំងដែលបើក (Screen ឬ Grid) ហើយបើកឡើងវិញនៅលើវា ហើយទំព័រ Screen មានរឹមដូច Grid ដោយមានកន្លែងច្រើនជាងមុនសម្រាប់ Throw។"
+      ],
+      "kk": [
+        "**Throw:** жаңа проектор ауыстырғышы: Generic — техникалық парақтағы throw ratio мәнін енгізу үшін (екі шетте бірдей сан — тұрақты объектив), немесе Database — Panasonic PT-RZ970 объективтері топтар бойынша. Жаңа жобалар Generic күйінде басталады, ал Reset екі жақты да қалпына келтіреді.",
+        "**Properties:** Width пен Height үшін бір Step өрісі, екі жолдың оң жағында.",
+        "**Shortcuts:** Projection жоғарғы жолағында енді LED-тегідей Settings пен Help арасында Shortcuts мәзірі бар.",
+        "**Projection:** жоба ашық қойындыны (Screen немесе Grid) есте сақтап, қайта сонда ашылады, ал Screen бетінде Grid шеттері бар, Throw үшін көбірек орын бар."
+      ],
+      "uz": [
+        "**Throw:** proyektorning yangi kaliti: texnik varaqdagi throw ratio’ni yozish uchun Generic (ikki uchida bir xil son – qo‘zg‘almas obyektiv) yoki Panasonic PT-RZ970 obyektivlari guruhlar bo‘yicha berilgan Database. Yangi loyihalar Generic’da boshlanadi, Reset esa ikkala tomonni qaytaradi.",
+        "**Properties:** Width va Height uchun bitta Step katagi, ikki qatorning o‘ng tomonida.",
+        "**Shortcuts:** Projection’ning yuqori panelida endi LED’dagidek Settings va Help orasida Shortcuts menyusi bor.",
+        "**Projection:** loyiha ochiq varaqni (Screen yoki Grid) eslab qoladi va yana o‘sha yerda ochiladi, Screen sahifasida esa Grid chegaralari bor, Throw uchun ko‘proq joy bilan."
+      ],
+      "am": [
+        "**Throw:** አዲስ የፕሮጀክተር ማብሪያ፦ Generic ከመግለጫ ሉህ ላይ throw ratio ለመጻፍ (በሁለቱም ጫፍ ተመሳሳይ ቁጥር ቋሚ ሌንስ ነው)፣ ወይም Database የPanasonic PT-RZ970 ሌንሶችን በቡድን የያዘ። አዳዲስ ፕሮጀክቶች በGeneric ይጀምራሉ፣ Reset ደግሞ ሁለቱንም ጎኖች ይመልሳል።",
+        "**Properties:** ለWidth እና ለHeight አንድ የStep ሳጥን፣ ከሁለቱ መስመሮች በስተቀኝ።",
+        "**Shortcuts:** የProjection የላይኛው አሞሌ አሁን እንደ LED በSettings እና በHelp መካከል የShortcuts ምናሌ አለው።",
+        "**Projection:** ፕሮጀክቱ የተከፈተውን ትር (Screen ወይም Grid) ያስታውሳል እዚያው ላይ እንደገና ይከፈታል፣ የScreen ገጹም የGrid ህዳጎች አሉት፣ ለThrow ተጨማሪ ቦታ አለው።"
+      ],
+      "sl": [
+        "**Throw:** novo stikalo projektorja: Generic, za vnos throw ratio iz tehničnega lista (enaka številka na obeh koncih je fiksni objektiv), ali Database, z objektivi Panasonic PT-RZ970 po skupinah. Novi projekti se začnejo na Generic, Reset pa vrne obe strani.",
+        "**Properties:** eno polje Step za Width in Height, desno od obeh vrstic.",
+        "**Shortcuts:** zgornja vrstica Projection ima zdaj meni Shortcuts med Settings in Help, kot pri LED.",
+        "**Projection:** projekt si zapomni odprt zavihek (Screen ali Grid) in se znova odpre na njem, stran Screen pa ima robove kot Grid, z več prostora za Throw."
+      ],
+      "kab": [
+        "**Throw:** taqeffalt tamaynutt n uprojektur: Generic, i wakken ad taruḍ throw ratio seg tferkit n tlelli (yiwen wuṭṭun ɣer yixfawen i sin d tiṭ tusbiḍt), neɣ Database, s tiṭawin n Panasonic PT-RZ970 s ugraw. Isenfaren imaynuten ttbeddun deg Generic, u Reset yettarra idisan i sin.",
+        "**Properties:** yiwet n tenkult Step i Width d Height, ɣer uyeffus n yizirigen i sin.",
+        "**Shortcuts:** afeggag n ufella n Projection yesɛa tura umuɣ Shortcuts, gar Settings d Help, am deg LED.",
+        "**Projection:** asenfar yettmekti iccer yeldin (Screen neɣ Grid) u ad yeldi daɣen fell-as, asebter Screen yesɛa iran n Grid, s wadeg ugar i Throw."
+      ]
+    },
     "3.0.0": {
       "en": [
         "**Projection:** new section with the Screen page: screen size, number of projectors, overlap and blends, the Panasonic PT-RZ970 lenses with the throw distance, brightness and power consumption, and Export to PNG, JPEG, PSD or PDF.",
@@ -786,368 +1148,6 @@
         "**Redundancy cable:** fren amek ara yettwasuneɣ ukabl n uḥraz (Trunks, Beside neɣ Mirror), deg Connection d Drawing.",
         "**Grid:** 30 neɣ 60 FPS i yisemdal ɣef ugdil yettwasmeɣren d tvidyut MP4 (Settings > FPS), Signal tura d iccer deffir n Grid.",
         "**3D Stage:** tikamiṛatin n tugniwin daxel n yifeggagen n yifecka, amsikel XYZ deg teɣmert n wadda s ayfus ayeffus, tanaka n usiti ayeffus teṭṭef deg uqelleb s ayfus ayeffus. XML n Resolume yettwaktaren ɣer usenfar amaynut ikeččem srid."
-      ]
-    },
-    "2.9.99": {
-      "en": [
-        "**Redundancy:** new button in the Wiring box. Each port with a cable gets a backup port (Primary on the top row of the Device, Backup on the row below), in the Connection, the Pixel Mapping, the Drawing and the 3D.",
-        "**Grid:** the Lines box has Red, Green, Blue and White, and the Effects box is now Radar, with a black beam on white backgrounds (also on the extended screen) and MP4 recording in File format.",
-        "**Drawing and Connection:** print sheets (A4, A3, 1920 x 1080, 4K) with a Custom size in millimeters or centimeters, and Ctrl+C / Ctrl+V of screens copies their Devices with the exact number of ports.",
-        "**Speed and safety:** the Drawing is about 3 times faster and giant projects respond 4 to 5 times faster in the Connection. Very large projects no longer freeze the computer when memory runs low, and a crash report is saved to help support."
-      ],
-      "pt": [
-        "**Redundancy:** novo botão na caixa Wiring. Cada porta com cabo ganha uma porta reserva (Primary na fileira de cima do Device, Backup na de baixo), na Connection, no Pixel Mapping, no Drawing e no 3D.",
-        "**Grid:** a caixa Lines tem Red, Green, Blue e White, e a caixa Effects virou Radar, com o feixe preto nos fundos brancos (também na tela estendida) e gravação em MP4 no File format.",
-        "**Drawing e Connection:** folhas de impressão (A4, A3, 1920 x 1080, 4K) com o tamanho Custom em milímetros ou centímetros, e Ctrl+C / Ctrl+V de telas copia os Devices delas com o número exato de portas.",
-        "**Velocidade e segurança:** o Drawing ficou cerca de 3 vezes mais rápido e os projetos gigantes respondem de 4 a 5 vezes mais rápido na Connection. Projetos muito grandes não travam mais o computador quando falta memória, e um relatório de queda é salvo para ajudar o suporte."
-      ],
-      "es": [
-        "**Redundancy:** nuevo botón en el cuadro Wiring. Cada puerto con cable recibe un puerto de reserva (Primary en la fila de arriba del Device, Backup en la de abajo), en la Connection, el Pixel Mapping, el Drawing y el 3D.",
-        "**Grid:** el cuadro Lines tiene Red, Green, Blue y White, y el cuadro Effects ahora es Radar, con el haz negro sobre fondos blancos (también en la pantalla extendida) y grabación en MP4 en File format.",
-        "**Drawing y Connection:** hojas de impresión (A4, A3, 1920 x 1080, 4K) con tamaño Custom en milímetros o centímetros, y Ctrl+C / Ctrl+V de pantallas copia sus Devices con el número exacto de puertos.",
-        "**Velocidad y seguridad:** el Drawing es unas 3 veces más rápido y los proyectos gigantes responden de 4 a 5 veces más rápido en la Connection. Los proyectos muy grandes ya no bloquean la computadora cuando falta memoria, y se guarda un informe de fallos para ayudar al soporte."
-      ],
-      "fr": [
-        "**Redundancy :** nouveau bouton dans le cadre Wiring. Chaque port avec un câble reçoit un port de secours (Primary sur la rangée du haut du Device, Backup sur celle du bas), dans la Connection, le Pixel Mapping, le Drawing et la 3D.",
-        "**Grid :** le cadre Lines propose Red, Green, Blue et White, et le cadre Effects devient Radar, avec un faisceau noir sur les fonds blancs (aussi sur l’écran étendu) et l’enregistrement en MP4 dans File format.",
-        "**Drawing et Connection :** feuilles d’impression (A4, A3, 1920 x 1080, 4K) avec une taille Custom en millimètres ou en centimètres, et Ctrl+C / Ctrl+V d’écrans copie leurs Devices avec le nombre exact de ports.",
-        "**Vitesse et sécurité :** le Drawing est environ 3 fois plus rapide et les projets géants réagissent 4 à 5 fois plus vite dans la Connection. Les très grands projets ne bloquent plus l’ordinateur quand la mémoire manque, et un rapport de plantage est enregistré pour aider l’assistance."
-      ],
-      "de": [
-        "**Redundancy:** neue Schaltfläche im Wiring-Feld. Jeder Port mit Kabel erhält einen Reserve-Port (Primary in der oberen Reihe des Device, Backup in der Reihe darunter), in der Connection, im Pixel Mapping, im Drawing und im 3D.",
-        "**Grid:** das Lines-Feld bietet Red, Green, Blue und White, und das Effects-Feld heißt jetzt Radar, mit schwarzem Strahl auf weißem Hintergrund (auch auf dem erweiterten Bildschirm) und MP4-Aufnahme im File format.",
-        "**Drawing und Connection:** Druckblätter (A4, A3, 1920 x 1080, 4K) mit Custom-Größe in Millimetern oder Zentimetern, und Ctrl+C / Ctrl+V von Bildschirmen kopiert deren Devices mit der genauen Anzahl von Ports.",
-        "**Geschwindigkeit und Sicherheit:** das Drawing ist etwa 3-mal schneller und riesige Projekte reagieren in der Connection 4- bis 5-mal schneller. Sehr große Projekte frieren den Computer nicht mehr ein, wenn der Speicher knapp wird, und ein Absturzbericht wird gespeichert, um dem Support zu helfen."
-      ],
-      "it": [
-        "**Redundancy:** nuovo pulsante nel riquadro Wiring. Ogni porta con cavo riceve una porta di riserva (Primary nella fila superiore del Device, Backup in quella sotto), nella Connection, nel Pixel Mapping, nel Drawing e nel 3D.",
-        "**Grid:** il riquadro Lines offre Red, Green, Blue e White, e il riquadro Effects ora è Radar, con il fascio nero sugli sfondi bianchi (anche sullo schermo esteso) e la registrazione in MP4 in File format.",
-        "**Drawing e Connection:** fogli di stampa (A4, A3, 1920 x 1080, 4K) con formato Custom in millimetri o centimetri, e Ctrl+C / Ctrl+V di schermi copia i loro Device con il numero esatto di porte.",
-        "**Velocità e sicurezza:** il Drawing è circa 3 volte più veloce e i progetti giganti rispondono da 4 a 5 volte più velocemente nella Connection. I progetti molto grandi non bloccano più il computer quando la memoria scarseggia, e viene salvato un rapporto di arresto anomalo per aiutare l’assistenza."
-      ],
-      "nl": [
-        "**Redundancy:** nieuwe knop in het Wiring-vak. Elke poort met een kabel krijgt een reservepoort (Primary op de bovenste rij van het Device, Backup op de rij eronder), in de Connection, de Pixel Mapping, de Drawing en de 3D.",
-        "**Grid:** het Lines-vak heeft Red, Green, Blue en White, en het Effects-vak heet nu Radar, met een zwarte bundel op witte achtergronden (ook op het uitgebreide scherm) en opname als MP4 in File format.",
-        "**Drawing en Connection:** afdrukvellen (A4, A3, 1920 x 1080, 4K) met een Custom-formaat in millimeters of centimeters, en Ctrl+C / Ctrl+V van schermen kopieert hun Devices met het exacte aantal poorten.",
-        "**Snelheid en veiligheid:** de Drawing is ongeveer 3 keer sneller en gigantische projecten reageren 4 tot 5 keer sneller in de Connection. Zeer grote projecten laten de computer niet meer vastlopen als het geheugen opraakt, en er wordt een crashrapport opgeslagen om de ondersteuning te helpen."
-      ],
-      "ru": [
-        "**Redundancy:** новая кнопка в блоке Wiring. Каждый порт с кабелем получает резервный порт (Primary в верхнем ряду Device, Backup в ряду под ним) — в Connection, Pixel Mapping, Drawing и 3D.",
-        "**Grid:** в блоке Lines есть Red, Green, Blue и White, а блок Effects стал Radar: чёрный луч на белом фоне (и на расширенном экране) и запись в MP4 в File format.",
-        "**Drawing и Connection:** листы для печати (A4, A3, 1920 x 1080, 4K) с размером Custom в миллиметрах или сантиметрах, а Ctrl+C / Ctrl+V экранов копирует их Devices с точным числом портов.",
-        "**Скорость и надёжность:** Drawing работает примерно в 3 раза быстрее, а гигантские проекты откликаются в Connection в 4–5 раз быстрее. Очень большие проекты больше не подвешивают компьютер при нехватке памяти, а при сбое сохраняется отчёт, который помогает поддержке."
-      ],
-      "tr": [
-        "**Redundancy:** Wiring kutusunda yeni düğme. Kablolu her port bir yedek port alır (Device’ın üst sırasında Primary, alt sırasında Backup); Connection, Pixel Mapping, Drawing ve 3D’de.",
-        "**Grid:** Lines kutusunda Red, Green, Blue ve White var; Effects kutusu artık Radar: beyaz arka planlarda siyah ışın (genişletilmiş ekranda da) ve File format’ta MP4 kaydı.",
-        "**Drawing ve Connection:** milimetre veya santimetre cinsinden Custom boyutlu baskı sayfaları (A4, A3, 1920 x 1080, 4K) ve ekranların Ctrl+C / Ctrl+V ile kopyalanması Device’larını da tam port sayısıyla kopyalar.",
-        "**Hız ve güvenlik:** Drawing yaklaşık 3 kat daha hızlı, dev projeler Connection’da 4 ila 5 kat daha hızlı tepki veriyor. Çok büyük projeler bellek azaldığında artık bilgisayarı dondurmuyor ve desteğe yardımcı olmak için bir çökme raporu kaydediliyor."
-      ],
-      "id": [
-        "**Redundancy:** tombol baru di kotak Wiring. Setiap port yang berkabel mendapat port cadangan (Primary di baris atas Device, Backup di baris bawahnya), di Connection, Pixel Mapping, Drawing, dan 3D.",
-        "**Grid:** kotak Lines memiliki Red, Green, Blue, dan White, dan kotak Effects kini menjadi Radar, dengan sorotan hitam di latar putih (juga di layar yang diperluas) dan rekaman MP4 di File format.",
-        "**Drawing dan Connection:** lembar cetak (A4, A3, 1920 x 1080, 4K) dengan ukuran Custom dalam milimeter atau sentimeter, dan Ctrl+C / Ctrl+V layar juga menyalin Device-nya dengan jumlah port yang tepat.",
-        "**Kecepatan dan keamanan:** Drawing sekitar 3 kali lebih cepat dan proyek raksasa merespons 4 sampai 5 kali lebih cepat di Connection. Proyek yang sangat besar tidak lagi membuat komputer macet saat memori menipis, dan laporan crash disimpan untuk membantu dukungan."
-      ],
-      "hu": [
-        "**Redundancy:** új gomb a Wiring dobozban. Minden kábeles port tartalék portot kap (Primary a Device felső sorában, Backup az alatta lévőben), a Connectionben, a Pixel Mappingben, a Drawingban és a 3D-ben.",
-        "**Grid:** a Lines dobozban Red, Green, Blue és White van, az Effects doboz pedig Radar lett: fekete sugár fehér háttéren (a kiterjesztett képernyőn is) és MP4-felvétel a File formatban.",
-        "**Drawing és Connection:** nyomtatási lapok (A4, A3, 1920 x 1080, 4K) milliméteres vagy centiméteres Custom mérettel, a képernyők Ctrl+C / Ctrl+V másolása pedig a Device-okat is pontos portszámmal másolja.",
-        "**Sebesség és biztonság:** a Drawing kb. 3-szor gyorsabb, az óriási projektek pedig 4–5-ször gyorsabban reagálnak a Connectionben. A nagyon nagy projektek már nem fagyasztják le a gépet, ha fogy a memória, és összeomlási jelentés készül a támogatás segítésére."
-      ],
-      "zh-Hans": [
-        "**Redundancy：** Wiring 框中新增按钮。每个有线缆的端口都会获得一个备用端口（Primary 位于 Device 的上排，Backup 位于下排），在 Connection、Pixel Mapping、Drawing 和 3D 中都会显示。",
-        "**Grid：** Lines 框提供 Red、Green、Blue 和 White，Effects 框改为 Radar：白色背景上为黑色光束（扩展屏幕上也是），并可在 File format 中录制 MP4。",
-        "**Drawing 与 Connection：** 打印纸张（A4、A3、1920 x 1080、4K），Custom 尺寸可用毫米或厘米；用 Ctrl+C / Ctrl+V 复制屏幕时，会按准确的端口数复制其 Device。",
-        "**速度与安全：** Drawing 快约 3 倍，超大项目在 Connection 中的响应快 4 到 5 倍。内存不足时，超大项目不再让电脑卡死，并会保存崩溃报告以协助技术支持。"
-      ],
-      "zh-Hant": [
-        "**Redundancy：** Wiring 框中新增按鈕。每個有線材的連接埠都會獲得一個備用連接埠（Primary 位於 Device 的上排，Backup 位於下排），在 Connection、Pixel Mapping、Drawing 與 3D 中都會顯示。",
-        "**Grid：** Lines 框提供 Red、Green、Blue 與 White，Effects 框改為 Radar：白色背景上為黑色光束（延伸螢幕上也是），並可在 File format 中錄製 MP4。",
-        "**Drawing 與 Connection：** 列印紙張（A4、A3、1920 x 1080、4K），Custom 尺寸可用公釐或公分；以 Ctrl+C / Ctrl+V 複製螢幕時，會依準確的連接埠數複製其 Device。",
-        "**速度與安全：** Drawing 快約 3 倍，超大型專案在 Connection 中的反應快 4 到 5 倍。記憶體不足時，超大型專案不再讓電腦當機，並會儲存當機報告以協助技術支援。"
-      ],
-      "ja": [
-        "**Redundancy：** Wiring ボックスに新しいボタン。ケーブルのある各ポートに予備ポートが付きます（Device の上段に Primary、下段に Backup）。Connection、Pixel Mapping、Drawing、3D に表示されます。",
-        "**Grid：** Lines ボックスに Red、Green、Blue、White が加わり、Effects ボックスは Radar になりました。白い背景では黒いビーム（拡張画面でも）で、File format で MP4 録画もできます。",
-        "**Drawing と Connection：** 印刷用紙（A4、A3、1920 x 1080、4K）と、ミリまたはセンチで指定する Custom サイズ。画面を Ctrl+C / Ctrl+V すると、その Device も正確なポート数でコピーされます。",
-        "**速度と安全性：** Drawing は約 3 倍速くなり、巨大なプロジェクトの Connection での反応は 4〜5 倍速くなりました。メモリが不足しても非常に大きなプロジェクトでパソコンが固まらなくなり、サポートに役立つクラッシュレポートが保存されます。"
-      ],
-      "ko": [
-        "**Redundancy:** Wiring 상자에 새 버튼. 케이블이 있는 각 포트에 예비 포트가 생깁니다(Device 윗줄에 Primary, 아랫줄에 Backup). Connection, Pixel Mapping, Drawing, 3D에 표시됩니다.",
-        "**Grid:** Lines 상자에 Red, Green, Blue, White가 있고 Effects 상자는 Radar가 되었습니다. 흰 배경에서는 검은 빔(확장 화면에서도)이며 File format에서 MP4로 녹화할 수 있습니다.",
-        "**Drawing과 Connection:** 인쇄 용지(A4, A3, 1920 x 1080, 4K)와 밀리미터 또는 센티미터 단위의 Custom 크기, 그리고 화면을 Ctrl+C / Ctrl+V 하면 해당 Device도 정확한 포트 수로 복사됩니다.",
-        "**속도와 안전:** Drawing이 약 3배 빨라졌고 초대형 프로젝트는 Connection에서 4~5배 빠르게 반응합니다. 메모리가 부족해도 매우 큰 프로젝트 때문에 컴퓨터가 멈추지 않으며, 지원에 도움이 되는 충돌 보고서가 저장됩니다."
-      ],
-      "ar": [
-        "**Redundancy:** زر جديد في مربع Wiring. يحصل كل منفذ موصول بكابل على منفذ احتياطي (Primary في الصف العلوي من Device وBackup في الصف الذي تحته) في Connection وPixel Mapping وDrawing و3D.",
-        "**Grid:** يحتوي مربع Lines على Red وGreen وBlue وWhite، وأصبح مربع Effects باسم Radar، مع شعاع أسود على الخلفيات البيضاء (وعلى الشاشة الممتدة أيضًا) وتسجيل MP4 في File format.",
-        "**Drawing وConnection:** أوراق طباعة (A4 وA3 و1920 x 1080 و4K) بمقاس Custom بالمليمتر أو السنتيمتر، ونسخ الشاشات بـ Ctrl+C / Ctrl+V ينسخ أجهزة Device الخاصة بها بالعدد الدقيق من المنافذ.",
-        "**السرعة والأمان:** أصبح Drawing أسرع بنحو 3 مرات، وتستجيب المشاريع الضخمة في Connection أسرع بـ 4 إلى 5 مرات. لم تعد المشاريع الكبيرة جدًا تجمّد الحاسوب عند نقص الذاكرة، ويُحفظ تقرير عن الأعطال لمساعدة الدعم."
-      ],
-      "th": [
-        "**Redundancy:** ปุ่มใหม่ในกล่อง Wiring พอร์ตที่มีสายทุกพอร์ตจะได้พอร์ตสำรอง (Primary แถวบนของ Device และ Backup แถวล่าง) ใน Connection, Pixel Mapping, Drawing และ 3D",
-        "**Grid:** กล่อง Lines มี Red, Green, Blue และ White และกล่อง Effects กลายเป็น Radar โดยลำแสงเป็นสีดำบนพื้นหลังสีขาว (บนจอขยายด้วย) และบันทึก MP4 ได้ใน File format",
-        "**Drawing และ Connection:** แผ่นพิมพ์ (A4, A3, 1920 x 1080, 4K) พร้อมขนาด Custom เป็นมิลลิเมตรหรือเซนติเมตร และการ Ctrl+C / Ctrl+V จอจะคัดลอก Device ของจอนั้นด้วยจำนวนพอร์ตที่ถูกต้อง",
-        "**ความเร็วและความปลอดภัย:** Drawing เร็วขึ้นราว 3 เท่า และโปรเจกต์ขนาดยักษ์ตอบสนองใน Connection เร็วขึ้น 4 ถึง 5 เท่า โปรเจกต์ใหญ่มากไม่ทำให้คอมพิวเตอร์ค้างอีกเมื่อหน่วยความจำเหลือน้อย และจะบันทึกรายงานการขัดข้องไว้ช่วยฝ่ายสนับสนุน"
-      ],
-      "hi": [
-        "**Redundancy:** Wiring बॉक्स में नया बटन। केबल वाले हर पोर्ट को एक बैकअप पोर्ट मिलता है (Device की ऊपरी पंक्ति में Primary, नीचे की पंक्ति में Backup), Connection, Pixel Mapping, Drawing और 3D में।",
-        "**Grid:** Lines बॉक्स में Red, Green, Blue और White हैं, और Effects बॉक्स अब Radar है: सफ़ेद पृष्ठभूमि पर काली किरण (विस्तारित स्क्रीन पर भी) और File format में MP4 रिकॉर्डिंग।",
-        "**Drawing और Connection:** मिलीमीटर या सेंटीमीटर में Custom आकार वाली प्रिंट शीटें (A4, A3, 1920 x 1080, 4K), और स्क्रीनों को Ctrl+C / Ctrl+V करने पर उनके Device भी सही पोर्ट संख्या के साथ कॉपी होते हैं।",
-        "**गति और सुरक्षा:** Drawing लगभग 3 गुना तेज़ है और विशाल प्रोजेक्ट Connection में 4 से 5 गुना तेज़ प्रतिक्रिया देते हैं। मेमोरी कम होने पर बहुत बड़े प्रोजेक्ट अब कंप्यूटर को नहीं जमाते, और सहायता के लिए क्रैश रिपोर्ट सहेजी जाती है।"
-      ],
-      "vi": [
-        "**Redundancy:** nút mới trong hộp Wiring. Mỗi cổng có cáp nhận thêm một cổng dự phòng (Primary ở hàng trên của Device, Backup ở hàng dưới), trong Connection, Pixel Mapping, Drawing và 3D.",
-        "**Grid:** hộp Lines có Red, Green, Blue và White, hộp Effects nay là Radar, với chùm tia đen trên nền trắng (cả trên màn hình mở rộng) và ghi MP4 trong File format.",
-        "**Drawing và Connection:** khổ giấy in (A4, A3, 1920 x 1080, 4K) với kích thước Custom tính bằng milimét hoặc xentimét, và Ctrl+C / Ctrl+V màn hình sao chép cả các Device của chúng với đúng số cổng.",
-        "**Tốc độ và an toàn:** Drawing nhanh hơn khoảng 3 lần và các dự án khổng lồ phản hồi nhanh hơn 4 đến 5 lần trong Connection. Dự án rất lớn không còn làm treo máy tính khi thiếu bộ nhớ, và báo cáo sự cố được lưu lại để hỗ trợ."
-      ],
-      "bn": [
-        "**Redundancy:** Wiring বাক্সে নতুন বোতাম। কেবলযুক্ত প্রতিটি পোর্ট একটি ব্যাকআপ পোর্ট পায় (Device-এর উপরের সারিতে Primary, নিচের সারিতে Backup), Connection, Pixel Mapping, Drawing ও 3D-তে।",
-        "**Grid:** Lines বাক্সে Red, Green, Blue ও White আছে, আর Effects বাক্স এখন Radar: সাদা পটভূমিতে কালো রশ্মি (বর্ধিত স্ক্রিনেও) এবং File format-এ MP4 রেকর্ডিং।",
-        "**Drawing ও Connection:** মিলিমিটার বা সেন্টিমিটারে Custom আকারসহ মুদ্রণ পাতা (A4, A3, 1920 x 1080, 4K), এবং স্ক্রিন Ctrl+C / Ctrl+V করলে তাদের Device-ও সঠিক পোর্ট সংখ্যায় কপি হয়।",
-        "**গতি ও নিরাপত্তা:** Drawing প্রায় 3 গুণ দ্রুত, আর বিশাল প্রকল্প Connection-এ 4 থেকে 5 গুণ দ্রুত সাড়া দেয়। মেমরি কম থাকলে খুব বড় প্রকল্প আর কম্পিউটার আটকে দেয় না, এবং সহায়তার জন্য একটি ক্র্যাশ রিপোর্ট সংরক্ষিত হয়।"
-      ],
-      "ms": [
-        "**Redundancy:** butang baharu dalam kotak Wiring. Setiap port berkabel mendapat port sandaran (Primary di baris atas Device, Backup di baris bawahnya), dalam Connection, Pixel Mapping, Drawing dan 3D.",
-        "**Grid:** kotak Lines mempunyai Red, Green, Blue dan White, dan kotak Effects kini menjadi Radar, dengan alur hitam pada latar putih (juga pada skrin lanjutan) dan rakaman MP4 dalam File format.",
-        "**Drawing dan Connection:** helaian cetakan (A4, A3, 1920 x 1080, 4K) dengan saiz Custom dalam milimeter atau sentimeter, dan Ctrl+C / Ctrl+V skrin turut menyalin Device skrin itu dengan bilangan port yang tepat.",
-        "**Kelajuan dan keselamatan:** Drawing kira-kira 3 kali lebih pantas dan projek gergasi bertindak balas 4 hingga 5 kali lebih pantas dalam Connection. Projek yang sangat besar tidak lagi membekukan komputer apabila memori berkurangan, dan laporan ranap disimpan untuk membantu sokongan."
-      ],
-      "sv": [
-        "**Redundancy:** ny knapp i Wiring-rutan. Varje port med kabel får en reservport (Primary i den övre raden på Device, Backup i raden under) i Connection, Pixel Mapping, Drawing och 3D.",
-        "**Grid:** Lines-rutan har Red, Green, Blue och White, och Effects-rutan heter nu Radar, med svart stråle på vita bakgrunder (även på den utökade skärmen) och MP4-inspelning i File format.",
-        "**Drawing och Connection:** utskriftsark (A4, A3, 1920 x 1080, 4K) med Custom-storlek i millimeter eller centimeter, och Ctrl+C / Ctrl+V av skärmar kopierar även deras Devices med exakt antal portar.",
-        "**Hastighet och säkerhet:** Drawing är ungefär 3 gånger snabbare och jätteprojekt svarar 4 till 5 gånger snabbare i Connection. Mycket stora projekt låser inte längre datorn när minnet tar slut, och en kraschrapport sparas för att hjälpa supporten."
-      ],
-      "ur": [
-        "**Redundancy:** Wiring خانے میں نیا بٹن۔ کیبل والے ہر پورٹ کو ایک بیک اپ پورٹ ملتا ہے (Device کی اوپری قطار میں Primary اور نیچے والی قطار میں Backup)، Connection، Pixel Mapping، Drawing اور 3D میں۔",
-        "**Grid:** Lines خانے میں Red، Green، Blue اور White ہیں، اور Effects خانہ اب Radar ہے: سفید پس منظر پر سیاہ شعاع (توسیعی اسکرین پر بھی) اور File format میں MP4 ریکارڈنگ۔",
-        "**Drawing اور Connection:** ملی میٹر یا سینٹی میٹر میں Custom سائز کے ساتھ پرنٹ شیٹس (A4، A3، 1920 x 1080، 4K)، اور اسکرینوں کو Ctrl+C / Ctrl+V کرنے سے ان کے Device بھی درست پورٹ تعداد کے ساتھ کاپی ہوتے ہیں۔",
-        "**رفتار اور حفاظت:** Drawing تقریباً 3 گنا تیز ہے اور بہت بڑے پروجیکٹ Connection میں 4 سے 5 گنا تیزی سے جواب دیتے ہیں۔ میموری کم ہونے پر بہت بڑے پروجیکٹ اب کمپیوٹر کو منجمد نہیں کرتے، اور سپورٹ کی مدد کے لیے کریش رپورٹ محفوظ ہوتی ہے۔"
-      ],
-      "sw": [
-        "**Redundancy:** kitufe kipya kwenye kisanduku cha Wiring. Kila mlango wenye kebo hupata mlango wa akiba (Primary kwenye safu ya juu ya Device, Backup kwenye safu ya chini), katika Connection, Pixel Mapping, Drawing na 3D.",
-        "**Grid:** kisanduku cha Lines kina Red, Green, Blue na White, na kisanduku cha Effects sasa ni Radar, chenye mwali mweusi kwenye mandharinyuma meupe (pia kwenye skrini iliyopanuliwa) na kurekodi MP4 katika File format.",
-        "**Drawing na Connection:** karatasi za kuchapisha (A4, A3, 1920 x 1080, 4K) zenye ukubwa wa Custom kwa milimita au sentimita, na Ctrl+C / Ctrl+V ya skrini hunakili pia Device zake kwa idadi kamili ya milango.",
-        "**Kasi na usalama:** Drawing ni takriban mara 3 haraka zaidi na miradi mikubwa sana hujibu mara 4 hadi 5 haraka zaidi katika Connection. Miradi mikubwa mno haigandishi tena kompyuta kumbukumbu inapopungua, na ripoti ya hitilafu huhifadhiwa ili kusaidia usaidizi."
-      ],
-      "gn": [
-        "**Redundancy:** botón pyahu Wiring caja-pe. Opa puerto oguerekóva cable ohupyty peteĩ puerto reserva (Primary Device yvate gotyo, Backup iguýpe), Connection, Pixel Mapping, Drawing ha 3D-pe.",
-        "**Grid:** Lines caja oguereko Red, Green, Blue ha White, ha Effects caja ko’ág̃a Radar: rayo hũ pantalla morotĩ ári (avei pantalla extendida-pe) ha MP4 grabación File format-pe.",
-        "**Drawing ha Connection:** kuatia imprimir haguã (A4, A3, 1920 x 1080, 4K) Custom tamaño milímetro térã centímetro-pe, ha Ctrl+C / Ctrl+V pantalla-kuéra ombohasa avei hikuái Device puerto papapy hekopete.",
-        "**Pya’ekue ha seguridad:** Drawing 3 vese pya’eve ha proyecto tuichaitéva ombohovái 4 guive 5 peve vese pya’eve Connection-pe. Proyecto tuichaitéva ndojokovéima computadora memoria oñembyaívo, ha oñeñongatu peteĩ informe falla rehegua oipytyvõ haguã soporte-pe."
-      ],
-      "he": [
-        "**Redundancy:** כפתור חדש בתיבת Wiring. כל יציאה עם כבל מקבלת יציאת גיבוי (Primary בשורה העליונה של ה-Device, Backup בשורה שמתחתיה), ב-Connection, ב-Pixel Mapping, ב-Drawing וב-3D.",
-        "**Grid:** בתיבת Lines יש Red, Green, Blue ו-White, ותיבת Effects הפכה ל-Radar, עם אלומה שחורה על רקע לבן (גם במסך המורחב) והקלטת MP4 ב-File format.",
-        "**Drawing ו-Connection:** דפי הדפסה (A4, A3, 1920 x 1080, 4K) עם גודל Custom במילימטרים או בסנטימטרים, ו-Ctrl+C / Ctrl+V של מסכים מעתיק גם את ה-Devices שלהם עם מספר היציאות המדויק.",
-        "**מהירות ובטיחות:** ה-Drawing מהיר פי 3 בערך, ופרויקטים ענקיים מגיבים ב-Connection מהר פי 4 עד 5. פרויקטים גדולים מאוד כבר לא מקפיאים את המחשב כשהזיכרון אוזל, ונשמר דוח קריסה שעוזר לתמיכה."
-      ],
-      "lv": [
-        "**Redundancy:** jauna poga lodziņā Wiring. Katrs ports ar kabeli saņem rezerves portu (Primary Device augšējā rindā, Backup rindā zem tās) – Connection, Pixel Mapping, Drawing un 3D.",
-        "**Grid:** lodziņā Lines ir Red, Green, Blue un White, un lodziņš Effects tagad ir Radar: melns stars uz balta fona (arī paplašinātajā ekrānā) un MP4 ieraksts File format.",
-        "**Drawing un Connection:** drukas lapas (A4, A3, 1920 x 1080, 4K) ar Custom izmēru milimetros vai centimetros, un ekrānu Ctrl+C / Ctrl+V kopē arī to Devices ar precīzu portu skaitu.",
-        "**Ātrums un drošība:** Drawing ir aptuveni 3 reizes ātrāks, un milzu projekti Connection reaģē 4 līdz 5 reizes ātrāk. Ļoti lieli projekti vairs neiesaldē datoru, kad pietrūkst atmiņas, un tiek saglabāts avārijas pārskats, kas palīdz atbalstam."
-      ],
-      "fa": [
-        "**Redundancy:** دکمهٔ جدید در کادر Wiring. هر پورت دارای کابل یک پورت پشتیبان می‌گیرد (Primary در ردیف بالای Device و Backup در ردیف پایین)، در Connection، Pixel Mapping، Drawing و 3D.",
-        "**Grid:** کادر Lines گزینه‌های Red، Green، Blue و White را دارد و کادر Effects اکنون Radar است: پرتو سیاه روی پس‌زمینهٔ سفید (در صفحهٔ گسترش‌یافته هم) و ضبط MP4 در File format.",
-        "**Drawing و Connection:** برگه‌های چاپ (A4، A3، 1920 x 1080، 4K) با اندازهٔ Custom به میلی‌متر یا سانتی‌متر، و Ctrl+C / Ctrl+V صفحه‌ها Deviceهای آن‌ها را هم با تعداد دقیق پورت کپی می‌کند.",
-        "**سرعت و ایمنی:** Drawing حدود 3 برابر سریع‌تر است و پروژه‌های عظیم در Connection 4 تا 5 برابر سریع‌تر پاسخ می‌دهند. پروژه‌های بسیار بزرگ دیگر هنگام کمبود حافظه رایانه را قفل نمی‌کنند و برای کمک به پشتیبانی، گزارش خرابی ذخیره می‌شود."
-      ],
-      "pl": [
-        "**Redundancy:** nowy przycisk w polu Wiring. Każdy port z kablem dostaje port zapasowy (Primary w górnym rzędzie Device, Backup w rzędzie poniżej) w Connection, Pixel Mapping, Drawing i 3D.",
-        "**Grid:** pole Lines ma Red, Green, Blue i White, a pole Effects to teraz Radar: czarna wiązka na białym tle (także na ekranie rozszerzonym) i nagrywanie MP4 w File format.",
-        "**Drawing i Connection:** arkusze do druku (A4, A3, 1920 x 1080, 4K) z rozmiarem Custom w milimetrach lub centymetrach, a Ctrl+C / Ctrl+V ekranów kopiuje także ich Devices z dokładną liczbą portów.",
-        "**Szybkość i bezpieczeństwo:** Drawing jest około 3 razy szybszy, a gigantyczne projekty reagują w Connection 4–5 razy szybciej. Bardzo duże projekty nie zawieszają już komputera, gdy brakuje pamięci, a raport o awarii jest zapisywany, aby pomóc wsparciu."
-      ],
-      "uk": [
-        "**Redundancy:** нова кнопка в блоці Wiring. Кожен порт із кабелем отримує резервний порт (Primary у верхньому ряду Device, Backup у ряду під ним) — у Connection, Pixel Mapping, Drawing і 3D.",
-        "**Grid:** у блоці Lines є Red, Green, Blue і White, а блок Effects став Radar: чорний промінь на білому тлі (і на розширеному екрані) та запис у MP4 у File format.",
-        "**Drawing і Connection:** аркуші для друку (A4, A3, 1920 x 1080, 4K) з розміром Custom у міліметрах або сантиметрах, а Ctrl+C / Ctrl+V екранів копіює і їхні Devices з точною кількістю портів.",
-        "**Швидкість і надійність:** Drawing працює приблизно втричі швидше, а гігантські проєкти реагують у Connection у 4–5 разів швидше. Дуже великі проєкти більше не підвішують комп’ютер, коли бракує пам’яті, а у разі збою зберігається звіт, який допомагає підтримці."
-      ],
-      "ca": [
-        "**Redundancy:** nou botó al quadre Wiring. Cada port amb cable rep un port de reserva (Primary a la fila de dalt del Device, Backup a la de sota), a la Connection, el Pixel Mapping, el Drawing i el 3D.",
-        "**Grid:** el quadre Lines té Red, Green, Blue i White, i el quadre Effects ara és Radar, amb el feix negre sobre fons blancs (també a la pantalla estesa) i gravació en MP4 a File format.",
-        "**Drawing i Connection:** fulls d’impressió (A4, A3, 1920 x 1080, 4K) amb mida Custom en mil·límetres o centímetres, i Ctrl+C / Ctrl+V de pantalles copia també els seus Devices amb el nombre exacte de ports.",
-        "**Velocitat i seguretat:** el Drawing és unes 3 vegades més ràpid i els projectes gegants responen de 4 a 5 vegades més ràpid a la Connection. Els projectes molt grans ja no bloquegen l’ordinador quan falta memòria, i es desa un informe d’error per ajudar el suport."
-      ],
-      "cs": [
-        "**Redundancy:** nové tlačítko v poli Wiring. Každý port s kabelem dostane záložní port (Primary v horní řadě Device, Backup v řadě pod ní) v Connection, Pixel Mapping, Drawing a 3D.",
-        "**Grid:** pole Lines má Red, Green, Blue a White a pole Effects je teď Radar: černý paprsek na bílém pozadí (i na rozšířené obrazovce) a nahrávání MP4 ve File format.",
-        "**Drawing a Connection:** tiskové listy (A4, A3, 1920 x 1080, 4K) s velikostí Custom v milimetrech nebo centimetrech a Ctrl+C / Ctrl+V obrazovek zkopíruje i jejich Devices s přesným počtem portů.",
-        "**Rychlost a bezpečnost:** Drawing je asi 3krát rychlejší a obří projekty reagují v Connection 4 až 5krát rychleji. Velmi velké projekty už při nedostatku paměti nezamrazí počítač a ukládá se zpráva o pádu, která pomáhá podpoře."
-      ],
-      "fi": [
-        "**Redundancy:** uusi painike Wiring-ruudussa. Jokainen kaapeloitu portti saa varaportin (Primary Devicen ylärivillä, Backup sen alla olevalla rivillä) Connectionissa, Pixel Mappingissa, Drawingissa ja 3D:ssä.",
-        "**Grid:** Lines-ruudussa on Red, Green, Blue ja White, ja Effects-ruutu on nyt Radar: musta säde valkoisella taustalla (myös laajennetulla näytöllä) ja MP4-tallennus File formatissa.",
-        "**Drawing ja Connection:** tulostusarkit (A4, A3, 1920 x 1080, 4K) Custom-koolla millimetreinä tai senttimetreinä, ja näyttöjen Ctrl+C / Ctrl+V kopioi myös niiden Devicet tarkalla porttimäärällä.",
-        "**Nopeus ja turvallisuus:** Drawing on noin 3 kertaa nopeampi, ja jättiprojektit reagoivat Connectionissa 4–5 kertaa nopeammin. Hyvin suuret projektit eivät enää jumita tietokonetta muistin loppuessa, ja tukea varten tallennetaan kaatumisraportti."
-      ],
-      "el": [
-        "**Redundancy:** νέο κουμπί στο πλαίσιο Wiring. Κάθε θύρα με καλώδιο αποκτά εφεδρική θύρα (Primary στην επάνω σειρά του Device, Backup στη σειρά από κάτω), στο Connection, στο Pixel Mapping, στο Drawing και στο 3D.",
-        "**Grid:** το πλαίσιο Lines έχει Red, Green, Blue και White, και το πλαίσιο Effects έγινε Radar, με μαύρη δέσμη σε λευκό φόντο (και στην εκτεταμένη οθόνη) και εγγραφή MP4 στο File format.",
-        "**Drawing και Connection:** φύλλα εκτύπωσης (A4, A3, 1920 x 1080, 4K) με μέγεθος Custom σε χιλιοστά ή εκατοστά, και το Ctrl+C / Ctrl+V οθονών αντιγράφει και τα Devices τους με τον ακριβή αριθμό θυρών.",
-        "**Ταχύτητα και ασφάλεια:** το Drawing είναι περίπου 3 φορές πιο γρήγορο και τα τεράστια έργα αποκρίνονται 4 έως 5 φορές πιο γρήγορα στο Connection. Τα πολύ μεγάλα έργα δεν παγώνουν πια τον υπολογιστή όταν λείπει μνήμη, και αποθηκεύεται αναφορά σφάλματος για να βοηθήσει την υποστήριξη."
-      ],
-      "ha": [
-        "**Redundancy:** sabon maɓalli a akwatin Wiring. Kowace tashar da ke da kebul tana samun tashar ajiya (Primary a layin sama na Device, Backup a layin ƙasa), a Connection, Pixel Mapping, Drawing da 3D.",
-        "**Grid:** akwatin Lines yana da Red, Green, Blue da White, kuma akwatin Effects yanzu Radar ne, da haske baƙi a kan bango fari (har ma a allon da aka faɗaɗa) da rikodin MP4 a File format.",
-        "**Drawing da Connection:** takardun bugawa (A4, A3, 1920 x 1080, 4K) masu girman Custom a milimita ko santimita, kuma Ctrl+C / Ctrl+V na allo yana kwafin Device ɗinsu da daidai adadin tashoshi.",
-        "**Sauri da tsaro:** Drawing ya fi sauri kusan sau 3, kuma manyan ayyuka suna amsawa sau 4 zuwa 5 da sauri a Connection. Manyan ayyuka ba sa daskarar da kwamfuta idan ƙwaƙwalwa ta yi ƙasa, kuma ana adana rahoton faɗuwa don taimaka wa tallafi."
-      ],
-      "ro": [
-        "**Redundancy:** buton nou în caseta Wiring. Fiecare port cu cablu primește un port de rezervă (Primary pe rândul de sus al Device-ului, Backup pe rândul de dedesubt), în Connection, Pixel Mapping, Drawing și 3D.",
-        "**Grid:** caseta Lines are Red, Green, Blue și White, iar caseta Effects a devenit Radar, cu fascicul negru pe fundaluri albe (și pe ecranul extins) și înregistrare MP4 în File format.",
-        "**Drawing și Connection:** coli de tipărire (A4, A3, 1920 x 1080, 4K) cu dimensiune Custom în milimetri sau centimetri, iar Ctrl+C / Ctrl+V pe ecrane copiază și Device-urile lor cu numărul exact de porturi.",
-        "**Viteză și siguranță:** Drawing este de aproximativ 3 ori mai rapid, iar proiectele uriașe răspund de 4 până la 5 ori mai repede în Connection. Proiectele foarte mari nu mai blochează calculatorul când memoria e pe terminate, iar un raport de eroare este salvat pentru a ajuta asistența."
-      ],
-      "yo": [
-        "**Redundancy:** bọ́tìnnì tuntun nínú àpótí Wiring. Gbogbo ibùdó tí ó ní kébù ń gba ibùdó àfipamọ́ kan (Primary ní ìlà òkè Device, Backup ní ìlà ìsàlẹ̀), nínú Connection, Pixel Mapping, Drawing àti 3D.",
-        "**Grid:** àpótí Lines ní Red, Green, Blue àti White, àpótí Effects sì ti di Radar, pẹ̀lú ìtànná dúdú lórí ẹ̀yìn funfun (lórí ojú-ìbòjú tí a fẹ̀ sí i náà) àti gbígba MP4 sílẹ̀ nínú File format.",
-        "**Drawing àti Connection:** àwọn ìwé ìtẹ̀wé (A4, A3, 1920 x 1080, 4K) pẹ̀lú ìwọ̀n Custom ní milimita tàbí sẹntimita, Ctrl+C / Ctrl+V àwọn ojú-ìbòjú sì ń da àwọn Device wọn kọ pẹ̀lú iye ibùdó tó péye.",
-        "**Iyára àti ààbò:** Drawing yára ní nǹkan bí ìlọ́po 3, àwọn iṣẹ́ àkànṣe ńláńlá sì ń dáhùn ní ìlọ́po 4 sí 5 yára jù nínú Connection. Àwọn iṣẹ́ àkànṣe tó tóbi gan-an kò dí kọ̀ǹpútà mọ́ nígbà tí ìrántí bá kéré, a sì ń fi ìròyìn ìjàǹbá pamọ́ láti ran ìrànlọ́wọ́ lọ́wọ́."
-      ],
-      "zu": [
-        "**I-Redundancy:** inkinobho entsha ebhokisini le-Wiring. Itheku ngalinye elinekhebula lithola itheku lokulondoloza (i-Primary emgqeni ongaphezulu we-Device, i-Backup emgqeni ongezansi), ku-Connection, ku-Pixel Mapping, ku-Drawing naku-3D.",
-        "**I-Grid:** ibhokisi le-Lines line-Red, Green, Blue ne-White, futhi ibhokisi le-Effects manje li-Radar, linomsebe omnyama ezingemuva ezimhlophe (nasesikrinini esinwetshiwe) nokuqopha kwe-MP4 ku-File format.",
-        "**I-Drawing ne-Connection:** amashidi okuphrinta (A4, A3, 1920 x 1080, 4K) anosayizi we-Custom ngamamilimitha noma ngamasentimitha, futhi i-Ctrl+C / Ctrl+V yezikrini ikopisha nama-Device azo ngenani elifanele lamatheku.",
-        "**Isivinini nokuphepha:** i-Drawing ishesha cishe kathathu, futhi amaphrojekthi amakhulu kakhulu aphendula ngokushesha okuphindwe ka-4 kuya ku-5 ku-Connection. Amaphrojekthi amakhulu kakhulu awasayiqandisi ikhompyutha uma inkumbulo incipha, futhi kugcinwa umbiko wokuphahlazeka ukuze kusizwe abasekeli."
-      ],
-      "fil": [
-        "**Redundancy:** bagong button sa kahon ng Wiring. Bawat port na may kable ay nagkakaroon ng backup port (Primary sa itaas na hanay ng Device, Backup sa hanay sa ibaba), sa Connection, Pixel Mapping, Drawing at 3D.",
-        "**Grid:** may Red, Green, Blue at White ang kahon ng Lines, at Radar na ang kahon ng Effects, na may itim na sinag sa puting background (pati sa extended screen) at pag-record ng MP4 sa File format.",
-        "**Drawing at Connection:** mga print sheet (A4, A3, 1920 x 1080, 4K) na may Custom na laki sa milimetro o sentimetro, at kinokopya ng Ctrl+C / Ctrl+V ng mga screen pati ang kanilang mga Device nang may eksaktong bilang ng port.",
-        "**Bilis at kaligtasan:** mga 3 beses na mas mabilis ang Drawing at 4 hanggang 5 beses na mas mabilis tumugon ang malalaking proyekto sa Connection. Hindi na nagpapa-freeze ng computer ang napakalalaking proyekto kapag kulang ang memory, at may sine-save na crash report para makatulong sa support."
-      ],
-      "ta": [
-        "**Redundancy:** Wiring பெட்டியில் புதிய பொத்தான். கேபிள் உள்ள ஒவ்வொரு போர்ட்டுக்கும் ஒரு காப்பு போர்ட் கிடைக்கிறது (Device-இன் மேல் வரிசையில் Primary, கீழ் வரிசையில் Backup), Connection, Pixel Mapping, Drawing மற்றும் 3D-இல்.",
-        "**Grid:** Lines பெட்டியில் Red, Green, Blue, White உள்ளன; Effects பெட்டி இப்போது Radar: வெள்ளைப் பின்னணியில் கருப்புக் கதிர் (விரிவாக்கப்பட்ட திரையிலும்) மற்றும் File format-இல் MP4 பதிவு.",
-        "**Drawing மற்றும் Connection:** மில்லிமீட்டர் அல்லது சென்டிமீட்டரில் Custom அளவுடன் அச்சுத் தாள்கள் (A4, A3, 1920 x 1080, 4K), மேலும் திரைகளை Ctrl+C / Ctrl+V செய்தால் அவற்றின் Device-களும் சரியான போர்ட் எண்ணிக்கையுடன் நகலெடுக்கப்படும்.",
-        "**வேகமும் பாதுகாப்பும்:** Drawing சுமார் 3 மடங்கு வேகமானது, மிகப் பெரிய திட்டங்கள் Connection-இல் 4 முதல் 5 மடங்கு வேகமாகப் பதிலளிக்கின்றன. நினைவகம் குறையும்போது மிகப் பெரிய திட்டங்கள் இனி கணினியை உறையச் செய்யாது, ஆதரவுக்கு உதவ ஒரு செயலிழப்பு அறிக்கை சேமிக்கப்படுகிறது."
-      ],
-      "te": [
-        "**Redundancy:** Wiring పెట్టెలో కొత్త బటన్. కేబుల్ ఉన్న ప్రతి పోర్ట్‌కు ఒక బ్యాకప్ పోర్ట్ వస్తుంది (Device పై వరుసలో Primary, కింది వరుసలో Backup), Connection, Pixel Mapping, Drawing, 3Dలో.",
-        "**Grid:** Lines పెట్టెలో Red, Green, Blue, White ఉన్నాయి, Effects పెట్టె ఇప్పుడు Radar: తెలుపు నేపథ్యాలపై నల్లని కిరణం (విస్తరించిన తెరపై కూడా) మరియు File formatలో MP4 రికార్డింగ్.",
-        "**Drawing, Connection:** మిల్లీమీటర్లు లేదా సెంటీమీటర్లలో Custom పరిమాణంతో ముద్రణ షీట్లు (A4, A3, 1920 x 1080, 4K), తెరలను Ctrl+C / Ctrl+V చేస్తే వాటి Deviceలు కూడా సరైన పోర్ట్‌ల సంఖ్యతో కాపీ అవుతాయి.",
-        "**వేగం, భద్రత:** Drawing సుమారు 3 రెట్లు వేగంగా ఉంది, భారీ ప్రాజెక్ట్‌లు Connectionలో 4 నుంచి 5 రెట్లు వేగంగా స్పందిస్తాయి. మెమరీ తక్కువైనప్పుడు చాలా పెద్ద ప్రాజెక్ట్‌లు ఇక కంప్యూటర్‌ను స్తంభింపజేయవు, సపోర్ట్‌కు సహాయపడేందుకు క్రాష్ నివేదిక సేవ్ అవుతుంది."
-      ],
-      "mr": [
-        "**Redundancy:** Wiring चौकटीत नवे बटण. केबल असलेल्या प्रत्येक पोर्टला एक बॅकअप पोर्ट मिळतो (Device च्या वरच्या ओळीत Primary, खालच्या ओळीत Backup), Connection, Pixel Mapping, Drawing आणि 3D मध्ये.",
-        "**Grid:** Lines चौकटीत Red, Green, Blue आणि White आहेत, आणि Effects चौकट आता Radar आहे: पांढऱ्या पार्श्वभूमीवर काळा किरण (विस्तारित स्क्रीनवरही) आणि File format मध्ये MP4 रेकॉर्डिंग.",
-        "**Drawing आणि Connection:** मिलिमीटर किंवा सेंटिमीटरमध्ये Custom आकारासह छपाई पत्रके (A4, A3, 1920 x 1080, 4K), आणि स्क्रीनचे Ctrl+C / Ctrl+V केल्यावर त्यांचे Device देखील अचूक पोर्ट संख्येसह कॉपी होतात.",
-        "**वेग आणि सुरक्षितता:** Drawing सुमारे 3 पट वेगवान आहे आणि प्रचंड प्रकल्प Connection मध्ये 4 ते 5 पट वेगाने प्रतिसाद देतात. मेमरी कमी पडल्यावर खूप मोठे प्रकल्प आता संगणक गोठवत नाहीत, आणि सहाय्यासाठी क्रॅश अहवाल जतन केला जातो."
-      ],
-      "da": [
-        "**Redundancy:** ny knap i Wiring-feltet. Hver port med kabel får en reserveport (Primary i den øverste række på Device, Backup i rækken nedenunder) i Connection, Pixel Mapping, Drawing og 3D.",
-        "**Grid:** Lines-feltet har Red, Green, Blue og White, og Effects-feltet hedder nu Radar, med sort stråle på hvide baggrunde (også på den udvidede skærm) og MP4-optagelse i File format.",
-        "**Drawing og Connection:** udskriftsark (A4, A3, 1920 x 1080, 4K) med Custom-størrelse i millimeter eller centimeter, og Ctrl+C / Ctrl+V af skærme kopierer også deres Devices med det præcise antal porte.",
-        "**Hastighed og sikkerhed:** Drawing er cirka 3 gange hurtigere, og kæmpeprojekter reagerer 4 til 5 gange hurtigere i Connection. Meget store projekter låser ikke længere computeren, når hukommelsen slipper op, og der gemmes en nedbrudsrapport, der hjælper supporten."
-      ],
-      "nb": [
-        "**Redundancy:** ny knapp i Wiring-boksen. Hver port med kabel får en reserveport (Primary i øverste rad på Device, Backup i raden under) i Connection, Pixel Mapping, Drawing og 3D.",
-        "**Grid:** Lines-boksen har Red, Green, Blue og White, og Effects-boksen heter nå Radar, med svart stråle på hvite bakgrunner (også på den utvidede skjermen) og MP4-opptak i File format.",
-        "**Drawing og Connection:** utskriftsark (A4, A3, 1920 x 1080, 4K) med Custom-størrelse i millimeter eller centimeter, og Ctrl+C / Ctrl+V av skjermer kopierer også deres Devices med nøyaktig antall porter.",
-        "**Hastighet og sikkerhet:** Drawing er omtrent 3 ganger raskere, og kjempeprosjekter reagerer 4 til 5 ganger raskere i Connection. Svært store prosjekter fryser ikke lenger datamaskinen når minnet tar slutt, og en krasjrapport lagres for å hjelpe kundestøtten."
-      ],
-      "lt": [
-        "**Redundancy:** naujas mygtukas langelyje Wiring. Kiekvienas prievadas su kabeliu gauna atsarginį prievadą (Primary viršutinėje Device eilėje, Backup eilėje po ja) – Connection, Pixel Mapping, Drawing ir 3D.",
-        "**Grid:** langelyje Lines yra Red, Green, Blue ir White, o langelis Effects dabar yra Radar: juodas spindulys ant balto fono (ir išplėstiniame ekrane) bei MP4 įrašymas File format.",
-        "**Drawing ir Connection:** spausdinimo lapai (A4, A3, 1920 x 1080, 4K) su Custom dydžiu milimetrais arba centimetrais, o ekranų Ctrl+C / Ctrl+V nukopijuoja ir jų Devices su tiksliu prievadų skaičiumi.",
-        "**Greitis ir saugumas:** Drawing yra maždaug 3 kartus greitesnis, o milžiniški projektai Connection reaguoja 4–5 kartus greičiau. Labai dideli projektai nebeužšaldo kompiuterio, kai trūksta atminties, ir išsaugoma strigties ataskaita, padedanti palaikymui."
-      ],
-      "et": [
-        "**Redundancy:** uus nupp Wiring-kastis. Iga kaabliga port saab varupordi (Primary Device’i ülemises reas, Backup selle all olevas reas) – Connectionis, Pixel Mappingus, Drawingus ja 3D-s.",
-        "**Grid:** Lines-kastis on Red, Green, Blue ja White ning Effects-kast on nüüd Radar: must kiir valgel taustal (ka laiendatud ekraanil) ja MP4-salvestus File formatis.",
-        "**Drawing ja Connection:** prindilehed (A4, A3, 1920 x 1080, 4K) Custom-suurusega millimeetrites või sentimeetrites ning ekraanide Ctrl+C / Ctrl+V kopeerib ka nende Device’id täpse pordiarvuga.",
-        "**Kiirus ja ohutus:** Drawing on umbes 3 korda kiirem ning hiiglaslikud projektid reageerivad Connectionis 4–5 korda kiiremini. Väga suured projektid ei hangu enam arvutit, kui mälu jääb väheks, ja kokkujooksmise aruanne salvestatakse toe abistamiseks."
-      ],
-      "sk": [
-        "**Redundancy:** nové tlačidlo v poli Wiring. Každý port s káblom dostane záložný port (Primary v hornom rade Device, Backup v rade pod ním) v Connection, Pixel Mapping, Drawing a 3D.",
-        "**Grid:** pole Lines má Red, Green, Blue a White a pole Effects je teraz Radar: čierny lúč na bielom pozadí (aj na rozšírenej obrazovke) a nahrávanie MP4 vo File format.",
-        "**Drawing a Connection:** tlačové hárky (A4, A3, 1920 x 1080, 4K) s veľkosťou Custom v milimetroch alebo centimetroch a Ctrl+C / Ctrl+V obrazoviek skopíruje aj ich Devices s presným počtom portov.",
-        "**Rýchlosť a bezpečnosť:** Drawing je asi 3-krát rýchlejší a obrovské projekty reagujú v Connection 4- až 5-krát rýchlejšie. Veľmi veľké projekty už pri nedostatku pamäte nezamrazia počítač a ukladá sa správa o páde, ktorá pomáha podpore."
-      ],
-      "bg": [
-        "**Redundancy:** нов бутон в полето Wiring. Всеки порт с кабел получава резервен порт (Primary на горния ред на Device, Backup на реда под него) — в Connection, Pixel Mapping, Drawing и 3D.",
-        "**Grid:** полето Lines има Red, Green, Blue и White, а полето Effects вече е Radar: черен лъч на бял фон (и на разширения екран) и запис в MP4 във File format.",
-        "**Drawing и Connection:** листове за печат (A4, A3, 1920 x 1080, 4K) с размер Custom в милиметри или сантиметри, а Ctrl+C / Ctrl+V на екрани копира и техните Devices с точния брой портове.",
-        "**Скорост и сигурност:** Drawing е около 3 пъти по-бърз, а гигантските проекти реагират в Connection 4 до 5 пъти по-бързо. Много големите проекти вече не блокират компютъра при недостиг на памет, а при срив се записва отчет, който помага на поддръжката."
-      ],
-      "sr": [
-        "**Redundancy:** ново дугме у пољу Wiring. Сваки порт са каблом добија резервни порт (Primary у горњем реду Device-а, Backup у реду испод) — у Connection-у, Pixel Mapping-у, Drawing-у и 3D-у.",
-        "**Grid:** поље Lines има Red, Green, Blue и White, а поље Effects је сада Radar: црни сноп на белој позадини (и на проширеном екрану) и снимање у MP4 у File format-у.",
-        "**Drawing и Connection:** листови за штампу (A4, A3, 1920 x 1080, 4K) са величином Custom у милиметрима или центиметрима, а Ctrl+C / Ctrl+V екрана копира и њихове Device-е са тачним бројем портова.",
-        "**Брзина и безбедност:** Drawing је око 3 пута бржи, а огромни пројекти у Connection-у реагују 4 до 5 пута брже. Веома велики пројекти више не замрзавају рачунар када понестане меморије, а чува се извештај о паду који помаже подршци."
-      ],
-      "hr": [
-        "**Redundancy:** novi gumb u okviru Wiring. Svaki priključak s kabelom dobiva pričuvni priključak (Primary u gornjem redu Devicea, Backup u redu ispod), u Connectionu, Pixel Mappingu, Drawingu i 3D-u.",
-        "**Grid:** okvir Lines ima Red, Green, Blue i White, a okvir Effects sada je Radar: crni snop na bijeloj pozadini (i na proširenom zaslonu) i snimanje MP4 u File formatu.",
-        "**Drawing i Connection:** listovi za ispis (A4, A3, 1920 x 1080, 4K) s veličinom Custom u milimetrima ili centimetrima, a Ctrl+C / Ctrl+V zaslona kopira i njihove Deviceove s točnim brojem priključaka.",
-        "**Brzina i sigurnost:** Drawing je oko 3 puta brži, a golemi projekti u Connectionu reagiraju 4 do 5 puta brže. Vrlo veliki projekti više ne zamrzavaju računalo kad ponestane memorije, a sprema se izvješće o rušenju koje pomaže podršci."
-      ],
-      "gu": [
-        "**Redundancy:** Wiring બૉક્સમાં નવું બટન. કેબલવાળા દરેક પોર્ટને એક બૅકઅપ પોર્ટ મળે છે (Device ની ઉપરની હરોળમાં Primary, નીચેની હરોળમાં Backup), Connection, Pixel Mapping, Drawing અને 3D માં.",
-        "**Grid:** Lines બૉક્સમાં Red, Green, Blue અને White છે, અને Effects બૉક્સ હવે Radar છે: સફેદ પૃષ્ઠભૂમિ પર કાળું કિરણ (વિસ્તૃત સ્ક્રીન પર પણ) અને File format માં MP4 રેકોર્ડિંગ.",
-        "**Drawing અને Connection:** મિલીમીટર અથવા સેન્ટીમીટરમાં Custom કદ સાથેની પ્રિન્ટ શીટ્સ (A4, A3, 1920 x 1080, 4K), અને સ્ક્રીનને Ctrl+C / Ctrl+V કરવાથી તેના Device પણ ચોક્કસ પોર્ટ સંખ્યા સાથે કૉપિ થાય છે.",
-        "**ઝડપ અને સલામતી:** Drawing લગભગ 3 ગણું ઝડપી છે અને વિશાળ પ્રોજેક્ટ Connection માં 4 થી 5 ગણા ઝડપથી પ્રતિભાવ આપે છે. મેમરી ઓછી હોય ત્યારે બહુ મોટા પ્રોજેક્ટ હવે કમ્પ્યુટરને થીજવતા નથી, અને સપોર્ટને મદદ માટે ક્રેશ રિપોર્ટ સાચવવામાં આવે છે."
-      ],
-      "pa": [
-        "**Redundancy:** Wiring ਡੱਬੇ ਵਿੱਚ ਨਵਾਂ ਬਟਨ। ਕੇਬਲ ਵਾਲੇ ਹਰ ਪੋਰਟ ਨੂੰ ਇੱਕ ਬੈਕਅੱਪ ਪੋਰਟ ਮਿਲਦਾ ਹੈ (Device ਦੀ ਉੱਪਰਲੀ ਕਤਾਰ ਵਿੱਚ Primary, ਹੇਠਲੀ ਕਤਾਰ ਵਿੱਚ Backup), Connection, Pixel Mapping, Drawing ਅਤੇ 3D ਵਿੱਚ।",
-        "**Grid:** Lines ਡੱਬੇ ਵਿੱਚ Red, Green, Blue ਅਤੇ White ਹਨ, ਅਤੇ Effects ਡੱਬਾ ਹੁਣ Radar ਹੈ: ਚਿੱਟੇ ਪਿਛੋਕੜ ’ਤੇ ਕਾਲੀ ਕਿਰਨ (ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ ’ਤੇ ਵੀ) ਅਤੇ File format ਵਿੱਚ MP4 ਰਿਕਾਰਡਿੰਗ।",
-        "**Drawing ਅਤੇ Connection:** ਮਿਲੀਮੀਟਰ ਜਾਂ ਸੈਂਟੀਮੀਟਰ ਵਿੱਚ Custom ਆਕਾਰ ਵਾਲੀਆਂ ਪ੍ਰਿੰਟ ਸ਼ੀਟਾਂ (A4, A3, 1920 x 1080, 4K), ਅਤੇ ਸਕ੍ਰੀਨਾਂ ਨੂੰ Ctrl+C / Ctrl+V ਕਰਨ ’ਤੇ ਉਨ੍ਹਾਂ ਦੇ Device ਵੀ ਸਹੀ ਪੋਰਟ ਗਿਣਤੀ ਨਾਲ ਕਾਪੀ ਹੁੰਦੇ ਹਨ।",
-        "**ਰਫ਼ਤਾਰ ਅਤੇ ਸੁਰੱਖਿਆ:** Drawing ਲਗਭਗ 3 ਗੁਣਾ ਤੇਜ਼ ਹੈ ਅਤੇ ਵਿਸ਼ਾਲ ਪ੍ਰੋਜੈਕਟ Connection ਵਿੱਚ 4 ਤੋਂ 5 ਗੁਣਾ ਤੇਜ਼ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਮੈਮਰੀ ਘੱਟ ਹੋਣ ’ਤੇ ਬਹੁਤ ਵੱਡੇ ਪ੍ਰੋਜੈਕਟ ਹੁਣ ਕੰਪਿਊਟਰ ਨੂੰ ਜਾਮ ਨਹੀਂ ਕਰਦੇ, ਅਤੇ ਸਹਾਇਤਾ ਲਈ ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ ਸੰਭਾਲੀ ਜਾਂਦੀ ਹੈ।"
-      ],
-      "kn": [
-        "**Redundancy:** Wiring ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಹೊಸ ಬಟನ್. ಕೇಬಲ್ ಇರುವ ಪ್ರತಿ ಪೋರ್ಟ್‌ಗೆ ಒಂದು ಬ್ಯಾಕಪ್ ಪೋರ್ಟ್ ಸಿಗುತ್ತದೆ (Device ನ ಮೇಲಿನ ಸಾಲಿನಲ್ಲಿ Primary, ಕೆಳಗಿನ ಸಾಲಿನಲ್ಲಿ Backup), Connection, Pixel Mapping, Drawing ಮತ್ತು 3D ಯಲ್ಲಿ.",
-        "**Grid:** Lines ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ Red, Green, Blue ಮತ್ತು White ಇವೆ, ಮತ್ತು Effects ಪೆಟ್ಟಿಗೆ ಈಗ Radar: ಬಿಳಿ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಕಪ್ಪು ಕಿರಣ (ವಿಸ್ತೃತ ಪರದೆಯಲ್ಲೂ) ಮತ್ತು File format ನಲ್ಲಿ MP4 ರೆಕಾರ್ಡಿಂಗ್.",
-        "**Drawing ಮತ್ತು Connection:** ಮಿಲಿಮೀಟರ್ ಅಥವಾ ಸೆಂಟಿಮೀಟರ್‌ನಲ್ಲಿ Custom ಗಾತ್ರದ ಮುದ್ರಣ ಹಾಳೆಗಳು (A4, A3, 1920 x 1080, 4K), ಮತ್ತು ಪರದೆಗಳನ್ನು Ctrl+C / Ctrl+V ಮಾಡಿದರೆ ಅವುಗಳ Device ಗಳೂ ನಿಖರ ಪೋರ್ಟ್ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ನಕಲಾಗುತ್ತವೆ.",
-        "**ವೇಗ ಮತ್ತು ಸುರಕ್ಷತೆ:** Drawing ಸುಮಾರು 3 ಪಟ್ಟು ವೇಗವಾಗಿದೆ ಮತ್ತು ಬೃಹತ್ ಯೋಜನೆಗಳು Connection ನಲ್ಲಿ 4 ರಿಂದ 5 ಪಟ್ಟು ವೇಗವಾಗಿ ಸ್ಪಂದಿಸುತ್ತವೆ. ಮೆಮೊರಿ ಕಡಿಮೆಯಾದಾಗ ತುಂಬಾ ದೊಡ್ಡ ಯೋಜನೆಗಳು ಇನ್ನು ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ಸ್ಥಗಿತಗೊಳಿಸುವುದಿಲ್ಲ, ಮತ್ತು ಬೆಂಬಲಕ್ಕೆ ನೆರವಾಗಲು ಕ್ರ್ಯಾಶ್ ವರದಿ ಉಳಿಸಲಾಗುತ್ತದೆ."
-      ],
-      "ne": [
-        "**Redundancy:** Wiring बाकसमा नयाँ बटन। केबल भएको हरेक पोर्टले एउटा ब्याकअप पोर्ट पाउँछ (Device को माथिल्लो पङ्क्तिमा Primary, तल्लो पङ्क्तिमा Backup), Connection, Pixel Mapping, Drawing र 3D मा।",
-        "**Grid:** Lines बाकसमा Red, Green, Blue र White छन्, र Effects बाकस अब Radar हो: सेतो पृष्ठभूमिमा कालो किरण (विस्तारित स्क्रिनमा पनि) र File format मा MP4 रेकर्डिङ।",
-        "**Drawing र Connection:** मिलिमिटर वा सेन्टिमिटरमा Custom आकारसहित प्रिन्ट पानाहरू (A4, A3, 1920 x 1080, 4K), र स्क्रिनहरू Ctrl+C / Ctrl+V गर्दा तिनका Device पनि सही पोर्ट सङ्ख्यासहित प्रतिलिपि हुन्छन्।",
-        "**गति र सुरक्षा:** Drawing लगभग 3 गुणा छिटो छ र विशाल परियोजनाहरूले Connection मा 4 देखि 5 गुणा छिटो प्रतिक्रिया दिन्छन्। मेमोरी कम हुँदा धेरै ठूला परियोजनाले अब कम्प्युटर जाम गर्दैनन्, र सहयोगका लागि क्र्यास रिपोर्ट सुरक्षित गरिन्छ।"
-      ],
-      "km": [
-        "**Redundancy:** ប៊ូតុងថ្មីក្នុងប្រអប់ Wiring។ ច្រកនីមួយៗដែលមានខ្សែកាបទទួលបានច្រកបម្រុងមួយ (Primary នៅជួរខាងលើនៃ Device និង Backup នៅជួរខាងក្រោម) នៅក្នុង Connection, Pixel Mapping, Drawing និង 3D។",
-        "**Grid:** ប្រអប់ Lines មាន Red, Green, Blue និង White ហើយប្រអប់ Effects ឥឡូវជា Radar៖ កាំរស្មីខ្មៅលើផ្ទៃខាងក្រោយពណ៌ស (ក៏នៅលើអេក្រង់ពង្រីកដែរ) និងការថត MP4 ក្នុង File format។",
-        "**Drawing និង Connection:** សន្លឹកបោះពុម្ព (A4, A3, 1920 x 1080, 4K) ដែលមានទំហំ Custom ជាមិល្លីម៉ែត្រ ឬសង់ទីម៉ែត្រ ហើយការ Ctrl+C / Ctrl+V អេក្រង់ចម្លង Device របស់វាផងដែរ ជាមួយចំនួនច្រកត្រឹមត្រូវ។",
-        "**ល្បឿន និងសុវត្ថិភាព:** Drawing លឿនជាងប្រហែល 3 ដង ហើយគម្រោងធំៗឆ្លើយតបក្នុង Connection លឿនជាង 4 ទៅ 5 ដង។ គម្រោងធំខ្លាំងលែងធ្វើឱ្យកុំព្យូទ័រគាំងពេលអង្គចងចាំខ្វះ ហើយរបាយការណ៍គាំងត្រូវបានរក្សាទុកដើម្បីជួយផ្នែកជំនួយ។"
-      ],
-      "kk": [
-        "**Redundancy:** Wiring өрісінде жаңа батырма. Кабелі бар әр порт резервтік порт алады (Device-тің жоғарғы қатарында Primary, астыңғы қатарында Backup) — Connection, Pixel Mapping, Drawing және 3D ішінде.",
-        "**Grid:** Lines өрісінде Red, Green, Blue және White бар, ал Effects өрісі енді Radar: ақ фонда қара сәуле (кеңейтілген экранда да) және File format ішінде MP4 жазу.",
-        "**Drawing және Connection:** миллиметр немесе сантиметрмен берілетін Custom өлшемді басып шығару парақтары (A4, A3, 1920 x 1080, 4K), ал экрандарды Ctrl+C / Ctrl+V арқылы көшіру олардың Device-терін де дәл порт санымен көшіреді.",
-        "**Жылдамдық және қауіпсіздік:** Drawing шамамен 3 есе жылдам, ал алып жобалар Connection ішінде 4–5 есе жылдам жауап береді. Жад жетпегенде өте үлкен жобалар енді компьютерді қатырмайды, ал қолдауға көмектесу үшін ақау туралы есеп сақталады."
-      ],
-      "uz": [
-        "**Redundancy:** Wiring oynasida yangi tugma. Kabelli har bir port zaxira port oladi (Device’ning yuqori qatorida Primary, pastki qatorida Backup) — Connection, Pixel Mapping, Drawing va 3D’da.",
-        "**Grid:** Lines oynasida Red, Green, Blue va White bor, Effects oynasi esa endi Radar: oq fonda qora nur (kengaytirilgan ekranda ham) va File format’da MP4 yozib olish.",
-        "**Drawing va Connection:** millimetr yoki santimetrda Custom o‘lchamli chop etish varaqlari (A4, A3, 1920 x 1080, 4K), ekranlarni Ctrl+C / Ctrl+V qilish esa ularning Device’larini ham aniq portlar soni bilan nusxalaydi.",
-        "**Tezlik va xavfsizlik:** Drawing taxminan 3 baravar tezroq, ulkan loyihalar esa Connection’da 4–5 baravar tezroq javob beradi. Xotira kamayganda juda katta loyihalar endi kompyuterni qotirmaydi va yordam xizmatiga ko‘maklashish uchun nosozlik hisoboti saqlanadi."
-      ],
-      "am": [
-        "**Redundancy:** በWiring ሳጥን ውስጥ አዲስ አዝራር። ገመድ ያለው እያንዳንዱ ወደብ የመጠባበቂያ ወደብ ያገኛል (Primary በDevice የላይኛው ረድፍ፣ Backup ከሱ በታች ባለው ረድፍ)፣ በConnection፣ በPixel Mapping፣ በDrawing እና በ3D።",
-        "**Grid:** የLines ሳጥን Red፣ Green፣ Blue እና White አለው፣ የEffects ሳጥንም አሁን Radar ሆኗል፤ በነጭ ዳራ ላይ ጥቁር ጨረር (በተዘረጋው ማያ ላይም) እና በFile format ውስጥ የMP4 ቀረጻ።",
-        "**Drawing እና Connection:** በሚሊሜትር ወይም በሴንቲሜትር የCustom መጠን ያላቸው የሕትመት ወረቀቶች (A4፣ A3፣ 1920 x 1080፣ 4K)፣ ማያዎችን በCtrl+C / Ctrl+V መቅዳትም የDevice ዎቻቸውን በትክክለኛ የወደብ ብዛት ይቀዳል።",
-        "**ፍጥነት እና ደህንነት:** Drawing በግምት 3 እጥፍ ፈጣን ነው፣ ግዙፍ ፕሮጀክቶችም በConnection ውስጥ ከ4 እስከ 5 እጥፍ በፍጥነት ምላሽ ይሰጣሉ። ማህደረ ትውስታ ሲያንስ በጣም ትላልቅ ፕሮጀክቶች ከእንግዲህ ኮምፒውተሩን አያቀዘቅዙም፣ ድጋፍን ለመርዳትም የብልሽት ሪፖርት ይቀመጣል።"
-      ],
-      "sl": [
-        "**Redundancy:** nov gumb v polju Wiring. Vsaka vrata s kablom dobijo rezervna vrata (Primary v zgornji vrsti Device, Backup v vrsti pod njo), v Connection, Pixel Mapping, Drawing in 3D.",
-        "**Grid:** polje Lines ima Red, Green, Blue in White, polje Effects pa je zdaj Radar: črn žarek na belem ozadju (tudi na razširjenem zaslonu) in snemanje MP4 v File format.",
-        "**Drawing in Connection:** listi za tiskanje (A4, A3, 1920 x 1080, 4K) z velikostjo Custom v milimetrih ali centimetrih, Ctrl+C / Ctrl+V zaslonov pa kopira tudi njihove Devices s točnim številom vrat.",
-        "**Hitrost in varnost:** Drawing je približno 3-krat hitrejši, ogromni projekti pa se v Connection odzivajo 4- do 5-krat hitreje. Zelo veliki projekti ne zamrznejo več računalnika, ko zmanjka pomnilnika, shrani pa se poročilo o sesutju, ki pomaga podpori."
-      ],
-      "kab": [
-        "**Redundancy:** taqeffalt tamaynut deg tenkult Wiring. Yal tawwurt s cable ad tawi tawwurt n uḥraz (Primary deg yizirig n ufella n Device, Backup deg yizirig n wadda), deg Connection, Pixel Mapping, Drawing d 3D.",
-        "**Grid:** tanaka Lines tesɛa Red, Green, Blue d White, yerna tanaka Effects tuɣal d Radar: afeggag n tafat aberkan ɣef ugilal amellal (ula deg ugdil yettwasnernin) d usekles MP4 deg File format.",
-        "**Drawing d Connection:** tiferkiwin n usiggez (A4, A3, 1920 x 1080, 4K) s tiddi Custom s milimitr neɣ s santimitr, yerna Ctrl+C / Ctrl+V n igdilen ad yessenɣel ula d Device-nsen s umḍan ameɣtu n tewwura.",
-        "**Tazzla d tɣellist:** Drawing yettazzal azal n 3 n tikkal ugar, yerna isenfaren imeqqranen ttarran-d deg Connection 4 ar 5 n tikkal s tazzla ugar. Isenfaren imeqqranen aṭas ur ssegrasen ara akk aselkim mi ara tneqqes tkatut, yerna aneqqis n uɣelluy yettwasekles i wakken ad yeɛiwen tallalt."
       ]
     }
   }
