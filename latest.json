@@ -1,9 +1,431 @@
 {
-  "version": "3.1.2",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.2/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.2/RAGrid-Mac.dmg",
+  "version": "3.1.3",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.3/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.3/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "3.1.3": {
+      "en": [
+        "**R-A Grid:** the program is called R-A Grid again. The start screen now has two large cards, LED in red and Projection in blue, and the Update arrows are green again.",
+        "**Signal:** the Signal tab is now in the Projection, after the Grid.",
+        "**Screen:** with one projector, the drawing turns in 3D, with the screen on two tripods, the truss, the floor and the back wall. The new Image vs screen box shows how the image fits the screen.",
+        "**Throw:** arrows on both sides of the image bar and of the zoom, and the image starts on Width. The Blend can be typed in Properties, in % or px.",
+        "**Languages:** shorter texts in 31 languages, so the Electrical block and the other labels fit in every language."
+      ],
+      "pt": [
+        "**R-A Grid:** o programa volta a se chamar R-A Grid. A tela inicial agora tem dois cartões grandes, o LED em vermelho e a Projection em azul, e as setas do Update voltaram a ser verdes.",
+        "**Signal:** a aba Signal agora fica na Projection, depois da Grid.",
+        "**Screen:** com um projetor, o desenho gira em 3D, com a tela em dois tripés, a treliça, o chão e a parede do fundo. A nova caixa Image vs screen mostra como a imagem cabe na tela.",
+        "**Throw:** setas dos dois lados da barra da imagem e do zoom, e a imagem começa em Width. O Blend pode ser digitado no Properties, em % ou px.",
+        "**Idiomas:** textos mais curtos em 31 idiomas, para o bloco Electrical e os outros rótulos caberem em todos os idiomas."
+      ],
+      "es": [
+        "**R-A Grid:** el programa vuelve a llamarse R-A Grid. La pantalla de inicio ahora tiene dos tarjetas grandes, LED en rojo y Projection en azul, y las flechas de Update vuelven a ser verdes.",
+        "**Signal:** la pestaña Signal ahora está en la Projection, después de la Grid.",
+        "**Screen:** con un proyector, el dibujo gira en 3D, con la pantalla sobre dos trípodes, el truss, el suelo y la pared del fondo. La nueva casilla Image vs screen muestra cómo encaja la imagen en la pantalla.",
+        "**Throw:** flechas a ambos lados de la barra de la imagen y del zoom, y la imagen empieza en Width. El Blend se puede escribir en Properties, en % o px.",
+        "**Idiomas:** textos más cortos en 31 idiomas, para que el bloque Electrical y las demás etiquetas quepan en todos los idiomas."
+      ],
+      "fr": [
+        "**R-A Grid :** le programme s'appelle de nouveau R-A Grid. L'écran d'accueil a maintenant deux grandes cartes, LED en rouge et Projection en bleu, et les flèches d'Update sont de nouveau vertes.",
+        "**Signal :** l'onglet Signal est maintenant dans la Projection, après la Grid.",
+        "**Screen :** avec un projecteur, le dessin tourne en 3D, avec l'écran sur deux trépieds, la structure (truss), le sol et le mur du fond. La nouvelle case Image vs screen montre comment l'image tient dans l'écran.",
+        "**Throw :** des flèches des deux côtés de la barre de l'image et du zoom, et l'image commence sur Width. Le Blend peut être saisi dans Properties, en % ou en px.",
+        "**Langues :** des textes plus courts dans 31 langues, pour que le bloc Electrical et les autres libellés tiennent dans toutes les langues."
+      ],
+      "de": [
+        "**R-A Grid:** das Programm heißt wieder R-A Grid. Der Startbildschirm hat jetzt zwei große Karten, LED in Rot und Projection in Blau, und die Pfeile von Update sind wieder grün.",
+        "**Signal:** der Reiter Signal ist jetzt in der Projection, nach der Grid.",
+        "**Screen:** mit einem Projektor dreht sich die Zeichnung in 3D, mit der Leinwand auf zwei Stativen, der Traverse, dem Boden und der Rückwand. Das neue Feld Image vs screen zeigt, wie das Bild auf die Leinwand passt.",
+        "**Throw:** Pfeile auf beiden Seiten der Bildleiste und des Zooms, und das Bild beginnt bei Width. Der Blend kann in Properties eingegeben werden, in % oder px.",
+        "**Sprachen:** kürzere Texte in 31 Sprachen, damit der Block Electrical und die anderen Beschriftungen in jede Sprache passen."
+      ],
+      "it": [
+        "**R-A Grid:** il programma si chiama di nuovo R-A Grid. La schermata iniziale ora ha due grandi schede, LED in rosso e Projection in blu, e le frecce di Update sono di nuovo verdi.",
+        "**Signal:** la scheda Signal ora è nella Projection, dopo la Grid.",
+        "**Screen:** con un proiettore, il disegno ruota in 3D, con lo schermo su due treppiedi, l'americana, il pavimento e la parete di fondo. La nuova casella Image vs screen mostra come l'immagine sta nello schermo.",
+        "**Throw:** frecce ai due lati della barra dell'immagine e dello zoom, e l'immagine parte da Width. Il Blend si può digitare in Properties, in % o px.",
+        "**Lingue:** testi più corti in 31 lingue, perché il blocco Electrical e le altre etichette stiano in ogni lingua."
+      ],
+      "nl": [
+        "**R-A Grid:** het programma heet weer R-A Grid. Het startscherm heeft nu twee grote kaarten, LED in rood en Projection in blauw, en de pijlen van Update zijn weer groen.",
+        "**Signal:** het tabblad Signal staat nu in de Projection, na de Grid.",
+        "**Screen:** met één projector draait de tekening in 3D, met het scherm op twee statieven, de truss, de vloer en de achterwand. Het nieuwe vak Image vs screen toont hoe het beeld op het scherm past.",
+        "**Throw:** pijlen aan beide kanten van de beeldbalk en van de zoom, en het beeld begint op Width. De Blend kan in Properties worden ingevoerd, in % of px.",
+        "**Talen:** kortere teksten in 31 talen, zodat het blok Electrical en de andere labels in elke taal passen."
+      ],
+      "ru": [
+        "**R-A Grid:** программа снова называется R-A Grid. На стартовом экране теперь две большие карточки: LED красным и Projection синим, а стрелки Update снова зелёные.",
+        "**Signal:** вкладка Signal теперь находится в Projection, после Grid.",
+        "**Screen:** с одним проектором рисунок поворачивается в 3D: экран на двух штативах, ферма, пол и задняя стена. Новое поле Image vs screen показывает, как изображение помещается на экране.",
+        "**Throw:** стрелки с обеих сторон полосы изображения и зума, а изображение начинается с Width. Blend можно ввести в Properties, в % или px.",
+        "**Языки:** более короткие тексты на 31 языке, чтобы блок Electrical и другие подписи помещались на любом языке."
+      ],
+      "tr": [
+        "**R-A Grid:** programın adı yeniden R-A Grid. Başlangıç ekranında artık iki büyük kart var: kırmızı LED ve mavi Projection; Update okları da yeniden yeşil.",
+        "**Signal:** Signal sekmesi artık Projection içinde, Grid'den sonra.",
+        "**Screen:** tek projektörle çizim 3D olarak döner; perde iki tripod üzerinde, truss, zemin ve arka duvarla birlikte görünür. Yeni Image vs screen kutusu görüntünün perdeye nasıl oturduğunu gösterir.",
+        "**Throw:** görüntü çubuğunun ve zoom'un iki yanında oklar var ve görüntü Width ile başlar. Blend, Properties'te % veya px olarak yazılabilir.",
+        "**Diller:** 31 dilde daha kısa metinler; böylece Electrical bloğu ve diğer etiketler her dilde sığar."
+      ],
+      "id": [
+        "**R-A Grid:** program kembali bernama R-A Grid. Layar awal kini memiliki dua kartu besar, LED berwarna merah dan Projection berwarna biru, dan panah Update kembali hijau.",
+        "**Signal:** tab Signal kini ada di Projection, setelah Grid.",
+        "**Screen:** dengan satu proyektor, gambar berputar dalam 3D, dengan layar di atas dua tripod, truss, lantai, dan dinding belakang. Kotak baru Image vs screen menunjukkan bagaimana gambar pas di layar.",
+        "**Throw:** panah di kedua sisi bilah gambar dan zoom, dan gambar dimulai di Width. Blend dapat diketik di Properties, dalam % atau px.",
+        "**Bahasa:** teks lebih pendek dalam 31 bahasa, agar blok Electrical dan label lainnya muat di setiap bahasa."
+      ],
+      "hu": [
+        "**R-A Grid:** a program neve ismét R-A Grid. A kezdőképernyőn most két nagy kártya van, a LED pirosan és a Projection kéken, az Update nyilai pedig újra zöldek.",
+        "**Signal:** a Signal fül most a Projectionben van, a Grid után.",
+        "**Screen:** egy projektorral a rajz 3D-ben fordul el: a vászon két állványon, a tartószerkezet (truss), a padló és a hátsó fal. Az új Image vs screen mező megmutatja, hogyan fér el a kép a vásznon.",
+        "**Throw:** nyilak a képsáv és a zoom két oldalán, és a kép a Width értékkel indul. A Blend a Properties részben is beírható, %-ban vagy px-ben.",
+        "**Nyelvek:** rövidebb szövegek 31 nyelven, hogy az Electrical blokk és a többi felirat minden nyelven elférjen."
+      ],
+      "zh-Hans": [
+        "**R-A Grid:** 程序重新命名为 R-A Grid。启动画面现在有两张大卡片:红色的 LED 和蓝色的 Projection,Update 的箭头也重新变为绿色。",
+        "**Signal:** Signal 标签页现在位于 Projection 中,在 Grid 之后。",
+        "**Screen:** 使用一台投影机时,图形以 3D 旋转,显示两个三脚架上的幕布、桁架、地面和后墙。新的 Image vs screen 框显示图像如何适配幕布。",
+        "**Throw:** 图像条和变焦两侧都有箭头,图像从 Width 开始。Blend 可以在 Properties 中输入,单位为 % 或 px。",
+        "**语言:** 31 种语言的文字更短,让 Electrical 区块和其他标签在每种语言中都能完整显示。"
+      ],
+      "zh-Hant": [
+        "**R-A Grid:** 程式重新命名為 R-A Grid。開始畫面現在有兩張大卡片:紅色的 LED 和藍色的 Projection,Update 的箭頭也重新變回綠色。",
+        "**Signal:** Signal 分頁現在位於 Projection 中,在 Grid 之後。",
+        "**Screen:** 使用一台投影機時,圖形以 3D 旋轉,顯示兩個三腳架上的幕布、桁架、地面和後牆。新的 Image vs screen 方塊顯示影像如何符合幕布。",
+        "**Throw:** 影像列和變焦兩側都有箭頭,影像從 Width 開始。Blend 可以在 Properties 中輸入,單位為 % 或 px。",
+        "**語言:** 31 種語言的文字更短,讓 Electrical 區塊和其他標籤在每種語言中都能完整顯示。"
+      ],
+      "ja": [
+        "**R-A Grid:** プログラム名が再び R-A Grid になりました。スタート画面は大きな 2 枚のカードになり、LED は赤、Projection は青で、Update の矢印は再び緑になりました。",
+        "**Signal:** Signal タブは Projection の中、Grid の後ろに移りました。",
+        "**Screen:** プロジェクター 1 台のとき、図が 3D で回転し、2 本の三脚に載ったスクリーン、トラス、床、奥の壁が表示されます。新しい Image vs screen ボックスで、映像がスクリーンにどう収まるかがわかります。",
+        "**Throw:** 映像バーとズームの両側に矢印が付き、映像は Width から始まります。Blend は Properties で % または px で入力できます。",
+        "**言語:** 31 の言語で表示を短くし、Electrical ブロックやほかのラベルがどの言語でも収まるようにしました。"
+      ],
+      "ko": [
+        "**R-A Grid:** 프로그램 이름이 다시 R-A Grid가 되었습니다. 시작 화면에는 이제 큰 카드 두 개가 있으며, LED는 빨간색, Projection은 파란색이고 Update 화살표는 다시 초록색입니다.",
+        "**Signal:** Signal 탭은 이제 Projection 안, Grid 다음에 있습니다.",
+        "**Screen:** 프로젝터가 한 대일 때 그림이 3D로 회전하며, 삼각대 두 개 위의 스크린, 트러스, 바닥, 뒷벽이 보입니다. 새 Image vs screen 상자는 영상이 스크린에 어떻게 맞는지 보여 줍니다.",
+        "**Throw:** 영상 막대와 줌 양쪽에 화살표가 생겼고, 영상은 Width로 시작합니다. Blend는 Properties에서 % 또는 px로 입력할 수 있습니다.",
+        "**언어:** 31개 언어의 문구를 짧게 줄여 Electrical 블록과 다른 라벨이 모든 언어에서 들어맞습니다."
+      ],
+      "ar": [
+        "**R-A Grid:** عاد اسم البرنامج إلى R-A Grid. تحتوي شاشة البداية الآن على بطاقتين كبيرتين، LED باللون الأحمر وProjection باللون الأزرق، وعادت أسهم Update خضراء.",
+        "**Signal:** أصبح تبويب Signal الآن داخل Projection، بعد Grid.",
+        "**Screen:** مع جهاز عرض واحد، يدور الرسم بشكل ثلاثي الأبعاد 3D، مع الشاشة على حاملين ثلاثيين والهيكل المعدني (truss) والأرضية والجدار الخلفي. ويُظهر المربع الجديد Image vs screen كيف تتناسب الصورة مع الشاشة.",
+        "**Throw:** أسهم على جانبي شريط الصورة والتكبير، وتبدأ الصورة على Width. ويمكن كتابة Blend في Properties، بالنسبة % أو بالبكسل px.",
+        "**اللغات:** نصوص أقصر في 31 لغة، لكي تتسع كتلة Electrical والتسميات الأخرى في كل اللغات."
+      ],
+      "th": [
+        "**R-A Grid:** โปรแกรมกลับมาใช้ชื่อ R-A Grid อีกครั้ง หน้าจอเริ่มต้นตอนนี้มีการ์ดใหญ่สองใบ LED สีแดงและ Projection สีน้ำเงิน และลูกศรของ Update กลับมาเป็นสีเขียว",
+        "**Signal:** แท็บ Signal ตอนนี้อยู่ใน Projection ต่อจาก Grid",
+        "**Screen:** เมื่อใช้โปรเจกเตอร์เครื่องเดียว ภาพวาดจะหมุนเป็น 3D พร้อมจอบนขาตั้งสามขาสองตัว ทรัส พื้น และผนังด้านหลัง ช่องใหม่ Image vs screen แสดงว่าภาพพอดีกับจออย่างไร",
+        "**Throw:** มีลูกศรทั้งสองข้างของแถบภาพและซูม และภาพเริ่มที่ Width ส่วน Blend พิมพ์ได้ใน Properties เป็น % หรือ px",
+        "**ภาษา:** ข้อความสั้นลงใน 31 ภาษา เพื่อให้บล็อก Electrical และป้ายอื่นๆ พอดีในทุกภาษา"
+      ],
+      "hi": [
+        "**R-A Grid:** प्रोग्राम का नाम फिर से R-A Grid है। स्टार्ट स्क्रीन पर अब दो बड़े कार्ड हैं, लाल रंग में LED और नीले रंग में Projection, और Update के तीर फिर से हरे हैं।",
+        "**Signal:** Signal टैब अब Projection में, Grid के बाद है।",
+        "**Screen:** एक प्रोजेक्टर के साथ ड्रॉइंग 3D में घूमती है, जिसमें दो तिपाइयों पर स्क्रीन, ट्रस, फ़र्श और पीछे की दीवार दिखती है। नया Image vs screen बॉक्स दिखाता है कि छवि स्क्रीन में कैसे बैठती है।",
+        "**Throw:** छवि पट्टी और ज़ूम के दोनों ओर तीर हैं, और छवि Width से शुरू होती है। Blend को Properties में % या px में लिखा जा सकता है।",
+        "**भाषाएँ:** 31 भाषाओं में छोटे टेक्स्ट, ताकि Electrical ब्लॉक और बाकी लेबल हर भाषा में समा जाएँ।"
+      ],
+      "vi": [
+        "**R-A Grid:** chương trình lại có tên R-A Grid. Màn hình bắt đầu nay có hai thẻ lớn, LED màu đỏ và Projection màu xanh dương, và các mũi tên Update lại có màu xanh lá.",
+        "**Signal:** thẻ Signal nay nằm trong Projection, sau Grid.",
+        "**Screen:** với một máy chiếu, hình vẽ xoay trong 3D, với màn chiếu trên hai chân máy, khung truss, sàn và bức tường phía sau. Ô mới Image vs screen cho thấy hình ảnh vừa với màn chiếu như thế nào.",
+        "**Throw:** có mũi tên ở hai bên thanh hình ảnh và thanh zoom, và hình ảnh bắt đầu ở Width. Có thể nhập Blend trong Properties, theo % hoặc px.",
+        "**Ngôn ngữ:** văn bản ngắn hơn trong 31 ngôn ngữ, để khối Electrical và các nhãn khác vừa trong mọi ngôn ngữ."
+      ],
+      "bn": [
+        "**R-A Grid:** প্রোগ্রামটির নাম আবার R-A Grid। শুরুর পর্দায় এখন দুটি বড় কার্ড আছে, লাল রঙে LED ও নীল রঙে Projection, আর Update-এর তীরগুলো আবার সবুজ।",
+        "**Signal:** Signal ট্যাব এখন Projection-এ, Grid-এর পরে।",
+        "**Screen:** একটি প্রজেক্টরে আঁকাটি 3D-তে ঘোরে, দুটি তেপায়ার ওপর পর্দা, ট্রাস, মেঝে আর পেছনের দেয়ালসহ। নতুন Image vs screen বাক্স দেখায় ছবি পর্দায় কীভাবে মানায়।",
+        "**Throw:** ছবির বার ও জুমের দুই পাশে তীর, আর ছবি Width থেকে শুরু হয়। Blend এখন Properties-এ % বা px-এ লেখা যায়।",
+        "**ভাষা:** 31টি ভাষায় ছোট লেখা, যাতে Electrical ব্লক ও অন্য লেবেলগুলো প্রতিটি ভাষায় এঁটে যায়।"
+      ],
+      "ms": [
+        "**R-A Grid:** program kembali dinamakan R-A Grid. Skrin mula kini mempunyai dua kad besar, LED berwarna merah dan Projection berwarna biru, dan anak panah Update kembali hijau.",
+        "**Signal:** tab Signal kini berada dalam Projection, selepas Grid.",
+        "**Screen:** dengan satu projektor, lukisan berputar dalam 3D, dengan skrin di atas dua tripod, truss, lantai dan dinding belakang. Kotak baharu Image vs screen menunjukkan cara imej muat pada skrin.",
+        "**Throw:** anak panah di kedua-dua sisi bar imej dan zoom, dan imej bermula pada Width. Blend boleh ditaip dalam Properties, dalam % atau px.",
+        "**Bahasa:** teks lebih pendek dalam 31 bahasa, supaya blok Electrical dan label lain muat dalam setiap bahasa."
+      ],
+      "sv": [
+        "**R-A Grid:** programmet heter R-A Grid igen. Startskärmen har nu två stora kort, LED i rött och Projection i blått, och pilarna på Update är gröna igen.",
+        "**Signal:** fliken Signal finns nu i Projection, efter Grid.",
+        "**Screen:** med en projektor vrids ritningen i 3D, med duken på två stativ, traversen, golvet och bakväggen. Den nya rutan Image vs screen visar hur bilden passar på duken.",
+        "**Throw:** pilar på båda sidor om bildlisten och zoomen, och bilden börjar på Width. Blend kan skrivas in i Properties, i % eller px.",
+        "**Språk:** kortare texter på 31 språk, så att blocket Electrical och de andra etiketterna får plats på alla språk."
+      ],
+      "ur": [
+        "**R-A Grid:** پروگرام کا نام پھر سے R-A Grid ہے۔ اسٹارٹ اسکرین پر اب دو بڑے کارڈ ہیں، سرخ رنگ میں LED اور نیلے رنگ میں Projection، اور Update کے تیر پھر سے سبز ہیں۔",
+        "**Signal:** Signal ٹیب اب Projection میں، Grid کے بعد ہے۔",
+        "**Screen:** ایک پروجیکٹر کے ساتھ ڈرائنگ 3D میں گھومتی ہے، جس میں دو تپائیوں پر اسکرین، ٹرس، فرش اور پچھلی دیوار نظر آتی ہے۔ نیا Image vs screen خانہ دکھاتا ہے کہ تصویر اسکرین میں کیسے سماتی ہے۔",
+        "**Throw:** تصویر کی پٹی اور زوم کے دونوں طرف تیر ہیں، اور تصویر Width سے شروع ہوتی ہے۔ Blend کو Properties میں % یا px میں لکھا جا سکتا ہے۔",
+        "**زبانیں:** 31 زبانوں میں مختصر متن، تاکہ Electrical بلاک اور دوسرے لیبل ہر زبان میں سما جائیں۔"
+      ],
+      "sw": [
+        "**R-A Grid:** programu inaitwa tena R-A Grid. Skrini ya mwanzo sasa ina kadi mbili kubwa, LED kwa rangi nyekundu na Projection kwa rangi ya bluu, na mishale ya Update ni ya kijani tena.",
+        "**Signal:** kichupo cha Signal sasa kiko ndani ya Projection, baada ya Grid.",
+        "**Screen:** kwa projekta moja, mchoro huzunguka katika 3D, pamoja na skrini juu ya tripodi mbili, truss, sakafu na ukuta wa nyuma. Kisanduku kipya cha Image vs screen kinaonyesha jinsi picha inavyotoshea kwenye skrini.",
+        "**Throw:** mishale pande zote mbili za upau wa picha na wa zoom, na picha huanza kwenye Width. Blend inaweza kuandikwa katika Properties, kwa % au px.",
+        "**Lugha:** maandishi mafupi zaidi katika lugha 31, ili kizuizi cha Electrical na lebo nyingine zitoshee katika kila lugha."
+      ],
+      "gn": [
+        "**R-A Grid:** programa oñembohéra jey R-A Grid. Pantalla ñepyrũhápe oĩ ko'ágã mokõi tarjeta tuicháva, LED pytãme ha Projection hovýpe, ha Update flecha-kuéra hovyũ jey.",
+        "**Signal:** pestaña Signal oĩ ko'ágã Projection-pe, Grid rire.",
+        "**Screen:** peteĩ proyector ndive, ta'anga ojere 3D-pe, pantalla mokõi trípode ári, truss, yvy ha pared tapykuegua ndive. Caja pyahu Image vs screen ohechauka mba'éichapa ta'anga oike pantallápe.",
+        "**Throw:** flecha ta'anga barra ha zoom mokõive ykére, ha ta'anga oñepyrũ Width-pe. Blend ikatu ojehai Properties-pe, %-pe térã px-pe.",
+        "**Ñe'ẽnguéra:** moñe'ẽrã mbykyve 31 ñe'ẽme, Electrical bloque ha ambue etiqueta-kuéra oike hag̃ua opa ñe'ẽme."
+      ],
+      "he": [
+        "**R-A Grid:** שם התוכנה הוא שוב R-A Grid. במסך הפתיחה יש עכשיו שני כרטיסים גדולים, LED באדום ו-Projection בכחול, והחצים של Update שוב ירוקים.",
+        "**Signal:** הלשונית Signal נמצאת עכשיו ב-Projection, אחרי Grid.",
+        "**Screen:** עם מקרן אחד, השרטוט מסתובב בתלת־ממד (3D), עם המסך על שתי חצובות, הטראס, הרצפה והקיר האחורי. התיבה החדשה Image vs screen מראה איך התמונה מתאימה למסך.",
+        "**Throw:** חצים משני צידי סרגל התמונה והזום, והתמונה מתחילה ב-Width. אפשר להקליד את Blend ב-Properties, ב-% או ב-px.",
+        "**שפות:** טקסטים קצרים יותר ב-31 שפות, כדי שבלוק Electrical ושאר התוויות ייכנסו בכל שפה."
+      ],
+      "lv": [
+        "**R-A Grid:** programma atkal saucas R-A Grid. Sākuma ekrānā tagad ir divas lielas kartītes, LED sarkanā un Projection zilā krāsā, un Update bultiņas atkal ir zaļas.",
+        "**Signal:** cilne Signal tagad ir Projection, aiz Grid.",
+        "**Screen:** ar vienu projektoru zīmējums griežas 3D, ar ekrānu uz diviem statīviem, fermu, grīdu un aizmugurējo sienu. Jaunais lodziņš Image vs screen parāda, kā attēls ietilpst ekrānā.",
+        "**Throw:** bultiņas abās pusēs attēla joslai un tālummaiņai, un attēls sākas ar Width. Blend var ierakstīt Properties, % vai px.",
+        "**Valodas:** īsāki teksti 31 valodā, lai bloks Electrical un pārējās etiķetes ietilptu katrā valodā."
+      ],
+      "fa": [
+        "**R-A Grid:** نام برنامه دوباره R-A Grid است. صفحهٔ آغاز اکنون دو کارت بزرگ دارد، LED به رنگ قرمز و Projection به رنگ آبی، و فلش‌های Update دوباره سبز شده‌اند.",
+        "**Signal:** زبانهٔ Signal اکنون در Projection و پس از Grid است.",
+        "**Screen:** با یک پروژکتور، نقشه به صورت 3D می‌چرخد و پرده روی دو سه‌پایه، خرپا (truss)، کف و دیوار پشتی دیده می‌شود. کادر تازهٔ Image vs screen نشان می‌دهد تصویر چگونه در پرده جا می‌گیرد.",
+        "**Throw:** فلش‌هایی در دو سوی نوار تصویر و زوم، و تصویر با Width آغاز می‌شود. Blend را می‌توان در Properties به صورت % یا px وارد کرد.",
+        "**زبان‌ها:** متن‌های کوتاه‌تر در 31 زبان، تا بلوک Electrical و برچسب‌های دیگر در همهٔ زبان‌ها جا شوند."
+      ],
+      "pl": [
+        "**R-A Grid:** program znowu nazywa się R-A Grid. Ekran startowy ma teraz dwie duże karty, LED na czerwono i Projection na niebiesko, a strzałki Update są znowu zielone.",
+        "**Signal:** zakładka Signal jest teraz w Projection, po Grid.",
+        "**Screen:** przy jednym projektorze rysunek obraca się w 3D, z ekranem na dwóch statywach, kratownicą, podłogą i tylną ścianą. Nowe pole Image vs screen pokazuje, jak obraz mieści się na ekranie.",
+        "**Throw:** strzałki po obu stronach paska obrazu i zoomu, a obraz zaczyna się od Width. Blend można wpisać w Properties, w % lub px.",
+        "**Języki:** krótsze teksty w 31 językach, aby blok Electrical i inne etykiety mieściły się w każdym języku."
+      ],
+      "uk": [
+        "**R-A Grid:** програма знову називається R-A Grid. На стартовому екрані тепер дві великі картки: LED червоним і Projection синім, а стрілки Update знову зелені.",
+        "**Signal:** вкладка Signal тепер у Projection, після Grid.",
+        "**Screen:** з одним проєктором малюнок обертається в 3D: екран на двох штативах, ферма, підлога і задня стіна. Нове поле Image vs screen показує, як зображення вміщується на екрані.",
+        "**Throw:** стрілки з обох боків смуги зображення і зуму, а зображення починається з Width. Blend можна ввести в Properties, у % або px.",
+        "**Мови:** коротші тексти 31 мовою, щоб блок Electrical та інші підписи вміщалися будь-якою мовою."
+      ],
+      "ca": [
+        "**R-A Grid:** el programa torna a dir-se R-A Grid. La pantalla d'inici ara té dues targetes grans, LED en vermell i Projection en blau, i les fletxes d'Update tornen a ser verdes.",
+        "**Signal:** la pestanya Signal ara és a la Projection, després de la Grid.",
+        "**Screen:** amb un projector, el dibuix gira en 3D, amb la pantalla sobre dos trípodes, el truss, el terra i la paret del fons. La nova casella Image vs screen mostra com encaixa la imatge a la pantalla.",
+        "**Throw:** fletxes als dos costats de la barra de la imatge i del zoom, i la imatge comença a Width. El Blend es pot escriure a Properties, en % o px.",
+        "**Idiomes:** textos més curts en 31 idiomes, perquè el bloc Electrical i les altres etiquetes hi càpiguen en tots els idiomes."
+      ],
+      "cs": [
+        "**R-A Grid:** program se znovu jmenuje R-A Grid. Úvodní obrazovka má teď dvě velké karty, LED červeně a Projection modře, a šipky Update jsou opět zelené.",
+        "**Signal:** karta Signal je nyní v Projection, za Grid.",
+        "**Screen:** s jedním projektorem se kresba otáčí ve 3D, s plátnem na dvou stativech, příhradovou konstrukcí, podlahou a zadní stěnou. Nové pole Image vs screen ukazuje, jak se obraz vejde na plátno.",
+        "**Throw:** šipky na obou stranách pruhu obrazu a zoomu, a obraz začíná na Width. Blend lze zadat v Properties, v % nebo px.",
+        "**Jazyky:** kratší texty v 31 jazycích, aby se blok Electrical a ostatní popisky vešly v každém jazyce."
+      ],
+      "fi": [
+        "**R-A Grid:** ohjelman nimi on taas R-A Grid. Aloitusnäytössä on nyt kaksi suurta korttia, LED punaisena ja Projection sinisenä, ja Updaten nuolet ovat taas vihreät.",
+        "**Signal:** Signal-välilehti on nyt Projectionissa, Gridin jälkeen.",
+        "**Screen:** yhdellä projektorilla piirros kääntyy 3D:nä, ja näkyvissä ovat kangas kahdella jalustalla, ristikko (truss), lattia ja takaseinä. Uusi Image vs screen -ruutu näyttää, miten kuva mahtuu kankaalle.",
+        "**Throw:** nuolet kuvapalkin ja zoomin molemmilla puolilla, ja kuva alkaa Width-arvosta. Blendin voi kirjoittaa Propertiesissa, prosentteina (%) tai pikseleinä (px).",
+        "**Kielet:** lyhyemmät tekstit 31 kielellä, jotta Electrical-lohko ja muut otsikot mahtuvat jokaisella kielellä."
+      ],
+      "el": [
+        "**R-A Grid:** το πρόγραμμα λέγεται ξανά R-A Grid. Η αρχική οθόνη έχει τώρα δύο μεγάλες κάρτες, το LED σε κόκκινο και την Projection σε μπλε, και τα βέλη του Update είναι ξανά πράσινα.",
+        "**Signal:** η καρτέλα Signal βρίσκεται τώρα στην Projection, μετά τη Grid.",
+        "**Screen:** με έναν προβολέα, το σχέδιο περιστρέφεται σε 3D, με την οθόνη σε δύο τρίποδα, την τράσα (truss), το δάπεδο και τον πίσω τοίχο. Το νέο πλαίσιο Image vs screen δείχνει πώς χωράει η εικόνα στην οθόνη.",
+        "**Throw:** βέλη και στις δύο πλευρές της μπάρας της εικόνας και του zoom, και η εικόνα ξεκινά από το Width. Το Blend μπορεί να πληκτρολογηθεί στο Properties, σε % ή px.",
+        "**Γλώσσες:** συντομότερα κείμενα σε 31 γλώσσες, ώστε το μπλοκ Electrical και οι άλλες ετικέτες να χωρούν σε κάθε γλώσσα."
+      ],
+      "ha": [
+        "**R-A Grid:** shirin ya sake samun sunan R-A Grid. Allon farko yanzu yana da manyan katuna biyu, LED da ja da Projection da shuɗi, kuma kibiyoyin Update sun sake zama kore.",
+        "**Signal:** shafin Signal yanzu yana cikin Projection, bayan Grid.",
+        "**Screen:** da na'urar majigi ɗaya, zanen yana juyawa a 3D, tare da allon a kan tripod biyu, truss, ƙasa da bangon baya. Sabon akwatin Image vs screen yana nuna yadda hoton ya dace da allon.",
+        "**Throw:** kibiyoyi a gefe biyu na sandar hoto da na zoom, kuma hoton yana farawa a Width. Ana iya rubuta Blend a Properties, a % ko px.",
+        "**Harsuna:** gajerun rubutu a harsuna 31, don toshen Electrical da sauran alamomi su dace a kowane harshe."
+      ],
+      "ro": [
+        "**R-A Grid:** programul se numește din nou R-A Grid. Ecranul de pornire are acum două carduri mari, LED în roșu și Projection în albastru, iar săgețile Update sunt din nou verzi.",
+        "**Signal:** fila Signal este acum în Projection, după Grid.",
+        "**Screen:** cu un singur proiector, desenul se rotește în 3D, cu ecranul pe două trepiede, truss-ul, podeaua și peretele din spate. Noua casetă Image vs screen arată cum se încadrează imaginea pe ecran.",
+        "**Throw:** săgeți pe ambele părți ale barei imaginii și ale zoomului, iar imaginea pornește de la Width. Blend poate fi tastat în Properties, în % sau px.",
+        "**Limbi:** texte mai scurte în 31 de limbi, ca blocul Electrical și celelalte etichete să încapă în fiecare limbă."
+      ],
+      "yo": [
+        "**R-A Grid:** orúkọ ètò náà ti di R-A Grid padà. Ojú-ìbẹ̀rẹ̀ ní káàdì ńlá méjì báyìí, LED ní pupa àti Projection ní búlúù, àwọn ọfà Update sì ti di àwọ̀ ewé padà.",
+        "**Signal:** táàbù Signal wà nínú Projection báyìí, lẹ́yìn Grid.",
+        "**Screen:** pẹ̀lú pirojẹ́kítọ̀ kan, àwòrán náà ń yí ní 3D, pẹ̀lú ìbòjú lórí ìdúró ẹlẹ́sẹ̀ mẹ́ta méjì, truss, ilẹ̀ àti ògiri ẹ̀yìn. Àpótí tuntun Image vs screen ń fi hàn bí àwòrán ṣe bá ìbòjú mu.",
+        "**Throw:** àwọn ọfà ní ẹ̀gbẹ́ méjèèjì ọ̀pá àwòrán àti ti zoom, àwòrán sì ń bẹ̀rẹ̀ ní Width. A lè tẹ Blend nínú Properties, ní % tàbí px.",
+        "**Àwọn èdè:** ọ̀rọ̀ kúkúrú síi ní èdè 31, kí búlọ́ọ̀kù Electrical àti àwọn àkọlé mìíràn lè bá gbogbo èdè mu."
+      ],
+      "zu": [
+        "**R-A Grid:** uhlelo lubizwa ngokuthi R-A Grid futhi. Isikrini sokuqala manje sinamakhadi amabili amakhulu, i-LED ngokubomvu ne-Projection ngokuluhlaza okwesibhakabhaka, futhi imicibisholo ye-Update isiluhlaza okotshani futhi.",
+        "**Signal:** ithebhu ye-Signal manje ikwi-Projection, ngemuva kwe-Grid.",
+        "**Screen:** ngeprojektha eyodwa, umdwebo uzungeza ku-3D, nesikrini phezu kwezitendi ezimbili ezinemilenze emithathu, i-truss, iphansi nodonga lwangemuva. Ibhokisi elisha le-Image vs screen libonisa ukuthi isithombe singena kanjani esikrinini.",
+        "**Throw:** imicibisholo ezinhlangothini zombili zebha yesithombe ne-zoom, futhi isithombe siqala ku-Width. I-Blend ingathayiphwa ku-Properties, ngo-% noma ngo-px.",
+        "**Izilimi:** imibhalo emifushane ezilimini ezingu-31, ukuze ibhulokhi ye-Electrical namanye amalebula angene kuzo zonke izilimi."
+      ],
+      "fil": [
+        "**R-A Grid:** R-A Grid na ulit ang pangalan ng programa. May dalawang malalaking card na ngayon ang start screen, LED na pula at Projection na asul, at berde na ulit ang mga arrow ng Update.",
+        "**Signal:** nasa Projection na ngayon ang tab na Signal, pagkatapos ng Grid.",
+        "**Screen:** kapag isang projector, umiikot ang drawing sa 3D, kasama ang screen sa dalawang tripod, ang truss, ang sahig at ang pader sa likod. Ipinapakita ng bagong kahon na Image vs screen kung paano nagkakasya ang imahe sa screen.",
+        "**Throw:** may mga arrow sa magkabilang gilid ng bar ng imahe at ng zoom, at nagsisimula ang imahe sa Width. Maaaring i-type ang Blend sa Properties, sa % o px.",
+        "**Mga wika:** mas maiikling teksto sa 31 wika, para magkasya ang Electrical block at ang iba pang label sa bawat wika."
+      ],
+      "ta": [
+        "**R-A Grid:** நிரலின் பெயர் மீண்டும் R-A Grid. தொடக்கத் திரையில் இப்போது இரண்டு பெரிய அட்டைகள் உள்ளன: சிவப்பில் LED, நீலத்தில் Projection; Update அம்புகள் மீண்டும் பச்சையாக உள்ளன.",
+        "**Signal:** Signal தாவல் இப்போது Projection-இல், Grid-க்குப் பிறகு உள்ளது.",
+        "**Screen:** ஒரு புரொஜெக்டருடன் வரைபடம் 3D-யில் சுழல்கிறது; இரண்டு முக்காலிகள் மீது திரை, டிரஸ், தரை, பின்சுவர் தெரியும். புதிய Image vs screen பெட்டி படம் திரையில் எப்படிப் பொருந்துகிறது என்பதைக் காட்டுகிறது.",
+        "**Throw:** படப் பட்டை மற்றும் ஜூமின் இரு பக்கங்களிலும் அம்புகள்; படம் Width-இல் தொடங்குகிறது. Blend-ஐ Properties-இல் % அல்லது px-இல் தட்டச்சு செய்யலாம்.",
+        "**மொழிகள்:** 31 மொழிகளில் சுருக்கமான உரைகள், Electrical தொகுதியும் மற்ற லேபிள்களும் ஒவ்வொரு மொழியிலும் பொருந்த."
+      ],
+      "te": [
+        "**R-A Grid:** ప్రోగ్రామ్ పేరు మళ్లీ R-A Grid. ప్రారంభ తెరపై ఇప్పుడు రెండు పెద్ద కార్డులు ఉన్నాయి, ఎరుపులో LED, నీలంలో Projection, Update బాణాలు మళ్లీ ఆకుపచ్చగా ఉన్నాయి.",
+        "**Signal:** Signal ట్యాబ్ ఇప్పుడు Projection లో, Grid తర్వాత ఉంది.",
+        "**Screen:** ఒక ప్రొజెక్టర్‌తో చిత్రం 3D లో తిరుగుతుంది; రెండు ట్రైపాడ్‌లపై తెర, ట్రస్, నేల, వెనుక గోడ కనిపిస్తాయి. కొత్త Image vs screen పెట్టె చిత్రం తెరలో ఎలా సరిపోతుందో చూపిస్తుంది.",
+        "**Throw:** చిత్ర పట్టీ, జూమ్ రెండు వైపులా బాణాలు ఉన్నాయి, చిత్రం Width నుండి మొదలవుతుంది. Blend ను Properties లో % లేదా px లో టైప్ చేయవచ్చు.",
+        "**భాషలు:** 31 భాషల్లో చిన్న పాఠాలు, Electrical బ్లాక్, ఇతర లేబుల్స్ ప్రతి భాషలో సరిపోయేలా."
+      ],
+      "mr": [
+        "**R-A Grid:** प्रोग्रामचे नाव पुन्हा R-A Grid आहे. सुरुवातीच्या स्क्रीनवर आता दोन मोठी कार्डे आहेत, लाल रंगात LED आणि निळ्या रंगात Projection, आणि Update चे बाण पुन्हा हिरवे आहेत.",
+        "**Signal:** Signal टॅब आता Projection मध्ये, Grid नंतर आहे.",
+        "**Screen:** एका प्रोजेक्टरसह चित्र 3D मध्ये फिरते, दोन तिपायांवरील पडदा, ट्रस, जमीन आणि मागची भिंत यांसह. नवीन Image vs screen चौकट दाखवते की प्रतिमा पडद्यात कशी बसते.",
+        "**Throw:** प्रतिमा पट्टी आणि झूमच्या दोन्ही बाजूंना बाण आहेत, आणि प्रतिमा Width पासून सुरू होते. Blend Properties मध्ये % किंवा px मध्ये टाइप करता येतो.",
+        "**भाषा:** 31 भाषांमध्ये लहान मजकूर, जेणेकरून Electrical ब्लॉक आणि इतर लेबले प्रत्येक भाषेत बसतील."
+      ],
+      "da": [
+        "**R-A Grid:** programmet hedder igen R-A Grid. Startskærmen har nu to store kort, LED i rødt og Projection i blåt, og pilene på Update er grønne igen.",
+        "**Signal:** fanen Signal ligger nu i Projection, efter Grid.",
+        "**Screen:** med én projektor drejer tegningen i 3D, med lærredet på to stativer, trussen, gulvet og bagvæggen. Den nye boks Image vs screen viser, hvordan billedet passer på lærredet.",
+        "**Throw:** pile på begge sider af billedbjælken og zoomen, og billedet starter på Width. Blend kan skrives i Properties, i % eller px.",
+        "**Sprog:** kortere tekster på 31 sprog, så blokken Electrical og de andre etiketter passer på alle sprog."
+      ],
+      "nb": [
+        "**R-A Grid:** programmet heter igjen R-A Grid. Startskjermen har nå to store kort, LED i rødt og Projection i blått, og pilene på Update er grønne igjen.",
+        "**Signal:** fanen Signal ligger nå i Projection, etter Grid.",
+        "**Screen:** med én projektor dreier tegningen seg i 3D, med lerretet på to stativer, trussen, gulvet og bakveggen. Den nye boksen Image vs screen viser hvordan bildet passer på lerretet.",
+        "**Throw:** piler på begge sider av bildelinjen og zoomen, og bildet starter på Width. Blend kan skrives inn i Properties, i % eller px.",
+        "**Språk:** kortere tekster på 31 språk, slik at blokken Electrical og de andre etikettene får plass på alle språk."
+      ],
+      "lt": [
+        "**R-A Grid:** programa vėl vadinasi R-A Grid. Pradžios ekrane dabar yra dvi didelės kortelės: LED raudonai ir Projection mėlynai, o Update rodyklės vėl žalios.",
+        "**Signal:** skirtukas Signal dabar yra Projection, po Grid.",
+        "**Screen:** su vienu projektoriumi brėžinys sukasi 3D, su ekranu ant dviejų stovų, santvara (truss), grindimis ir galine siena. Naujas laukelis Image vs screen rodo, kaip vaizdas telpa ekrane.",
+        "**Throw:** rodyklės abiejose vaizdo juostos ir priartinimo pusėse, o vaizdas prasideda nuo Width. Blend galima įvesti Properties, % arba px.",
+        "**Kalbos:** trumpesni tekstai 31 kalba, kad blokas Electrical ir kitos etiketės tilptų kiekviena kalba."
+      ],
+      "et": [
+        "**R-A Grid:** programmi nimi on taas R-A Grid. Avaekraanil on nüüd kaks suurt kaarti, LED punasena ja Projection sinisena, ning Update'i nooled on taas rohelised.",
+        "**Signal:** Signal-vahekaart on nüüd Projectionis, Gridi järel.",
+        "**Screen:** ühe projektoriga pöördub joonis 3D-s, ekraaniga kahel statiivil, sõrestiku (truss), põranda ja tagaseinaga. Uus Image vs screen kast näitab, kuidas pilt ekraanile mahub.",
+        "**Throw:** nooled pildiriba ja suumi mõlemal küljel ning pilt algab Width-ist. Blendi saab sisestada Propertieses, %-des või px-des.",
+        "**Keeled:** lühemad tekstid 31 keeles, et Electrical-plokk ja teised sildid mahuksid igas keeles."
+      ],
+      "sk": [
+        "**R-A Grid:** program sa opäť volá R-A Grid. Úvodná obrazovka má teraz dve veľké karty, LED červenou a Projection modrou, a šípky Update sú znova zelené.",
+        "**Signal:** karta Signal je teraz v Projection, za Grid.",
+        "**Screen:** s jedným projektorom sa kresba otáča v 3D, s plátnom na dvoch statívoch, priehradovou konštrukciou, podlahou a zadnou stenou. Nové pole Image vs screen ukazuje, ako sa obraz zmestí na plátno.",
+        "**Throw:** šípky na oboch stranách pruhu obrazu a zoomu, a obraz začína na Width. Blend sa dá zadať v Properties, v % alebo px.",
+        "**Jazyky:** kratšie texty v 31 jazykoch, aby sa blok Electrical a ostatné popisy zmestili v každom jazyku."
+      ],
+      "bg": [
+        "**R-A Grid:** програмата отново се казва R-A Grid. Началният екран вече има две големи карти, LED в червено и Projection в синьо, а стрелките на Update отново са зелени.",
+        "**Signal:** разделът Signal вече е в Projection, след Grid.",
+        "**Screen:** с един проектор чертежът се завърта в 3D, с екрана на два статива, фермата, пода и задната стена. Новото поле Image vs screen показва как изображението се побира в екрана.",
+        "**Throw:** стрелки от двете страни на лентата на изображението и на зума, а изображението започва от Width. Blend може да се въвежда в Properties, в % или px.",
+        "**Езици:** по-кратки текстове на 31 езика, за да се побират блокът Electrical и другите етикети на всеки език."
+      ],
+      "sr": [
+        "**R-A Grid:** програм се поново зове R-A Grid. Почетни екран сада има две велике картице, LED у црвеној и Projection у плавој боји, а стрелице Update су поново зелене.",
+        "**Signal:** картица Signal је сада у Projection, после Grid.",
+        "**Screen:** са једним пројектором цртеж се окреће у 3D, са платном на два статива, решетком (truss), подом и задњим зидом. Ново поље Image vs screen показује како слика стаје на платно.",
+        "**Throw:** стрелице са обе стране траке слике и зума, а слика почиње од Width. Blend може да се унесе у Properties, у % или px.",
+        "**Језици:** краћи текстови на 31 језику, да би блок Electrical и остале ознаке стали на сваком језику."
+      ],
+      "hr": [
+        "**R-A Grid:** program se opet zove R-A Grid. Početni zaslon sada ima dvije velike kartice, LED u crvenoj i Projection u plavoj boji, a strelice Update ponovno su zelene.",
+        "**Signal:** kartica Signal sada je u Projection, nakon Grid.",
+        "**Screen:** s jednim projektorom crtež se okreće u 3D, s platnom na dva stativa, rešetkom (truss), podom i stražnjim zidom. Novi okvir Image vs screen pokazuje kako slika stane na platno.",
+        "**Throw:** strelice s obje strane trake slike i zooma, a slika počinje od Width. Blend se može upisati u Properties, u % ili px.",
+        "**Jezici:** kraći tekstovi na 31 jeziku, kako bi blok Electrical i ostale oznake stali na svakom jeziku."
+      ],
+      "gu": [
+        "**R-A Grid:** પ્રોગ્રામનું નામ ફરીથી R-A Grid છે. શરૂઆતની સ્ક્રીન પર હવે બે મોટાં કાર્ડ છે, લાલ રંગમાં LED અને વાદળી રંગમાં Projection, અને Update ના તીર ફરી લીલા છે.",
+        "**Signal:** Signal ટૅબ હવે Projection માં, Grid પછી છે.",
+        "**Screen:** એક પ્રોજેક્ટર સાથે ચિત્ર 3D માં ફરે છે, બે ત્રિપાઈ પરનો પડદો, ટ્રસ, ભોંય અને પાછળની દીવાલ સાથે. નવું Image vs screen બૉક્સ બતાવે છે કે છબી પડદામાં કેવી રીતે બેસે છે.",
+        "**Throw:** છબીની પટ્ટી અને ઝૂમની બંને બાજુ તીર છે, અને છબી Width થી શરૂ થાય છે. Blend ને Properties માં % અથવા px માં લખી શકાય છે.",
+        "**ભાષાઓ:** 31 ભાષાઓમાં ટૂંકા લખાણ, જેથી Electrical બ્લોક અને બીજાં લેબલ દરેક ભાષામાં સમાઈ જાય."
+      ],
+      "pa": [
+        "**R-A Grid:** ਪ੍ਰੋਗਰਾਮ ਦਾ ਨਾਂ ਫਿਰ ਤੋਂ R-A Grid ਹੈ। ਸ਼ੁਰੂਆਤੀ ਸਕ੍ਰੀਨ 'ਤੇ ਹੁਣ ਦੋ ਵੱਡੇ ਕਾਰਡ ਹਨ, ਲਾਲ ਰੰਗ ਵਿੱਚ LED ਅਤੇ ਨੀਲੇ ਰੰਗ ਵਿੱਚ Projection, ਅਤੇ Update ਦੇ ਤੀਰ ਫਿਰ ਤੋਂ ਹਰੇ ਹਨ।",
+        "**Signal:** Signal ਟੈਬ ਹੁਣ Projection ਵਿੱਚ, Grid ਤੋਂ ਬਾਅਦ ਹੈ।",
+        "**Screen:** ਇੱਕ ਪ੍ਰੋਜੈਕਟਰ ਨਾਲ ਡਰਾਇੰਗ 3D ਵਿੱਚ ਘੁੰਮਦੀ ਹੈ, ਦੋ ਤਿਪਾਈਆਂ 'ਤੇ ਸਕ੍ਰੀਨ, ਟਰੱਸ, ਫ਼ਰਸ਼ ਅਤੇ ਪਿਛਲੀ ਕੰਧ ਸਮੇਤ। ਨਵਾਂ Image vs screen ਬਕਸਾ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਤਸਵੀਰ ਸਕ੍ਰੀਨ ਵਿੱਚ ਕਿਵੇਂ ਫਿੱਟ ਹੁੰਦੀ ਹੈ।",
+        "**Throw:** ਤਸਵੀਰ ਦੀ ਪੱਟੀ ਅਤੇ ਜ਼ੂਮ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਤੀਰ ਹਨ, ਅਤੇ ਤਸਵੀਰ Width ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। Blend ਨੂੰ Properties ਵਿੱਚ % ਜਾਂ px ਵਿੱਚ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+        "**ਭਾਸ਼ਾਵਾਂ:** 31 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਛੋਟੇ ਟੈਕਸਟ, ਤਾਂ ਜੋ Electrical ਬਲਾਕ ਅਤੇ ਹੋਰ ਲੇਬਲ ਹਰ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਾ ਜਾਣ।"
+      ],
+      "kn": [
+        "**R-A Grid:** ಪ್ರೋಗ್ರಾಂನ ಹೆಸರು ಮತ್ತೆ R-A Grid. ಆರಂಭಿಕ ಪರದೆಯಲ್ಲಿ ಈಗ ಎರಡು ದೊಡ್ಡ ಕಾರ್ಡ್‌ಗಳಿವೆ, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ LED ಮತ್ತು ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ Projection, ಮತ್ತು Update ಬಾಣಗಳು ಮತ್ತೆ ಹಸಿರಾಗಿವೆ.",
+        "**Signal:** Signal ಟ್ಯಾಬ್ ಈಗ Projection ನಲ್ಲಿ, Grid ನಂತರ ಇದೆ.",
+        "**Screen:** ಒಂದು ಪ್ರೊಜೆಕ್ಟರ್‌ನೊಂದಿಗೆ ಚಿತ್ರ 3D ಯಲ್ಲಿ ತಿರುಗುತ್ತದೆ, ಎರಡು ಟ್ರೈಪಾಡ್‌ಗಳ ಮೇಲಿನ ಪರದೆ, ಟ್ರಸ್, ನೆಲ ಮತ್ತು ಹಿಂದಿನ ಗೋಡೆಯೊಂದಿಗೆ. ಹೊಸ Image vs screen ಪೆಟ್ಟಿಗೆ ಚಿತ್ರವು ಪರದೆಯಲ್ಲಿ ಹೇಗೆ ಹೊಂದುತ್ತದೆ ಎಂದು ತೋರಿಸುತ್ತದೆ.",
+        "**Throw:** ಚಿತ್ರ ಪಟ್ಟಿ ಮತ್ತು ಜೂಮ್‌ನ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಬಾಣಗಳಿವೆ, ಮತ್ತು ಚಿತ್ರ Width ನಿಂದ ಆರಂಭವಾಗುತ್ತದೆ. Blend ಅನ್ನು Properties ನಲ್ಲಿ % ಅಥವಾ px ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಬಹುದು.",
+        "**ಭಾಷೆಗಳು:** 31 ಭಾಷೆಗಳಲ್ಲಿ ಚಿಕ್ಕ ಪಠ್ಯಗಳು, Electrical ಬ್ಲಾಕ್ ಮತ್ತು ಇತರ ಲೇಬಲ್‌ಗಳು ಪ್ರತಿಯೊಂದು ಭಾಷೆಯಲ್ಲೂ ಹಿಡಿಸುವಂತೆ."
+      ],
+      "ne": [
+        "**R-A Grid:** प्रोग्रामको नाम फेरि R-A Grid हो। सुरुको स्क्रिनमा अब दुई ठूला कार्ड छन्, रातो रङमा LED र नीलो रङमा Projection, अनि Update का तीरहरू फेरि हरिया छन्।",
+        "**Signal:** Signal ट्याब अब Projection भित्र, Grid पछि छ।",
+        "**Screen:** एउटा प्रोजेक्टरसँग चित्र 3D मा घुम्छ, दुई तिपाइमाथिको पर्दा, ट्रस, भुइँ र पछाडिको भित्तासहित। नयाँ Image vs screen बाकसले छवि पर्दामा कसरी अटाउँछ भनेर देखाउँछ।",
+        "**Throw:** छवि पट्टी र जुमका दुवैतिर तीरहरू छन्, र छवि Width बाट सुरु हुन्छ। Blend लाई Properties मा % वा px मा टाइप गर्न सकिन्छ।",
+        "**भाषाहरू:** 31 भाषामा छोटा पाठहरू, ताकि Electrical ब्लक र अन्य लेबलहरू हरेक भाषामा अटाऊन्।"
+      ],
+      "km": [
+        "**R-A Grid:** កម្មវិធីត្រូវបានហៅថា R-A Grid ម្តងទៀត។ អេក្រង់ចាប់ផ្តើមឥឡូវមានកាតធំពីរ គឺ LED ពណ៌ក្រហម និង Projection ពណ៌ខៀវ ហើយព្រួញរបស់ Update ត្រឡប់មកពណ៌បៃតងវិញ។",
+        "**Signal:** ផ្ទាំង Signal ឥឡូវនៅក្នុង Projection បន្ទាប់ពី Grid។",
+        "**Screen:** ជាមួយម៉ាស៊ីនបញ្ចាំងមួយ គំនូរបង្វិលជា 3D ជាមួយអេក្រង់លើជើងទម្រពីរ truss កម្រាលឥដ្ឋ និងជញ្ជាំងខាងក្រោយ។ ប្រអប់ថ្មី Image vs screen បង្ហាញពីរបៀបដែលរូបភាពសមនឹងអេក្រង់។",
+        "**Throw:** មានព្រួញនៅសងខាងរបាររូបភាព និង zoom ហើយរូបភាពចាប់ផ្តើមនៅ Width។ Blend អាចវាយបញ្ចូលក្នុង Properties ជា % ឬ px។",
+        "**ភាសា:** អត្ថបទខ្លីជាងមុនក្នុង 31 ភាសា ដើម្បីឱ្យប្លុក Electrical និងស្លាកផ្សេងទៀតសមនៅគ្រប់ភាសា។"
+      ],
+      "kk": [
+        "**R-A Grid:** бағдарлама қайтадан R-A Grid деп аталады. Бастапқы экранда енді екі үлкен карточка бар: қызыл LED және көк Projection, ал Update көрсеткілері қайтадан жасыл.",
+        "**Signal:** Signal қойындысы енді Projection ішінде, Grid-тен кейін.",
+        "**Screen:** бір проекторда сызба 3D түрінде айналады: екі штативтегі экран, ферма, еден және артқы қабырға. Жаңа Image vs screen терезесі суреттің экранға қалай сыятынын көрсетеді.",
+        "**Throw:** сурет жолағы мен зумның екі жағында көрсеткілер бар, ал сурет Width мәнінен басталады. Blend мәнін Properties бөлімінде % немесе px түрінде енгізуге болады.",
+        "**Тілдер:** 31 тілде қысқарақ мәтіндер, Electrical блогы мен басқа жазулар әр тілде сыйып тұруы үшін."
+      ],
+      "uz": [
+        "**R-A Grid:** dastur yana R-A Grid deb ataladi. Boshlang‘ich ekranda endi ikkita katta karta bor: qizil rangdagi LED va ko‘k rangdagi Projection, Update strelkalari esa yana yashil.",
+        "**Signal:** Signal yorlig‘i endi Projection ichida, Grid’dan keyin.",
+        "**Screen:** bitta proyektor bilan chizma 3D’da aylanadi: ikkita shtativdagi ekran, ferma, pol va orqa devor bilan. Yangi Image vs screen oynasi tasvir ekranga qanday sig‘ishini ko‘rsatadi.",
+        "**Throw:** tasvir paneli va zoom’ning ikki tomonida strelkalar bor, tasvir esa Width’dan boshlanadi. Blend’ni Properties’da % yoki px’da kiritish mumkin.",
+        "**Tillar:** 31 tilda qisqaroq matnlar, Electrical bloki va boshqa yozuvlar har bir tilda sig‘ishi uchun."
+      ],
+      "am": [
+        "**R-A Grid:** ፕሮግራሙ እንደገና R-A Grid ተብሎ ይጠራል። የመጀመሪያው ማያ ገጽ አሁን ሁለት ትላልቅ ካርዶች አሉት፤ LED በቀይ እና Projection በሰማያዊ፣ የUpdate ቀስቶችም እንደገና አረንጓዴ ሆነዋል።",
+        "**Signal:** የSignal ትር አሁን በProjection ውስጥ፣ ከGrid በኋላ ነው።",
+        "**Screen:** በአንድ ፕሮጀክተር ስዕሉ በ3D ይሽከረከራል፤ በሁለት ባለሶስት እግር መቆሚያዎች ላይ ያለው ስክሪን፣ truss፣ ወለሉ እና የኋላው ግድግዳ ይታያሉ። አዲሱ የImage vs screen ሳጥን ምስሉ በስክሪኑ ላይ እንዴት እንደሚገጥም ያሳያል።",
+        "**Throw:** በምስል አሞሌው እና በzoom በሁለቱም በኩል ቀስቶች አሉ፣ ምስሉም ከWidth ይጀምራል። Blend በProperties ውስጥ በ% ወይም በpx ሊተየብ ይችላል።",
+        "**ቋንቋዎች:** በ31 ቋንቋዎች አጠር ያሉ ጽሑፎች፣ የElectrical ብሎክ እና ሌሎች መለያዎች በሁሉም ቋንቋዎች እንዲገጥሙ።"
+      ],
+      "sl": [
+        "**R-A Grid:** program se spet imenuje R-A Grid. Začetni zaslon ima zdaj dve veliki kartici, LED v rdeči in Projection v modri barvi, puščice Update pa so spet zelene.",
+        "**Signal:** zavihek Signal je zdaj v Projection, za Grid.",
+        "**Screen:** z enim projektorjem se risba vrti v 3D, s platnom na dveh stojalih, paličjem (truss), tlemi in zadnjo steno. Novo polje Image vs screen pokaže, kako se slika prilega platnu.",
+        "**Throw:** puščice na obeh straneh traku slike in zooma, slika pa se začne pri Width. Blend lahko vpišete v Properties, v % ali px.",
+        "**Jeziki:** krajša besedila v 31 jezikih, da se blok Electrical in druge oznake prilegajo v vsakem jeziku."
+      ],
+      "kab": [
+        "**R-A Grid:** ahil yuɣal yettusemma R-A Grid. Agdil n tazwara yesɛa tura snat n tkarḍiwin timeqqranin, LED s uzeggaɣ d Projection s unili, u ineccaben n Update uɣalen d izegzawen.",
+        "**Signal:** iccer Signal yella tura deg Projection, deffir Grid.",
+        "**Screen:** s yiwen n uprojektur, unuɣ yettezzi s 3D, s ugdil ɣef sin n tripod, truss, akal d uɣrab n deffir. Tankult tamaynutt Image vs screen tesskanay amek tettemṣada tugna d ugdil.",
+        "**Throw:** ineccaben ɣef yidisan i sin n ufeggag n tugna d zoom, u tugna tebda s Width. Blend yezmer ad yettwaru deg Properties, s % neɣ px.",
+        "**Tutlayin:** iḍrisen imeẓyanen deg 31 n tutlayin, i wakken aḥric Electrical d tibzimin-nniḍen ad mmṣadan deg yal tutlayt."
+      ]
+    },
     "3.1.2": {
       "en": [
         "**Throw:** new Projector switch: Generic, to type the throw ratio from the spec sheet (the same number at both ends is a fixed lens), or Database, with the Panasonic PT-RZ970 lenses by group. New projects start on Generic, and Reset brings both sides back.",
@@ -786,368 +1208,6 @@
         "**Agdil n tazwara:** R-A yettweldi ɣef ugdil n tazwara s tgezmiwin LED, Projection d Tools (Signal atan deg Tools). Ileqman imaynuten ttbanen ɣer yidis n tqeffalt Update; send aleqqem, R-A ad isekles asenfar-ik, syin ad t-yeldi tikkelt nniḍen anda tellid.",
         "**Connection:** deffir yal akabl, tawwurt RJ45 i d-iteddun tettwafren yakan, s yiwen n ufecku d yiwen n preset, akken ad tkemmleḍ asuneɣ; tzemreḍ ad tbeddleḍ kullec melmi i tebɣiḍ.",
         "**3D Stage:** tasfift n uktazal tetteṭṭef deg yal tanqiḍt n yiran d tiɣmar, tanaka n usiti ayeffus tesɛa Reset all u tleḥḥu i kra n yigdilen yettwafernen, asayes amaynut ad d-yili s tiddi n yigdilen, deg tlemmast-nsen."
-      ]
-    },
-    "2.10.0": {
-      "en": [
-        "**Faster:** the Pixel Mapping is drawn by the graphics card, the idle program barely uses the processor and the Drawing is several times faster.",
-        "**Redundancy cable:** choose how the backup cable is drawn (Trunks, Beside or Mirror), in the Connection and in the Drawing.",
-        "**Grid:** 30 or 60 FPS for the effects on the extended screen and in the MP4 video (Settings > FPS), and Signal is now a tab after Grid.",
-        "**3D Stage:** snapshot cameras inside the toolbars, the XYZ navigator in the bottom-right corner and the right-click box fixed at the top-right. A Resolume XML imported into a new project goes straight in."
-      ],
-      "pt": [
-        "**Mais rápido:** o Pixel Mapping é desenhado pela placa de vídeo, o programa parado quase não usa o processador e o Drawing ficou várias vezes mais rápido.",
-        "**Redundancy cable:** escolha como o cabo de reserva é desenhado (Trunks, Beside ou Mirror), na Connection e no Drawing.",
-        "**Grid:** 30 ou 60 FPS para os efeitos na tela estendida e no vídeo MP4 (Settings > FPS), e a Signal agora é uma aba depois da Grid.",
-        "**3D Stage:** câmeras de print dentro das barras de ferramentas, o navegador XYZ no canto de baixo à direita e a caixa do botão direito fixa no canto de cima. O XML do Resolume importado num projeto novo entra direto."
-      ],
-      "es": [
-        "**Más rápido:** el Pixel Mapping se dibuja con la tarjeta gráfica, el programa en reposo casi no usa el procesador y el Drawing es varias veces más rápido.",
-        "**Redundancy cable:** elija cómo se dibuja el cable de reserva (Trunks, Beside o Mirror), en la Connection y en el Drawing.",
-        "**Grid:** 30 o 60 FPS para los efectos en la pantalla extendida y en el vídeo MP4 (Settings > FPS), y Signal ahora es una pestaña después de Grid.",
-        "**3D Stage:** cámaras de captura dentro de las barras de herramientas, el navegador XYZ en la esquina inferior derecha y la caja del clic derecho fija arriba a la derecha. Un XML de Resolume importado en un proyecto nuevo entra directo."
-      ],
-      "fr": [
-        "**Plus rapide :** le Pixel Mapping est dessiné par la carte graphique, le programme au repos n'utilise presque plus le processeur et le Drawing est plusieurs fois plus rapide.",
-        "**Redundancy cable :** choisissez comment le câble de secours est dessiné (Trunks, Beside ou Mirror), dans la Connection et dans le Drawing.",
-        "**Grid :** 30 ou 60 FPS pour les effets sur l'écran étendu et dans la vidéo MP4 (Settings > FPS), et Signal est maintenant un onglet après Grid.",
-        "**3D Stage :** les caméras de capture dans les barres d'outils, le navigateur XYZ dans le coin inférieur droit et la boîte du clic droit fixée en haut à droite. Un XML de Resolume importé dans un nouveau projet entre directement."
-      ],
-      "de": [
-        "**Schneller:** das Pixel Mapping wird von der Grafikkarte gezeichnet, das Programm im Leerlauf belastet den Prozessor kaum noch und das Drawing ist um ein Vielfaches schneller.",
-        "**Redundancy cable:** wählen Sie, wie das Reservekabel gezeichnet wird (Trunks, Beside oder Mirror), in der Connection und im Drawing.",
-        "**Grid:** 30 oder 60 FPS für die Effekte auf dem erweiterten Bildschirm und im MP4-Video (Settings > FPS), und Signal ist jetzt ein Tab nach Grid.",
-        "**3D Stage:** Screenshot-Kameras in den Werkzeugleisten, der XYZ-Navigator unten rechts und das Rechtsklick-Feld fest oben rechts. Ein in ein neues Projekt importiertes Resolume-XML wird direkt übernommen."
-      ],
-      "it": [
-        "**Più veloce:** il Pixel Mapping è disegnato dalla scheda video, il programma a riposo quasi non usa il processore e il Drawing è molto più veloce.",
-        "**Redundancy cable:** scegli come viene disegnato il cavo di riserva (Trunks, Beside o Mirror), nella Connection e nel Drawing.",
-        "**Grid:** 30 o 60 FPS per gli effetti sullo schermo esteso e nel video MP4 (Settings > FPS), e Signal ora è una scheda dopo Grid.",
-        "**3D Stage:** fotocamere di cattura nelle barre degli strumenti, il navigatore XYZ nell'angolo in basso a destra e il riquadro del clic destro fisso in alto a destra. Un XML di Resolume importato in un nuovo progetto entra direttamente."
-      ],
-      "nl": [
-        "**Sneller:** de Pixel Mapping wordt door de videokaart getekend, het programma in rust gebruikt de processor bijna niet en de Drawing is een stuk sneller.",
-        "**Redundancy cable:** kies hoe de reservekabel wordt getekend (Trunks, Beside of Mirror), in de Connection en in de Drawing.",
-        "**Grid:** 30 of 60 FPS voor de effecten op het uitgebreide scherm en in de MP4-video (Settings > FPS), en Signal is nu een tabblad na Grid.",
-        "**3D Stage:** schermafbeeldingscamera's in de werkbalken, de XYZ-navigator rechtsonder en het rechtsklikvenster vast rechtsboven. Een Resolume-XML die in een nieuw project wordt geïmporteerd, komt er direct in."
-      ],
-      "ru": [
-        "**Быстрее:** Pixel Mapping рисуется видеокартой, программа в простое почти не нагружает процессор, а Drawing стал в несколько раз быстрее.",
-        "**Redundancy cable:** выберите, как рисуется резервный кабель (Trunks, Beside или Mirror), в Connection и в Drawing.",
-        "**Grid:** 30 или 60 FPS для эффектов на расширенном экране и в видео MP4 (Settings > FPS), а Signal теперь вкладка после Grid.",
-        "**3D Stage:** камеры снимков внутри панелей инструментов, навигатор XYZ в правом нижнем углу, а окно правого клика закреплено справа вверху. XML из Resolume, импортированный в новый проект, загружается сразу."
-      ],
-      "tr": [
-        "**Daha hızlı:** Pixel Mapping ekran kartı ile çiziliyor, boştaki program işlemciyi neredeyse hiç kullanmıyor ve Drawing birkaç kat daha hızlı.",
-        "**Redundancy cable:** yedek kablonun nasıl çizileceğini seçin (Trunks, Beside veya Mirror), Connection'da ve Drawing'de.",
-        "**Grid:** genişletilmiş ekrandaki ve MP4 videodaki efektler için 30 veya 60 FPS (Settings > FPS); Signal artık Grid'den sonra bir sekme.",
-        "**3D Stage:** ekran görüntüsü kameraları araç çubuklarının içinde, XYZ gezgini sağ alt köşede ve sağ tık kutusu sağ üstte sabit. Yeni bir projeye aktarılan Resolume XML'i doğrudan girer."
-      ],
-      "id": [
-        "**Lebih cepat:** Pixel Mapping digambar oleh kartu grafis, program saat diam hampir tidak memakai prosesor dan Drawing jauh lebih cepat.",
-        "**Redundancy cable:** pilih cara kabel cadangan digambar (Trunks, Beside atau Mirror), di Connection dan di Drawing.",
-        "**Grid:** 30 atau 60 FPS untuk efek di layar perluasan dan di video MP4 (Settings > FPS), dan Signal kini menjadi tab setelah Grid.",
-        "**3D Stage:** kamera tangkapan di dalam bilah alat, navigator XYZ di sudut kanan bawah dan kotak klik kanan tetap di kanan atas. XML Resolume yang diimpor ke proyek baru langsung masuk."
-      ],
-      "hu": [
-        "**Gyorsabb:** a Pixel Mappinget a videokártya rajzolja, a program tétlenül alig használja a processzort, és a Drawing többszörösen gyorsabb.",
-        "**Redundancy cable:** válassza ki, hogyan legyen megrajzolva a tartalék kábel (Trunks, Beside vagy Mirror) a Connectionben és a Drawingban.",
-        "**Grid:** 30 vagy 60 FPS az effektekhez a kiterjesztett képernyőn és az MP4-videóban (Settings > FPS), a Signal pedig most a Grid utáni fül.",
-        "**3D Stage:** a pillanatkép-kamerák az eszköztárakban, az XYZ navigátor a jobb alsó sarokban, a jobb kattintásos doboz pedig rögzítve a jobb felső sarokban. Az új projektbe importált Resolume XML egyből bekerül."
-      ],
-      "zh-Hans": [
-        "**更快：** Pixel Mapping 由显卡绘制，程序空闲时几乎不占用处理器，Drawing 快了好几倍。",
-        "**Redundancy cable：** 选择备份线缆的画法（Trunks、Beside 或 Mirror），在 Connection 和 Drawing 中。",
-        "**Grid：** 扩展屏幕和 MP4 视频中的效果可选 30 或 60 FPS（Settings > FPS），Signal 现在是 Grid 之后的一个标签页。",
-        "**3D Stage：** 截图相机移入工具栏，XYZ 导航器在右下角，右键框固定在右上角。导入到新项目的 Resolume XML 直接载入。"
-      ],
-      "zh-Hant": [
-        "**更快：** Pixel Mapping 由顯示卡繪製，程式閒置時幾乎不占用處理器，Drawing 快了好幾倍。",
-        "**Redundancy cable：** 選擇備援線材的畫法（Trunks、Beside 或 Mirror），在 Connection 和 Drawing 中。",
-        "**Grid：** 延伸螢幕和 MP4 影片中的效果可選 30 或 60 FPS（Settings > FPS），Signal 現在是 Grid 之後的分頁。",
-        "**3D Stage：** 截圖相機移入工具列，XYZ 導覽器在右下角，右鍵方塊固定在右上角。匯入新專案的 Resolume XML 直接載入。"
-      ],
-      "ja": [
-        "**高速化：** Pixel Mapping をグラフィックカードで描画し、待機中のプログラムはほとんどプロセッサーを使わず、Drawing は数倍速くなりました。",
-        "**Redundancy cable：** 予備ケーブルの描き方（Trunks、Beside、Mirror）を Connection と Drawing で選べます。",
-        "**Grid：** 拡張スクリーンと MP4 動画のエフェクトを 30 または 60 FPS に（Settings > FPS）。Signal は Grid の後のタブになりました。",
-        "**3D Stage：** スナップショットのカメラをツールバーの中に、XYZ ナビゲーターを右下に、右クリックのボックスを右上に固定。新しいプロジェクトに読み込んだ Resolume の XML はそのまま入ります。"
-      ],
-      "ko": [
-        "**더 빨라짐:** Pixel Mapping을 그래픽 카드로 그리고, 대기 중에는 프로세서를 거의 쓰지 않으며, Drawing이 몇 배 빨라졌습니다.",
-        "**Redundancy cable:** 예비 케이블을 그리는 방식(Trunks, Beside, Mirror)을 Connection과 Drawing에서 선택합니다.",
-        "**Grid:** 확장 화면과 MP4 동영상의 효과를 30 또는 60 FPS로(Settings > FPS), Signal은 이제 Grid 다음 탭입니다.",
-        "**3D Stage:** 스냅숏 카메라가 도구 모음 안으로, XYZ 내비게이터는 오른쪽 아래로, 오른쪽 클릭 상자는 오른쪽 위에 고정됩니다. 새 프로젝트로 가져온 Resolume XML은 바로 들어갑니다."
-      ],
-      "ar": [
-        "**أسرع:** يُرسم Pixel Mapping بواسطة بطاقة الرسومات، والبرنامج في وضع الخمول لا يكاد يستخدم المعالج، وأصبح Drawing أسرع بعدة مرات.",
-        "**Redundancy cable:** اختر طريقة رسم الكابل الاحتياطي (Trunks أو Beside أو Mirror) في Connection وفي Drawing.",
-        "**Grid:** 30 أو 60 FPS للتأثيرات على الشاشة الممتدة وفي فيديو MP4 (Settings > FPS)، وأصبح Signal علامة تبويب بعد Grid.",
-        "**3D Stage:** كاميرات اللقطات داخل أشرطة الأدوات، ومستكشف XYZ في الزاوية السفلية اليمنى، ومربع النقر بالزر الأيمن ثابت في الأعلى يمينًا. ملف XML من Resolume المستورد إلى مشروع جديد يدخل مباشرة."
-      ],
-      "th": [
-        "**เร็วขึ้น:** Pixel Mapping วาดด้วยการ์ดจอ โปรแกรมขณะว่างแทบไม่ใช้โปรเซสเซอร์ และ Drawing เร็วขึ้นหลายเท่า",
-        "**Redundancy cable:** เลือกวิธีวาดสายสำรอง (Trunks, Beside หรือ Mirror) ใน Connection และ Drawing",
-        "**Grid:** 30 หรือ 60 FPS สำหรับเอฟเฟกต์บนหน้าจอต่อขยายและในวิดีโอ MP4 (Settings > FPS) และ Signal เป็นแท็บถัดจาก Grid แล้ว",
-        "**3D Stage:** กล้องจับภาพอยู่ในแถบเครื่องมือ ตัวนำทาง XYZ อยู่มุมขวาล่าง และกล่องคลิกขวาอยู่มุมขวาบนแบบคงที่ XML ของ Resolume ที่นำเข้าในโปรเจกต์ใหม่จะเข้าทันที"
-      ],
-      "hi": [
-        "**ज़्यादा तेज़:** Pixel Mapping ग्राफ़िक्स कार्ड से बनता है, खाली बैठा प्रोग्राम प्रोसेसर लगभग इस्तेमाल नहीं करता और Drawing कई गुना तेज़ हो गया है।",
-        "**Redundancy cable:** चुनें कि बैकअप केबल कैसे बने (Trunks, Beside या Mirror), Connection और Drawing में।",
-        "**Grid:** एक्सटेंडेड स्क्रीन और MP4 वीडियो के इफ़ेक्ट्स के लिए 30 या 60 FPS (Settings > FPS), और Signal अब Grid के बाद एक टैब है।",
-        "**3D Stage:** स्नैपशॉट कैमरे टूलबार के अंदर, XYZ नेविगेटर नीचे दाएँ कोने में और राइट-क्लिक बॉक्स ऊपर दाएँ स्थिर। नए प्रोजेक्ट में इंपोर्ट किया गया Resolume XML सीधे आ जाता है।"
-      ],
-      "vi": [
-        "**Nhanh hơn:** Pixel Mapping được vẽ bằng card đồ họa, chương trình khi rảnh gần như không dùng bộ xử lý và Drawing nhanh hơn nhiều lần.",
-        "**Redundancy cable:** chọn cách vẽ cáp dự phòng (Trunks, Beside hoặc Mirror), trong Connection và Drawing.",
-        "**Grid:** 30 hoặc 60 FPS cho hiệu ứng trên màn hình mở rộng và trong video MP4 (Settings > FPS), và Signal giờ là thẻ sau Grid.",
-        "**3D Stage:** camera chụp ảnh nằm trong thanh công cụ, bộ điều hướng XYZ ở góc dưới bên phải và hộp chuột phải cố định ở góc trên bên phải. XML của Resolume nhập vào dự án mới được đưa vào ngay."
-      ],
-      "bn": [
-        "**আরও দ্রুত:** Pixel Mapping গ্রাফিক্স কার্ড দিয়ে আঁকা হয়, অলস অবস্থায় প্রোগ্রাম প্রায় প্রসেসর ব্যবহার করে না এবং Drawing কয়েক গুণ দ্রুত।",
-        "**Redundancy cable:** ব্যাকআপ কেবল কীভাবে আঁকা হবে বেছে নিন (Trunks, Beside বা Mirror), Connection ও Drawing-এ।",
-        "**Grid:** এক্সটেন্ডেড স্ক্রিন ও MP4 ভিডিওর ইফেক্টের জন্য 30 বা 60 FPS (Settings > FPS), আর Signal এখন Grid-এর পরের ট্যাব।",
-        "**3D Stage:** স্ন্যাপশট ক্যামেরা টুলবারের ভেতরে, XYZ নেভিগেটর নিচে ডান কোণে এবং ডান-ক্লিকের বক্স ওপরে ডানে স্থির। নতুন প্রজেক্টে ইমপোর্ট করা Resolume XML সরাসরি ঢুকে যায়।"
-      ],
-      "ms": [
-        "**Lebih pantas:** Pixel Mapping dilukis oleh kad grafik, program semasa melahu hampir tidak menggunakan pemproses dan Drawing beberapa kali lebih pantas.",
-        "**Redundancy cable:** pilih cara kabel sandaran dilukis (Trunks, Beside atau Mirror), dalam Connection dan Drawing.",
-        "**Grid:** 30 atau 60 FPS untuk kesan pada skrin lanjutan dan dalam video MP4 (Settings > FPS), dan Signal kini tab selepas Grid.",
-        "**3D Stage:** kamera tangkapan di dalam bar alat, navigator XYZ di sudut kanan bawah dan kotak klik kanan tetap di kanan atas. XML Resolume yang diimport ke projek baharu terus masuk."
-      ],
-      "sv": [
-        "**Snabbare:** Pixel Mapping ritas av grafikkortet, programmet i vila använder nästan inte processorn och Drawing är flera gånger snabbare.",
-        "**Redundancy cable:** välj hur reservkabeln ritas (Trunks, Beside eller Mirror), i Connection och i Drawing.",
-        "**Grid:** 30 eller 60 FPS för effekterna på den utökade skärmen och i MP4-videon (Settings > FPS), och Signal är nu en flik efter Grid.",
-        "**3D Stage:** skärmbildskameror i verktygsfälten, XYZ-navigatorn i nedre högra hörnet och högerklicksrutan fast uppe till höger. En Resolume-XML som importeras till ett nytt projekt kommer in direkt."
-      ],
-      "ur": [
-        "**زیادہ تیز:** Pixel Mapping گرافکس کارڈ سے بنتا ہے، فارغ پروگرام پروسیسر تقریباً استعمال نہیں کرتا اور Drawing کئی گنا تیز ہو گیا ہے۔",
-        "**Redundancy cable:** منتخب کریں کہ بیک اپ کیبل کیسے بنے (Trunks، Beside یا Mirror)، Connection اور Drawing میں۔",
-        "**Grid:** ایکسٹینڈڈ اسکرین اور MP4 ویڈیو کے ایفیکٹس کے لیے 30 یا 60 FPS (Settings > FPS)، اور Signal اب Grid کے بعد ایک ٹیب ہے۔",
-        "**3D Stage:** اسنیپ شاٹ کیمرے ٹول بار کے اندر، XYZ نیویگیٹر نیچے دائیں کونے میں اور رائٹ کلک باکس اوپر دائیں جانب ثابت۔ نئے پروجیکٹ میں امپورٹ کیا گیا Resolume XML سیدھا آ جاتا ہے۔"
-      ],
-      "sw": [
-        "**Haraka zaidi:** Pixel Mapping huchorwa na kadi ya michoro, programu ikiwa haifanyi kazi karibu haitumii prosesa na Drawing ni haraka mara kadhaa.",
-        "**Redundancy cable:** chagua jinsi kebo ya akiba inavyochorwa (Trunks, Beside au Mirror), kwenye Connection na kwenye Drawing.",
-        "**Grid:** FPS 30 au 60 kwa athari kwenye skrini ya ziada na kwenye video ya MP4 (Settings > FPS), na Signal sasa ni kichupo baada ya Grid.",
-        "**3D Stage:** kamera za picha ndani ya upau wa zana, kiongozi cha XYZ kwenye kona ya chini kulia na kisanduku cha kubofya kulia kimewekwa juu kulia. XML ya Resolume inayoingizwa kwenye mradi mpya huingia moja kwa moja."
-      ],
-      "gn": [
-        "**Pya'eve:** Pixel Mapping ojehai tarjeta gráfica rupi, programa opytu'úvo ndoipurúi procesador ha Drawing pya'eve heta jey.",
-        "**Redundancy cable:** eiporavo mba'éichapa ojehai cable reserva (Trunks, Beside térã Mirror), Connection ha Drawing-pe.",
-        "**Grid:** 30 térã 60 FPS efecto-kuérape pantalla jepysokuépe ha video MP4-pe (Settings > FPS), ha Signal ko'ág̃a ha'e peteĩ pestaña Grid rire.",
-        "**3D Stage:** cámara ta'anga rehegua barra de herramientas ryepýpe, navegador XYZ ijyke akatúa yvy gotyo ha caja botón akatúa ojepyso'ỹ yvate akatúa gotyo. Resolume XML ojeguerúva proyecto pyahúpe oike pya'e."
-      ],
-      "he": [
-        "**מהיר יותר:** ה-Pixel Mapping מצויר על ידי כרטיס המסך, התוכנה במנוחה כמעט לא משתמשת במעבד וה-Drawing מהיר פי כמה.",
-        "**Redundancy cable:** בחרו איך הכבל הרזרבי מצויר (Trunks, Beside או Mirror), ב-Connection וב-Drawing.",
-        "**Grid:** 30 או 60 FPS לאפקטים במסך המורחב ובסרטון ה-MP4 (Settings > FPS), ו-Signal היא עכשיו לשונית אחרי Grid.",
-        "**3D Stage:** מצלמות הצילום בתוך סרגלי הכלים, נווט ה-XYZ בפינה הימנית התחתונה ותיבת הלחיצה הימנית קבועה בפינה הימנית העליונה. XML של Resolume שמיובא לפרויקט חדש נכנס ישירות."
-      ],
-      "lv": [
-        "**Ātrāk:** Pixel Mapping zīmē videokarte, programma dīkstāvē gandrīz neizmanto procesoru, un Drawing ir vairākas reizes ātrāks.",
-        "**Redundancy cable:** izvēlieties, kā zīmēt rezerves kabeli (Trunks, Beside vai Mirror), Connection un Drawing.",
-        "**Grid:** 30 vai 60 FPS efektiem paplašinātajā ekrānā un MP4 video (Settings > FPS), un Signal tagad ir cilne aiz Grid.",
-        "**3D Stage:** ekrānuzņēmuma kameras rīkjoslās, XYZ navigators apakšējā labajā stūrī un labā klikšķa lodziņš fiksēts augšā pa labi. Jaunā projektā importēts Resolume XML tiek ielādēts uzreiz."
-      ],
-      "fa": [
-        "**سریع‌تر:** Pixel Mapping با کارت گرافیک رسم می‌شود، برنامه در حالت بیکار تقریباً از پردازنده استفاده نمی‌کند و Drawing چند برابر سریع‌تر شده است.",
-        "**Redundancy cable:** انتخاب کنید کابل پشتیبان چگونه رسم شود (Trunks، Beside یا Mirror)، در Connection و Drawing.",
-        "**Grid:** 30 یا 60 FPS برای جلوه‌ها در صفحهٔ گسترش‌یافته و ویدیوی MP4 (Settings > FPS)، و Signal اکنون زبانه‌ای پس از Grid است.",
-        "**3D Stage:** دوربین‌های عکس داخل نوار ابزار، ناوبر XYZ در گوشهٔ پایین سمت راست و کادر کلیک راست ثابت در بالا سمت راست. XML مربوط به Resolume که به پروژهٔ جدید وارد شود، مستقیم وارد می‌شود."
-      ],
-      "pl": [
-        "**Szybciej:** Pixel Mapping rysuje karta graficzna, program w spoczynku prawie nie używa procesora, a Drawing jest kilka razy szybszy.",
-        "**Redundancy cable:** wybierz, jak rysowany jest kabel zapasowy (Trunks, Beside lub Mirror), w Connection i w Drawing.",
-        "**Grid:** 30 lub 60 FPS dla efektów na ekranie rozszerzonym i w filmie MP4 (Settings > FPS), a Signal jest teraz kartą po Grid.",
-        "**3D Stage:** kamery zrzutów w paskach narzędzi, nawigator XYZ w prawym dolnym rogu i okno prawego kliknięcia przypięte w prawym górnym rogu. XML z Resolume zaimportowany do nowego projektu wchodzi od razu."
-      ],
-      "uk": [
-        "**Швидше:** Pixel Mapping малює відеокарта, програма в простої майже не навантажує процесор, а Drawing став у кілька разів швидшим.",
-        "**Redundancy cable:** виберіть, як малюється резервний кабель (Trunks, Beside або Mirror), у Connection і в Drawing.",
-        "**Grid:** 30 або 60 FPS для ефектів на розширеному екрані та у відео MP4 (Settings > FPS), а Signal тепер вкладка після Grid.",
-        "**3D Stage:** камери знімків у панелях інструментів, навігатор XYZ у правому нижньому куті, а вікно правого клацання закріплене справа вгорі. XML з Resolume, імпортований у новий проєкт, завантажується одразу."
-      ],
-      "ca": [
-        "**Més ràpid:** el Pixel Mapping es dibuixa amb la targeta gràfica, el programa en repòs gairebé no fa servir el processador i el Drawing és diverses vegades més ràpid.",
-        "**Redundancy cable:** trieu com es dibuixa el cable de reserva (Trunks, Beside o Mirror), a la Connection i al Drawing.",
-        "**Grid:** 30 o 60 FPS per als efectes a la pantalla estesa i al vídeo MP4 (Settings > FPS), i Signal ara és una pestanya després de Grid.",
-        "**3D Stage:** càmeres de captura dins de les barres d'eines, el navegador XYZ a la cantonada inferior dreta i la caixa del clic dret fixa a dalt a la dreta. Un XML de Resolume importat en un projecte nou entra directament."
-      ],
-      "cs": [
-        "**Rychlejší:** Pixel Mapping kreslí grafická karta, program v nečinnosti téměř nevyužívá procesor a Drawing je několikrát rychlejší.",
-        "**Redundancy cable:** zvolte, jak se kreslí záložní kabel (Trunks, Beside nebo Mirror), v Connection i v Drawing.",
-        "**Grid:** 30 nebo 60 FPS pro efekty na rozšířené obrazovce a ve videu MP4 (Settings > FPS) a Signal je nyní karta za Grid.",
-        "**3D Stage:** kamery snímků v panelech nástrojů, navigátor XYZ v pravém dolním rohu a okno pravého kliknutí pevně vpravo nahoře. XML z Resolume importované do nového projektu se načte rovnou."
-      ],
-      "fi": [
-        "**Nopeampi:** Pixel Mapping piirretään näytönohjaimella, joutilas ohjelma tuskin käyttää suoritinta ja Drawing on monta kertaa nopeampi.",
-        "**Redundancy cable:** valitse, miten varakaapeli piirretään (Trunks, Beside tai Mirror), Connectionissa ja Drawingissa.",
-        "**Grid:** 30 tai 60 FPS tehosteille laajennetulla näytöllä ja MP4-videossa (Settings > FPS), ja Signal on nyt välilehti Gridin jälkeen.",
-        "**3D Stage:** kuvakaappauskamerat työkalupalkeissa, XYZ-navigaattori oikeassa alakulmassa ja hiiren oikean painikkeen ruutu kiinteästi oikeassa yläkulmassa. Uuteen projektiin tuotu Resolumen XML tulee suoraan sisään."
-      ],
-      "el": [
-        "**Πιο γρήγορο:** το Pixel Mapping σχεδιάζεται από την κάρτα γραφικών, το πρόγραμμα σε αδράνεια σχεδόν δεν χρησιμοποιεί τον επεξεργαστή και το Drawing είναι πολλές φορές πιο γρήγορο.",
-        "**Redundancy cable:** επιλέξτε πώς σχεδιάζεται το εφεδρικό καλώδιο (Trunks, Beside ή Mirror), στο Connection και στο Drawing.",
-        "**Grid:** 30 ή 60 FPS για τα εφέ στην εκτεταμένη οθόνη και στο βίντεο MP4 (Settings > FPS), και το Signal είναι πλέον καρτέλα μετά το Grid.",
-        "**3D Stage:** οι κάμερες στιγμιότυπων μέσα στις γραμμές εργαλείων, ο πλοηγός XYZ στην κάτω δεξιά γωνία και το πλαίσιο του δεξιού κλικ σταθερό πάνω δεξιά. Ένα XML του Resolume που εισάγεται σε νέο έργο μπαίνει κατευθείαν."
-      ],
-      "ha": [
-        "**Mafi sauri:** katin zane ne ke zana Pixel Mapping, shirin idan yana hutu kusan ba ya amfani da na'ura mai sarrafawa, kuma Drawing ya fi sauri sau da yawa.",
-        "**Redundancy cable:** zaɓi yadda ake zana kebul na ajiya (Trunks, Beside ko Mirror), a Connection da kuma a Drawing.",
-        "**Grid:** FPS 30 ko 60 don tasirin a allo mai faɗaɗawa da cikin bidiyon MP4 (Settings > FPS), kuma Signal yanzu shafi ne bayan Grid.",
-        "**3D Stage:** kyamarorin hoto a cikin sandunan kayan aiki, mai kewayawa XYZ a kusurwar ƙasa ta dama, kuma akwatin danna dama a tsaye a sama ta dama. XML na Resolume da aka shigo da shi cikin sabon aiki yana shiga kai tsaye."
-      ],
-      "ro": [
-        "**Mai rapid:** Pixel Mapping este desenat de placa video, programul în repaus aproape nu folosește procesorul, iar Drawing este de câteva ori mai rapid.",
-        "**Redundancy cable:** alegeți cum se desenează cablul de rezervă (Trunks, Beside sau Mirror), în Connection și în Drawing.",
-        "**Grid:** 30 sau 60 FPS pentru efectele de pe ecranul extins și din videoclipul MP4 (Settings > FPS), iar Signal este acum o filă după Grid.",
-        "**3D Stage:** camerele de captură în barele de instrumente, navigatorul XYZ în colțul din dreapta jos și caseta clicului dreapta fixată sus în dreapta. Un XML Resolume importat într-un proiect nou intră direct."
-      ],
-      "yo": [
-        "**Ó yára jù:** káàdì àwòrán ló ń ya Pixel Mapping, ètò tí kò ṣiṣẹ́ kò fẹ́rẹ̀ lo processor, Drawing sì yára ní ìlọ́po púpọ̀.",
-        "**Redundancy cable:** yan bí wọ́n ṣe ń ya okùn àfipamọ́ (Trunks, Beside tàbí Mirror), nínú Connection àti Drawing.",
-        "**Grid:** FPS 30 tàbí 60 fún àwọn ipa lórí ìbòjú tí a fà gùn àti nínú fídíò MP4 (Settings > FPS), Signal sì ti di táàbù lẹ́yìn Grid.",
-        "**3D Stage:** àwọn kámẹ́rà àwòrán wà nínú àwọn ọ̀pá irinṣẹ́, atọ́nà XYZ wà ní igun ìsàlẹ̀ ọ̀tún, àpótí títẹ̀ ọ̀tún sì dúró sí òkè ọ̀tún. XML Resolume tí a kó wọlé sínú iṣẹ́ tuntun á wọlé tààrà."
-      ],
-      "zu": [
-        "**Kushesha kakhulu:** i-Pixel Mapping idwetshwa yikhadi lezithombe, uhlelo olungasebenzi alusebenzisi neze i-processor futhi i-Drawing isishesha kaningana.",
-        "**Redundancy cable:** khetha ukuthi ikhebula elilondoloziwe lidwetshwa kanjani (Trunks, Beside noma Mirror), ku-Connection naku-Drawing.",
-        "**Grid:** u-30 noma u-60 FPS emiphumeleni esikrinini esinwetshiwe nakuvidiyo ye-MP4 (Settings > FPS), futhi i-Signal manje iyithebhu ngemuva kwe-Grid.",
-        "**3D Stage:** amakhamera ezithombe angaphakathi kwamabha amathuluzi, umqondisi we-XYZ usekhoneni elingezansi kwesokudla, nebhokisi lokuchofoza kwesokudla limile phezulu kwesokudla. I-XML ye-Resolume engeniswe kuphrojekthi entsha ingena ngqo."
-      ],
-      "fil": [
-        "**Mas mabilis:** ang Pixel Mapping ay iginuguhit ng graphics card, halos hindi ginagamit ng nakatigil na programa ang processor at ilang beses na mas mabilis ang Drawing.",
-        "**Redundancy cable:** piliin kung paano iginuguhit ang backup na cable (Trunks, Beside o Mirror), sa Connection at sa Drawing.",
-        "**Grid:** 30 o 60 FPS para sa mga effect sa extended screen at sa MP4 na video (Settings > FPS), at ang Signal ay isa nang tab pagkatapos ng Grid.",
-        "**3D Stage:** nasa loob ng mga toolbar ang mga snapshot camera, nasa kanang ibabang sulok ang XYZ navigator at nakapirmi sa kanang itaas ang kahon ng right-click. Ang Resolume XML na in-import sa bagong proyekto ay pumapasok agad."
-      ],
-      "ta": [
-        "**வேகமாக:** Pixel Mapping கிராஃபிக்ஸ் கார்டு மூலம் வரையப்படுகிறது, சும்மா இருக்கும் நிரல் செயலியை அரிதாகவே பயன்படுத்துகிறது, Drawing பல மடங்கு வேகமாகியுள்ளது.",
-        "**Redundancy cable:** காப்பு கேபிள் எப்படி வரையப்பட வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும் (Trunks, Beside அல்லது Mirror), Connection மற்றும் Drawing இல்.",
-        "**Grid:** நீட்டிக்கப்பட்ட திரையிலும் MP4 வீடியோவிலும் உள்ள விளைவுகளுக்கு 30 அல்லது 60 FPS (Settings > FPS), Signal இப்போது Grid க்குப் பிறகு ஒரு தாவல்.",
-        "**3D Stage:** ஸ்னாப்ஷாட் கேமராக்கள் கருவிப்பட்டிகளுக்குள், XYZ நேவிகேட்டர் கீழ் வலது மூலையில், வலது கிளிக் பெட்டி மேல் வலதில் நிலையாக. புதிய திட்டத்தில் இறக்குமதி செய்யப்பட்ட Resolume XML நேரடியாக உள்ளே வரும்."
-      ],
-      "te": [
-        "**మరింత వేగం:** Pixel Mapping గ్రాఫిక్స్ కార్డ్‌తో గీయబడుతుంది, ఖాళీగా ఉన్న ప్రోగ్రామ్ ప్రాసెసర్‌ను దాదాపు ఉపయోగించదు, Drawing అనేక రెట్లు వేగంగా ఉంది.",
-        "**Redundancy cable:** బ్యాకప్ కేబుల్ ఎలా గీయాలో ఎంచుకోండి (Trunks, Beside లేదా Mirror), Connection మరియు Drawing లో.",
-        "**Grid:** విస్తరించిన స్క్రీన్‌పై మరియు MP4 వీడియోలో ఎఫెక్ట్‌లకు 30 లేదా 60 FPS (Settings > FPS), Signal ఇప్పుడు Grid తర్వాత ఒక ట్యాబ్.",
-        "**3D Stage:** స్నాప్‌షాట్ కెమెరాలు టూల్‌బార్‌లలో, XYZ నావిగేటర్ కింది కుడి మూలలో, రైట్-క్లిక్ బాక్స్ పై కుడివైపు స్థిరంగా. కొత్త ప్రాజెక్ట్‌లోకి దిగుమతి చేసిన Resolume XML నేరుగా వస్తుంది."
-      ],
-      "mr": [
-        "**अधिक वेगवान:** Pixel Mapping ग्राफिक्स कार्डने काढले जाते, रिकामा प्रोग्राम प्रोसेसर जवळजवळ वापरत नाही आणि Drawing अनेक पटींनी वेगवान झाले आहे.",
-        "**Redundancy cable:** बॅकअप केबल कशी काढायची ते निवडा (Trunks, Beside किंवा Mirror), Connection आणि Drawing मध्ये.",
-        "**Grid:** विस्तारित स्क्रीनवरील आणि MP4 व्हिडिओमधील इफेक्ट्ससाठी 30 किंवा 60 FPS (Settings > FPS), आणि Signal आता Grid नंतरचा टॅब आहे.",
-        "**3D Stage:** स्नॅपशॉट कॅमेरे टूलबारमध्ये, XYZ नेव्हिगेटर खालच्या उजव्या कोपऱ्यात आणि राइट-क्लिक बॉक्स वर उजवीकडे स्थिर. नवीन प्रोजेक्टमध्ये इम्पोर्ट केलेले Resolume XML थेट येते."
-      ],
-      "da": [
-        "**Hurtigere:** Pixel Mapping tegnes af grafikkortet, programmet i hvile bruger næsten ikke processoren, og Drawing er flere gange hurtigere.",
-        "**Redundancy cable:** vælg, hvordan reservekablet tegnes (Trunks, Beside eller Mirror), i Connection og i Drawing.",
-        "**Grid:** 30 eller 60 FPS til effekterne på den udvidede skærm og i MP4-videoen (Settings > FPS), og Signal er nu en fane efter Grid.",
-        "**3D Stage:** skærmbilledkameraer i værktøjslinjerne, XYZ-navigatoren i nederste højre hjørne og højreklik-boksen fast øverst til højre. En Resolume-XML importeret i et nyt projekt kommer direkte ind."
-      ],
-      "nb": [
-        "**Raskere:** Pixel Mapping tegnes av grafikkortet, programmet i hvile bruker nesten ikke prosessoren, og Drawing er flere ganger raskere.",
-        "**Redundancy cable:** velg hvordan reservekabelen tegnes (Trunks, Beside eller Mirror), i Connection og i Drawing.",
-        "**Grid:** 30 eller 60 FPS for effektene på den utvidede skjermen og i MP4-videoen (Settings > FPS), og Signal er nå en fane etter Grid.",
-        "**3D Stage:** skjermbildekameraer i verktøylinjene, XYZ-navigatoren nederst til høyre og høyreklikkboksen fast øverst til høyre. En Resolume-XML importert i et nytt prosjekt kommer rett inn."
-      ],
-      "lt": [
-        "**Greičiau:** Pixel Mapping piešia vaizdo plokštė, neveikianti programa beveik nenaudoja procesoriaus, o Drawing kelis kartus greitesnis.",
-        "**Redundancy cable:** pasirinkite, kaip piešiamas atsarginis kabelis (Trunks, Beside arba Mirror), Connection ir Drawing.",
-        "**Grid:** 30 arba 60 FPS efektams išplėstiniame ekrane ir MP4 vaizdo įraše (Settings > FPS), o Signal dabar yra skirtukas po Grid.",
-        "**3D Stage:** ekrano kopijų kameros įrankių juostose, XYZ naršyklė apatiniame dešiniajame kampe, o dešiniojo spustelėjimo langelis pritvirtintas viršuje dešinėje. Į naują projektą importuotas Resolume XML įkeliamas iš karto."
-      ],
-      "et": [
-        "**Kiirem:** Pixel Mappingut joonistab graafikakaart, tühikäigul programm peaaegu ei kasuta protsessorit ja Drawing on mitu korda kiirem.",
-        "**Redundancy cable:** valige, kuidas varukaablit joonistatakse (Trunks, Beside või Mirror), Connectionis ja Drawingus.",
-        "**Grid:** 30 või 60 FPS efektidele laiendatud ekraanil ja MP4-videos (Settings > FPS) ning Signal on nüüd vahekaart pärast Gridi.",
-        "**3D Stage:** kuvatõmmise kaamerad tööriistaribadel, XYZ-navigaator all paremas nurgas ja paremklõpsu kast kinnitatud üles paremale. Uude projekti imporditud Resolume'i XML läheb kohe sisse."
-      ],
-      "sk": [
-        "**Rýchlejšie:** Pixel Mapping kreslí grafická karta, program v nečinnosti takmer nevyužíva procesor a Drawing je niekoľkonásobne rýchlejší.",
-        "**Redundancy cable:** vyberte, ako sa kreslí záložný kábel (Trunks, Beside alebo Mirror), v Connection aj v Drawing.",
-        "**Grid:** 30 alebo 60 FPS pre efekty na rozšírenej obrazovke a vo videu MP4 (Settings > FPS) a Signal je teraz karta za Grid.",
-        "**3D Stage:** kamery snímok v paneloch nástrojov, navigátor XYZ v pravom dolnom rohu a okno pravého kliknutia pevne vpravo hore. XML z Resolume importované do nového projektu sa načíta hneď."
-      ],
-      "bg": [
-        "**По-бързо:** Pixel Mapping се рисува от видеокартата, програмата в покой почти не използва процесора, а Drawing е няколко пъти по-бърз.",
-        "**Redundancy cable:** изберете как се рисува резервният кабел (Trunks, Beside или Mirror), в Connection и в Drawing.",
-        "**Grid:** 30 или 60 FPS за ефектите на разширения екран и във видеото MP4 (Settings > FPS), а Signal вече е раздел след Grid.",
-        "**3D Stage:** камерите за снимки в лентите с инструменти, навигаторът XYZ в долния десен ъгъл, а прозорецът на десния бутон е закрепен горе вдясно. XML от Resolume, импортиран в нов проект, влиза директно."
-      ],
-      "sr": [
-        "**Брже:** Pixel Mapping црта графичка картица, програм у мировању готово не користи процесор, а Drawing је неколико пута бржи.",
-        "**Redundancy cable:** изаберите како се црта резервни кабл (Trunks, Beside или Mirror), у Connection и у Drawing.",
-        "**Grid:** 30 или 60 FPS за ефекте на проширеном екрану и у MP4 видеу (Settings > FPS), а Signal је сада картица после Grid.",
-        "**3D Stage:** камере за снимке у тракама са алаткама, XYZ навигатор у доњем десном углу и поље десног клика фиксирано горе десно. Resolume XML увезен у нови пројекат улази одмах."
-      ],
-      "hr": [
-        "**Brže:** Pixel Mapping crta grafička kartica, program u mirovanju gotovo ne koristi procesor, a Drawing je nekoliko puta brži.",
-        "**Redundancy cable:** odaberite kako se crta rezervni kabel (Trunks, Beside ili Mirror), u Connection i u Drawing.",
-        "**Grid:** 30 ili 60 FPS za efekte na proširenom zaslonu i u MP4 videozapisu (Settings > FPS), a Signal je sada kartica nakon Grid.",
-        "**3D Stage:** kamere za snimke unutar alatnih traka, XYZ navigator u donjem desnom kutu i okvir desnog klika fiksiran gore desno. Resolume XML uvezen u novi projekt ulazi izravno."
-      ],
-      "gu": [
-        "**વધુ ઝડપી:** Pixel Mapping ગ્રાફિક્સ કાર્ડથી દોરાય છે, ખાલી બેઠેલો પ્રોગ્રામ પ્રોસેસર લગભગ વાપરતો નથી અને Drawing ઘણી ગણી ઝડપી છે.",
-        "**Redundancy cable:** બેકઅપ કેબલ કેવી રીતે દોરાય તે પસંદ કરો (Trunks, Beside અથવા Mirror), Connection અને Drawing માં.",
-        "**Grid:** વિસ્તૃત સ્ક્રીન અને MP4 વિડિયોના ઇફેક્ટ્સ માટે 30 અથવા 60 FPS (Settings > FPS), અને Signal હવે Grid પછીનું ટૅબ છે.",
-        "**3D Stage:** સ્નેપશોટ કૅમેરા ટૂલબારની અંદર, XYZ નેવિગેટર નીચે જમણા ખૂણે અને રાઇટ-ક્લિક બૉક્સ ઉપર જમણે સ્થિર. નવા પ્રોજેક્ટમાં ઇમ્પોર્ટ કરેલું Resolume XML સીધું આવે છે."
-      ],
-      "pa": [
-        "**ਹੋਰ ਤੇਜ਼:** Pixel Mapping ਗ੍ਰਾਫਿਕਸ ਕਾਰਡ ਨਾਲ ਬਣਦਾ ਹੈ, ਵਿਹਲਾ ਪ੍ਰੋਗਰਾਮ ਪ੍ਰੋਸੈਸਰ ਲਗਭਗ ਨਹੀਂ ਵਰਤਦਾ ਅਤੇ Drawing ਕਈ ਗੁਣਾ ਤੇਜ਼ ਹੈ।",
-        "**Redundancy cable:** ਚੁਣੋ ਕਿ ਬੈਕਅੱਪ ਕੇਬਲ ਕਿਵੇਂ ਬਣੇ (Trunks, Beside ਜਾਂ Mirror), Connection ਅਤੇ Drawing ਵਿੱਚ।",
-        "**Grid:** ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ ਅਤੇ MP4 ਵੀਡੀਓ ਦੇ ਇਫੈਕਟਾਂ ਲਈ 30 ਜਾਂ 60 FPS (Settings > FPS), ਅਤੇ Signal ਹੁਣ Grid ਤੋਂ ਬਾਅਦ ਇੱਕ ਟੈਬ ਹੈ।",
-        "**3D Stage:** ਸਨੈਪਸ਼ਾਟ ਕੈਮਰੇ ਟੂਲਬਾਰਾਂ ਦੇ ਅੰਦਰ, XYZ ਨੈਵੀਗੇਟਰ ਹੇਠਲੇ ਸੱਜੇ ਕੋਨੇ ਵਿੱਚ ਅਤੇ ਸੱਜੇ-ਕਲਿੱਕ ਵਾਲਾ ਡੱਬਾ ਉੱਪਰ ਸੱਜੇ ਸਥਿਰ। ਨਵੇਂ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਇੰਪੋਰਟ ਕੀਤਾ Resolume XML ਸਿੱਧਾ ਆ ਜਾਂਦਾ ਹੈ।"
-      ],
-      "kn": [
-        "**ಇನ್ನಷ್ಟು ವೇಗ:** Pixel Mapping ಅನ್ನು ಗ್ರಾಫಿಕ್ಸ್ ಕಾರ್ಡ್ ಚಿತ್ರಿಸುತ್ತದೆ, ಸುಮ್ಮನಿರುವ ಪ್ರೋಗ್ರಾಂ ಪ್ರೊಸೆಸರ್ ಅನ್ನು ಬಹುತೇಕ ಬಳಸುವುದಿಲ್ಲ ಮತ್ತು Drawing ಹಲವು ಪಟ್ಟು ವೇಗವಾಗಿದೆ.",
-        "**Redundancy cable:** ಬ್ಯಾಕಪ್ ಕೇಬಲ್ ಹೇಗೆ ಚಿತ್ರಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ (Trunks, Beside ಅಥವಾ Mirror), Connection ಮತ್ತು Drawing ನಲ್ಲಿ.",
-        "**Grid:** ವಿಸ್ತೃತ ಪರದೆ ಮತ್ತು MP4 ವೀಡಿಯೊದ ಪರಿಣಾಮಗಳಿಗೆ 30 ಅಥವಾ 60 FPS (Settings > FPS), ಮತ್ತು Signal ಈಗ Grid ನಂತರದ ಟ್ಯಾಬ್.",
-        "**3D Stage:** ಸ್ನ್ಯಾಪ್‌ಶಾಟ್ ಕ್ಯಾಮೆರಾಗಳು ಟೂಲ್‌ಬಾರ್‌ಗಳ ಒಳಗೆ, XYZ ನ್ಯಾವಿಗೇಟರ್ ಕೆಳಗಿನ ಬಲ ಮೂಲೆಯಲ್ಲಿ ಮತ್ತು ಬಲ-ಕ್ಲಿಕ್ ಪೆಟ್ಟಿಗೆ ಮೇಲಿನ ಬಲಭಾಗದಲ್ಲಿ ಸ್ಥಿರ. ಹೊಸ ಯೋಜನೆಗೆ ಆಮದು ಮಾಡಿದ Resolume XML ನೇರವಾಗಿ ಬರುತ್ತದೆ."
-      ],
-      "ne": [
-        "**अझ छिटो:** Pixel Mapping ग्राफिक्स कार्डले कोर्छ, खाली बसेको प्रोग्रामले प्रोसेसर लगभग प्रयोग गर्दैन र Drawing धेरै गुणा छिटो भएको छ।",
-        "**Redundancy cable:** ब्याकअप केबल कसरी कोरिने छान्नुहोस् (Trunks, Beside वा Mirror), Connection र Drawing मा।",
-        "**Grid:** विस्तारित स्क्रिन र MP4 भिडियोका प्रभावहरूका लागि 30 वा 60 FPS (Settings > FPS), र Signal अब Grid पछिको ट्याब हो।",
-        "**3D Stage:** स्न्यापसट क्यामेराहरू टुलबारभित्र, XYZ नेभिगेटर तल दायाँ कुनामा र दायाँ-क्लिक बाकस माथि दायाँ स्थिर। नयाँ प्रोजेक्टमा आयात गरिएको Resolume XML सिधै आउँछ।"
-      ],
-      "km": [
-        "**លឿនជាងមុន:** Pixel Mapping ត្រូវបានគូរដោយកាតក្រាហ្វិក កម្មវិធីពេលទំនេរស្ទើរតែមិនប្រើខួរក្បាល ហើយ Drawing លឿនជាងមុនច្រើនដង។",
-        "**Redundancy cable:** ជ្រើសរើសរបៀបគូរខ្សែបម្រុង (Trunks, Beside ឬ Mirror) នៅក្នុង Connection និង Drawing។",
-        "**Grid:** 30 ឬ 60 FPS សម្រាប់បែបផែនលើអេក្រង់ពង្រីក និងក្នុងវីដេអូ MP4 (Settings > FPS) ហើយ Signal ឥឡូវជាផ្ទាំងបន្ទាប់ពី Grid។",
-        "**3D Stage:** កាមេរ៉ាថតរូបនៅក្នុងរបារឧបករណ៍ ឧបករណ៍រុករក XYZ នៅជ្រុងក្រោមខាងស្តាំ និងប្រអប់ចុចខាងស្តាំនៅថេរខាងលើស្តាំ។ XML របស់ Resolume ដែលនាំចូលក្នុងគម្រោងថ្មីចូលភ្លាមៗ។"
-      ],
-      "kk": [
-        "**Жылдамырақ:** Pixel Mapping бейне карта арқылы сызылады, бос тұрған бағдарлама процессорды дерлік пайдаланбайды, ал Drawing бірнеше есе жылдамдады.",
-        "**Redundancy cable:** резервтік кабельдің қалай сызылатынын таңдаңыз (Trunks, Beside немесе Mirror), Connection мен Drawing ішінде.",
-        "**Grid:** кеңейтілген экрандағы және MP4 бейнесіндегі әсерлер үшін 30 немесе 60 FPS (Settings > FPS), ал Signal енді Grid-тен кейінгі қойынды.",
-        "**3D Stage:** скриншот камералары құралдар тақталарының ішінде, XYZ навигаторы төменгі оң жақ бұрышта, ал оң жақ шерту терезесі жоғарғы оң жақта бекітілген. Жаңа жобаға импортталған Resolume XML бірден кіреді."
-      ],
-      "uz": [
-        "**Tezroq:** Pixel Mapping videokarta orqali chiziladi, bo‘sh turgan dastur protsessordan deyarli foydalanmaydi va Drawing bir necha barobar tezlashdi.",
-        "**Redundancy cable:** zaxira kabel qanday chizilishini tanlang (Trunks, Beside yoki Mirror), Connection va Drawing’da.",
-        "**Grid:** kengaytirilgan ekrandagi va MP4 videodagi effektlar uchun 30 yoki 60 FPS (Settings > FPS), Signal esa endi Grid’dan keyingi varaq.",
-        "**3D Stage:** skrinshot kameralari asboblar panellari ichida, XYZ navigatori pastki o‘ng burchakda va o‘ng tugma oynasi yuqori o‘ngda qotirilgan. Yangi loyihaga import qilingan Resolume XML to‘g‘ridan-to‘g‘ri kiradi."
-      ],
-      "am": [
-        "**ፈጣን:** Pixel Mapping በግራፊክስ ካርድ ይሳላል፣ ሥራ ፈት የሆነው ፕሮግራም ፕሮሰሰሩን እምብዛም አይጠቀምም፣ Drawing ደግሞ በብዙ እጥፍ ፈጥኗል።",
-        "**Redundancy cable:** የመጠባበቂያ ገመዱ እንዴት እንደሚሳል ይምረጡ (Trunks፣ Beside ወይም Mirror)፣ በConnection እና በDrawing።",
-        "**Grid:** በተዘረጋው ማያ እና በMP4 ቪዲዮ ላይ ላሉ ውጤቶች 30 ወይም 60 FPS (Settings > FPS)፣ Signal ደግሞ አሁን ከGrid በኋላ ያለ ትር ነው።",
-        "**3D Stage:** የቅጽበታዊ ፎቶ ካሜራዎች በመሣሪያ አሞሌዎች ውስጥ፣ የXYZ አሳሽ ከታች በቀኝ ጥግ፣ የቀኝ ጠቅታ ሳጥኑም ከላይ በቀኝ ተስተካክሏል። ወደ አዲስ ፕሮጀክት የገባ የResolume XML በቀጥታ ይገባል።"
-      ],
-      "sl": [
-        "**Hitreje:** Pixel Mapping riše grafična kartica, program v mirovanju skoraj ne uporablja procesorja, Drawing pa je nekajkrat hitrejši.",
-        "**Redundancy cable:** izberite, kako se riše rezervni kabel (Trunks, Beside ali Mirror), v Connection in v Drawing.",
-        "**Grid:** 30 ali 60 FPS za učinke na razširjenem zaslonu in v videu MP4 (Settings > FPS), Signal pa je zdaj zavihek za Grid.",
-        "**3D Stage:** kamere za posnetke v orodnih vrsticah, navigator XYZ v spodnjem desnem kotu in okno desnega klika pritrjeno zgoraj desno. Resolume XML, uvožen v nov projekt, se naloži takoj."
-      ],
-      "kab": [
-        "**Arurad ugar:** Pixel Mapping yettwasuneɣ s tkarḍa n tugniwin, ahil mi ur iteddu ara qrib ur yesseqdac ara aseklas, Drawing yuɣal arurad aṭas.",
-        "**Redundancy cable:** fren amek ara yettwasuneɣ ukabl n uḥraz (Trunks, Beside neɣ Mirror), deg Connection d Drawing.",
-        "**Grid:** 30 neɣ 60 FPS i yisemdal ɣef ugdil yettwasmeɣren d tvidyut MP4 (Settings > FPS), Signal tura d iccer deffir n Grid.",
-        "**3D Stage:** tikamiṛatin n tugniwin daxel n yifeggagen n yifecka, amsikel XYZ deg teɣmert n wadda s ayfus ayeffus, tanaka n usiti ayeffus teṭṭef deg uqelleb s ayfus ayeffus. XML n Resolume yettwaktaren ɣer usenfar amaynut ikeččem srid."
       ]
     }
   }
