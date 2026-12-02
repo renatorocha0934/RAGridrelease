@@ -1,9 +1,311 @@
 {
-  "version": "3.1.3",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.3/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.3/RAGrid-Mac.dmg",
+  "version": "3.1.4",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.4/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.4/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "3.1.4": {
+      "en": [
+        "**Screen:** with one projector, drag the projector in the 3D drawing to change the distance, or click it and turn the mouse wheel to change the zoom. The light that passes the screen now reaches the floor.",
+        "**Throw:** the mouse wheel in the Distance and Image boxes changes the value in steps of 0.10, and the boxes are aligned.",
+        "**Image vs screen:** when the image is smaller than the screen, the box shows how much is missing, and it has a reset button."
+      ],
+      "pt": [
+        "**Screen:** com um projetor, arraste o projetor no desenho 3D para mudar a distância, ou clique nele e gire a roda do mouse para mudar o zoom. A luz que passa da tela agora chega ao chão.",
+        "**Throw:** a roda do mouse nas caixas Distance e Image muda o valor em passos de 0.10, e as caixas ficaram alinhadas.",
+        "**Image vs screen:** quando a imagem é menor que a tela, a caixa mostra quanto falta, e ela ganhou um botão de reset."
+      ],
+      "es": [
+        "**Screen:** con un proyector, arrastra el proyector en el dibujo 3D para cambiar la distancia, o haz clic en él y gira la rueda del ratón para cambiar el zoom. La luz que sobrepasa la pantalla ahora llega al suelo.",
+        "**Throw:** la rueda del ratón en las casillas Distance e Image cambia el valor en pasos de 0.10, y las casillas quedaron alineadas.",
+        "**Image vs screen:** cuando la imagen es menor que la pantalla, la casilla muestra cuánto falta, y ahora tiene un botón de reinicio."
+      ],
+      "fr": [
+        "**Screen :** avec un projecteur, faites glisser le projecteur dans le dessin 3D pour changer la distance, ou cliquez dessus et tournez la molette de la souris pour changer le zoom. La lumière qui dépasse l'écran atteint maintenant le sol.",
+        "**Throw :** la molette de la souris dans les cases Distance et Image change la valeur par pas de 0.10, et les cases sont alignées.",
+        "**Image vs screen :** quand l'image est plus petite que l'écran, la case montre combien il manque, et elle a un bouton de réinitialisation."
+      ],
+      "de": [
+        "**Screen:** mit einem Projektor ziehen Sie den Projektor in der 3D-Zeichnung, um die Entfernung zu ändern, oder klicken Sie ihn an und drehen Sie das Mausrad, um den Zoom zu ändern. Das Licht, das über die Leinwand hinausgeht, erreicht jetzt den Boden.",
+        "**Throw:** das Mausrad in den Feldern Distance und Image ändert den Wert in Schritten von 0.10, und die Felder sind ausgerichtet.",
+        "**Image vs screen:** wenn das Bild kleiner als die Leinwand ist, zeigt das Feld, wie viel fehlt, und es hat eine Reset-Taste."
+      ],
+      "it": [
+        "**Screen:** con un proiettore, trascina il proiettore nel disegno 3D per cambiare la distanza, oppure fai clic su di esso e gira la rotella del mouse per cambiare lo zoom. La luce che supera lo schermo ora arriva al pavimento.",
+        "**Throw:** la rotella del mouse nelle caselle Distance e Image cambia il valore a passi di 0.10, e le caselle sono allineate.",
+        "**Image vs screen:** quando l'immagine è più piccola dello schermo, la casella mostra quanto manca, e ha un pulsante di reset."
+      ],
+      "nl": [
+        "**Screen:** met één projector sleept u de projector in de 3D-tekening om de afstand te wijzigen, of klikt u erop en draait u aan het muiswiel om de zoom te wijzigen. Het licht dat voorbij het scherm valt, bereikt nu de vloer.",
+        "**Throw:** het muiswiel in de vakken Distance en Image wijzigt de waarde in stappen van 0.10, en de vakken zijn uitgelijnd.",
+        "**Image vs screen:** als het beeld kleiner is dan het scherm, toont het vak hoeveel er ontbreekt, en het heeft een resetknop."
+      ],
+      "ru": [
+        "**Screen:** с одним проектором перетащите проектор на 3D-рисунке, чтобы изменить расстояние, или щёлкните по нему и вращайте колесо мыши, чтобы изменить зум. Свет, выходящий за экран, теперь доходит до пола.",
+        "**Throw:** колесо мыши в полях Distance и Image меняет значение с шагом 0.10, и поля выровнены.",
+        "**Image vs screen:** когда изображение меньше экрана, блок показывает, сколько не хватает, и в нём появилась кнопка сброса."
+      ],
+      "tr": [
+        "**Screen:** tek projektörle, mesafeyi değiştirmek için 3D çizimde projektörü sürükleyin veya zoom'u değiştirmek için ona tıklayıp fare tekerleğini çevirin. Perdeyi aşan ışık artık zemine ulaşıyor.",
+        "**Throw:** Distance ve Image kutularında fare tekerleği değeri 0.10'luk adımlarla değiştirir ve kutular hizalandı.",
+        "**Image vs screen:** görüntü perdeden küçük olduğunda kutu ne kadar eksik olduğunu gösterir ve bir sıfırlama düğmesi vardır."
+      ],
+      "id": [
+        "**Screen:** dengan satu proyektor, seret proyektor di gambar 3D untuk mengubah jarak, atau klik proyektor dan putar roda mouse untuk mengubah zoom. Cahaya yang melewati layar kini sampai ke lantai.",
+        "**Throw:** roda mouse di kotak Distance dan Image mengubah nilai dalam langkah 0.10, dan kotak-kotaknya sejajar.",
+        "**Image vs screen:** saat gambar lebih kecil dari layar, kotak menunjukkan berapa kekurangannya, dan ada tombol reset."
+      ],
+      "hu": [
+        "**Screen:** egy projektorral húzza a projektort a 3D rajzon a távolság módosításához, vagy kattintson rá, és forgassa az egérgörgőt a zoom módosításához. A vásznon túlmenő fény most eléri a padlót.",
+        "**Throw:** az egérgörgő a Distance és az Image mezőben 0.10-es lépésekben módosítja az értéket, és a mezők egy vonalban vannak.",
+        "**Image vs screen:** ha a kép kisebb a vászonnál, a mező megmutatja, mennyi hiányzik, és van benne visszaállítás gomb."
+      ],
+      "zh-Hans": [
+        "**Screen:** 使用一台投影机时,在 3D 图中拖动投影机可改变距离,或点击它并滚动鼠标滚轮可改变变焦。超出幕布的光现在会落到地面上。",
+        "**Throw:** 在 Distance 和 Image 框中,鼠标滚轮以 0.10 为步长改变数值,各框已对齐。",
+        "**Image vs screen:** 当图像小于幕布时,该框显示还差多少,并带有重置按钮。"
+      ],
+      "zh-Hant": [
+        "**Screen:** 使用一台投影機時,在 3D 圖中拖曳投影機可改變距離,或點選它並滾動滑鼠滾輪可改變變焦。超出幕布的光現在會落到地面上。",
+        "**Throw:** 在 Distance 和 Image 方塊中,滑鼠滾輪以 0.10 為步長改變數值,各方塊已對齊。",
+        "**Image vs screen:** 當影像小於幕布時,該方塊顯示還差多少,並附有重設按鈕。"
+      ],
+      "ja": [
+        "**Screen:** プロジェクター 1 台のとき、3D の図でプロジェクターをドラッグすると距離が変わり、クリックしてマウスホイールを回すとズームが変わります。スクリーンからはみ出した光は床まで届くようになりました。",
+        "**Throw:** Distance と Image のボックスでマウスホイールを回すと値が 0.10 ずつ変わり、ボックスの位置がそろいました。",
+        "**Image vs screen:** 画像がスクリーンより小さいとき、ボックスに不足分が表示され、リセットボタンも付きました。"
+      ],
+      "ko": [
+        "**Screen:** 프로젝터가 한 대일 때 3D 그림에서 프로젝터를 끌어 거리를 바꾸거나, 프로젝터를 클릭하고 마우스 휠을 돌려 줌을 바꿀 수 있습니다. 스크린을 넘는 빛이 이제 바닥까지 닿습니다.",
+        "**Throw:** Distance와 Image 상자에서 마우스 휠이 값을 0.10 단위로 바꾸며, 상자들이 정렬되었습니다.",
+        "**Image vs screen:** 이미지가 스크린보다 작으면 상자에 부족한 양이 표시되고, 재설정 버튼이 생겼습니다."
+      ],
+      "ar": [
+        "**Screen:** مع جهاز عرض واحد، اسحب جهاز العرض في الرسم 3D لتغيير المسافة، أو انقر عليه وأدر عجلة الفأرة لتغيير الزوم. الضوء الذي يتجاوز الشاشة يصل الآن إلى الأرض.",
+        "**Throw:** عجلة الفأرة في خانتي Distance و Image تغيّر القيمة بخطوات 0.10، وأصبحت الخانات على محاذاة واحدة.",
+        "**Image vs screen:** عندما تكون الصورة أصغر من الشاشة، تعرض الخانة مقدار النقص، وفيها زر إعادة ضبط."
+      ],
+      "th": [
+        "**Screen:** เมื่อใช้โปรเจกเตอร์เครื่องเดียว ลากโปรเจกเตอร์ในภาพ 3D เพื่อเปลี่ยนระยะ หรือคลิกที่โปรเจกเตอร์แล้วหมุนล้อเมาส์เพื่อเปลี่ยนซูม แสงที่เกินจอตอนนี้ตกถึงพื้น",
+        "**Throw:** ล้อเมาส์ในช่อง Distance และ Image เปลี่ยนค่าทีละ 0.10 และช่องต่าง ๆ จัดแนวตรงกันแล้ว",
+        "**Image vs screen:** เมื่อภาพเล็กกว่าจอ กล่องจะแสดงว่าขาดอีกเท่าไร และมีปุ่มรีเซ็ต"
+      ],
+      "hi": [
+        "**Screen:** एक प्रोजेक्टर के साथ, दूरी बदलने के लिए 3D ड्रॉइंग में प्रोजेक्टर को खींचें, या ज़ूम बदलने के लिए उस पर क्लिक करके माउस व्हील घुमाएँ। स्क्रीन से बाहर जाने वाली रोशनी अब फ़र्श तक पहुँचती है।",
+        "**Throw:** Distance और Image बॉक्स में माउस व्हील मान को 0.10 के चरणों में बदलता है, और बॉक्स एक सीध में हैं।",
+        "**Image vs screen:** जब इमेज स्क्रीन से छोटी होती है, तो बॉक्स दिखाता है कि कितना कम है, और इसमें रीसेट बटन है।"
+      ],
+      "vi": [
+        "**Screen:** với một máy chiếu, kéo máy chiếu trong hình vẽ 3D để đổi khoảng cách, hoặc nhấp vào nó và xoay con lăn chuột để đổi zoom. Ánh sáng vượt ra ngoài màn chiếu giờ rọi xuống sàn.",
+        "**Throw:** con lăn chuột trong các ô Distance và Image đổi giá trị theo bước 0.10, và các ô đã thẳng hàng.",
+        "**Image vs screen:** khi hình ảnh nhỏ hơn màn chiếu, ô này cho biết còn thiếu bao nhiêu, và có nút đặt lại."
+      ],
+      "bn": [
+        "**Screen:** একটি প্রজেক্টরে, দূরত্ব বদলাতে 3D আঁকায় প্রজেক্টরটি টেনে নিন, অথবা জুম বদলাতে সেটিতে ক্লিক করে মাউসের চাকা ঘোরান। পর্দা ছাড়িয়ে যাওয়া আলো এখন মেঝেতে পৌঁছায়।",
+        "**Throw:** Distance ও Image বক্সে মাউসের চাকা মানটি 0.10 ধাপে বদলায়, আর বক্সগুলো এক সারিতে সাজানো।",
+        "**Image vs screen:** ছবি পর্দার চেয়ে ছোট হলে বক্সটি দেখায় কতটা কম আছে, আর এতে একটি রিসেট বোতাম আছে।"
+      ],
+      "ms": [
+        "**Screen:** dengan satu projektor, seret projektor dalam lukisan 3D untuk menukar jarak, atau klik padanya dan putar roda tetikus untuk menukar zum. Cahaya yang melepasi skrin kini sampai ke lantai.",
+        "**Throw:** roda tetikus dalam kotak Distance dan Image menukar nilai dalam langkah 0.10, dan kotak-kotak itu sejajar.",
+        "**Image vs screen:** apabila imej lebih kecil daripada skrin, kotak menunjukkan berapa yang kurang, dan ia mempunyai butang set semula."
+      ],
+      "sv": [
+        "**Screen:** med en projektor drar du projektorn i 3D-ritningen för att ändra avståndet, eller klickar på den och rullar mushjulet för att ändra zoomen. Ljuset som går förbi duken når nu golvet.",
+        "**Throw:** mushjulet i rutorna Distance och Image ändrar värdet i steg om 0.10, och rutorna är justerade i linje.",
+        "**Image vs screen:** när bilden är mindre än duken visar rutan hur mycket som saknas, och den har en återställningsknapp."
+      ],
+      "ur": [
+        "**Screen:** ایک پروجیکٹر کے ساتھ، فاصلہ بدلنے کے لیے 3D ڈرائنگ میں پروجیکٹر کو گھسیٹیں، یا زوم بدلنے کے لیے اس پر کلک کر کے ماؤس کا پہیہ گھمائیں۔ اسکرین سے باہر جانے والی روشنی اب فرش تک پہنچتی ہے۔",
+        "**Throw:** Distance اور Image خانوں میں ماؤس کا پہیہ قدر کو 0.10 کے قدموں میں بدلتا ہے، اور خانے ایک سیدھ میں ہیں۔",
+        "**Image vs screen:** جب تصویر اسکرین سے چھوٹی ہو تو خانہ دکھاتا ہے کہ کتنی کمی ہے، اور اس میں ری سیٹ بٹن ہے۔"
+      ],
+      "sw": [
+        "**Screen:** kwa projekta moja, buruta projekta katika mchoro wa 3D ili kubadilisha umbali, au ibofye na uzungushe gurudumu la kipanya ili kubadilisha zoom. Mwanga unaopita skrini sasa unafika sakafuni.",
+        "**Throw:** gurudumu la kipanya katika visanduku vya Distance na Image hubadilisha thamani kwa hatua za 0.10, na visanduku vimepangwa sawa.",
+        "**Image vs screen:** picha ikiwa ndogo kuliko skrini, kisanduku huonyesha kiasi kinachokosekana, na kina kitufe cha kuweka upya."
+      ],
+      "gn": [
+        "**Screen:** peteĩ proyector ndive, embotyryry proyector ta'anga 3D-pe emoambue hag̃ua pe mombyrykue, térã eñemboja hese ha emboguata mouse rueda emoambue hag̃ua zoom. Tesape ohasáva pantalla-gui ko'ág̃a og̃uahẽ yvýpe.",
+        "**Throw:** mouse rueda umi káha Distance ha Image-pe omoambue pe valor 0.10 ha 0.10-pe, ha umi káha oĩ peteĩ líneape.",
+        "**Image vs screen:** ta'anga michĩvérõ pantalla-gui, pe káha ohechauka mboýpa ofalta, ha oreko peteĩ votõ reset rehegua."
+      ],
+      "he": [
+        "**Screen:** עם מקרן אחד, גררו את המקרן בשרטוט ה־3D כדי לשנות את המרחק, או לחצו עליו וסובבו את גלגל העכבר כדי לשנות את הזום. האור שחורג מהמסך מגיע עכשיו לרצפה.",
+        "**Throw:** גלגל העכבר בתיבות Distance ו־Image משנה את הערך בצעדים של 0.10, והתיבות מיושרות.",
+        "**Image vs screen:** כשהתמונה קטנה מהמסך, התיבה מציגה כמה חסר, ויש בה לחצן איפוס."
+      ],
+      "lv": [
+        "**Screen:** ar vienu projektoru velciet projektoru 3D zīmējumā, lai mainītu attālumu, vai noklikšķiniet uz tā un grieziet peles ritenīti, lai mainītu tālummaiņu. Gaisma, kas pārsniedz ekrānu, tagad sasniedz grīdu.",
+        "**Throw:** peles ritenītis lodziņos Distance un Image maina vērtību ar soli 0.10, un lodziņi ir izlīdzināti.",
+        "**Image vs screen:** kad attēls ir mazāks par ekrānu, lodziņš rāda, cik pietrūkst, un tajā ir atiestatīšanas poga."
+      ],
+      "fa": [
+        "**Screen:** با یک پروژکتور، برای تغییر فاصله پروژکتور را در نقشهٔ 3D بکشید، یا روی آن کلیک کنید و چرخ ماوس را بچرخانید تا زوم تغییر کند. نوری که از پرده بیرون می‌زند اکنون به کف می‌رسد.",
+        "**Throw:** چرخ ماوس در کادرهای Distance و Image مقدار را با گام‌های 0.10 تغییر می‌دهد و کادرها هم‌تراز شده‌اند.",
+        "**Image vs screen:** وقتی تصویر کوچک‌تر از پرده است، کادر نشان می‌دهد چقدر کم است، و یک دکمهٔ بازنشانی دارد."
+      ],
+      "pl": [
+        "**Screen:** przy jednym projektorze przeciągnij projektor na rysunku 3D, aby zmienić odległość, albo kliknij go i obróć kółkiem myszy, aby zmienić zoom. Światło wychodzące poza ekran sięga teraz podłogi.",
+        "**Throw:** kółko myszy w polach Distance i Image zmienia wartość w krokach co 0.10, a pola są wyrównane.",
+        "**Image vs screen:** gdy obraz jest mniejszy niż ekran, pole pokazuje, ile brakuje, i ma przycisk resetowania."
+      ],
+      "uk": [
+        "**Screen:** з одним проєктором перетягніть проєктор на 3D-малюнку, щоб змінити відстань, або клацніть його й покрутіть коліщатко миші, щоб змінити зум. Світло, що виходить за екран, тепер сягає підлоги.",
+        "**Throw:** коліщатко миші в полях Distance та Image змінює значення з кроком 0.10, а поля вирівняно.",
+        "**Image vs screen:** коли зображення менше за екран, блок показує, скільки бракує, і має кнопку скидання."
+      ],
+      "ca": [
+        "**Screen:** amb un projector, arrossega el projector al dibuix 3D per canviar la distància, o fes-hi clic i gira la roda del ratolí per canviar el zoom. La llum que sobrepassa la pantalla ara arriba a terra.",
+        "**Throw:** la roda del ratolí a les caselles Distance i Image canvia el valor en passos de 0.10, i les caselles estan alineades.",
+        "**Image vs screen:** quan la imatge és més petita que la pantalla, la casella mostra quant falta, i té un botó de reinici."
+      ],
+      "cs": [
+        "**Screen:** s jedním projektorem přetáhněte projektor ve 3D kresbě a změňte vzdálenost, nebo na něj klikněte a otáčejte kolečkem myši pro změnu zoomu. Světlo, které přesahuje plátno, nyní dopadá na podlahu.",
+        "**Throw:** kolečko myši v polích Distance a Image mění hodnotu po krocích 0.10 a pole jsou zarovnaná.",
+        "**Image vs screen:** když je obraz menší než plátno, pole ukazuje, kolik chybí, a má tlačítko pro reset."
+      ],
+      "fi": [
+        "**Screen:** yhdellä projektorilla vedä projektoria 3D-piirroksessa muuttaaksesi etäisyyttä, tai napsauta sitä ja pyöritä hiiren rullaa muuttaaksesi zoomia. Kankaan yli menevä valo ulottuu nyt lattiaan.",
+        "**Throw:** hiiren rulla Distance- ja Image-kentissä muuttaa arvoa 0.10:n askelin, ja kentät on tasattu.",
+        "**Image vs screen:** kun kuva on kangasta pienempi, ruutu näyttää, kuinka paljon puuttuu, ja siinä on nollauspainike."
+      ],
+      "el": [
+        "**Screen:** με έναν προβολέα, σύρετε τον προβολέα στο σχέδιο 3D για να αλλάξετε την απόσταση, ή κάντε κλικ επάνω του και γυρίστε τη ροδέλα του ποντικιού για να αλλάξετε το ζουμ. Το φως που ξεπερνά την οθόνη φτάνει τώρα στο δάπεδο.",
+        "**Throw:** η ροδέλα του ποντικιού στα πεδία Distance και Image αλλάζει την τιμή με βήματα 0.10, και τα πεδία είναι ευθυγραμμισμένα.",
+        "**Image vs screen:** όταν η εικόνα είναι μικρότερη από την οθόνη, το πλαίσιο δείχνει πόσο λείπει, και έχει κουμπί επαναφοράς."
+      ],
+      "ha": [
+        "**Screen:** da na'urar majigi ɗaya, ja na'urar a cikin zanen 3D don canza nisa, ko danna ta ka juya ƙafar linzamin kwamfuta don canza zoom. Hasken da ya wuce allo yanzu yana kaiwa ƙasa.",
+        "**Throw:** ƙafar linzamin kwamfuta a cikin akwatunan Distance da Image tana canza ƙimar da matakan 0.10, kuma an jera akwatunan daidai.",
+        "**Image vs screen:** idan hoton ya fi allo ƙanƙanta, akwatin yana nuna abin da ya rage, kuma yana da maɓallin sake saitawa."
+      ],
+      "ro": [
+        "**Screen:** cu un singur proiector, trageți proiectorul în desenul 3D pentru a schimba distanța, sau faceți clic pe el și rotiți rotița mouse-ului pentru a schimba zoomul. Lumina care depășește ecranul ajunge acum pe podea.",
+        "**Throw:** rotița mouse-ului în casetele Distance și Image schimbă valoarea în pași de 0.10, iar casetele sunt aliniate.",
+        "**Image vs screen:** când imaginea este mai mică decât ecranul, caseta arată cât lipsește și are un buton de resetare."
+      ],
+      "yo": [
+        "**Screen:** pẹ̀lú pirojẹ́kítọ̀ kan, fa pirojẹ́kítọ̀ náà nínú àwòrán 3D láti yí ìjìnnà padà, tàbí tẹ̀ ẹ́ kí o sì yí kẹ̀kẹ́ asin láti yí zoom padà. Ìmọ́lẹ̀ tí ó kọjá ìbòjú ń dé ilẹ̀ báyìí.",
+        "**Throw:** kẹ̀kẹ́ asin nínú àwọn àpótí Distance àti Image ń yí iye padà ní ìgbésẹ̀ 0.10, a sì ti to àwọn àpótí náà.",
+        "**Image vs screen:** nígbà tí àwòrán bá kéré ju ìbòjú lọ, àpótí náà ń fi iye tí ó kù hàn, ó sì ní bọ́tìnì àtúntò."
+      ],
+      "zu": [
+        "**Screen:** ngeprojektha eyodwa, hudula iprojektha emdwebeni we-3D ukuze ushintshe ibanga, noma uyichofoze bese uphendula isondo legundane ukuze ushintshe i-zoom. Ukukhanya okudlula isikrini manje kufika phansi.",
+        "**Throw:** isondo legundane emabhokisini e-Distance ne-Image lishintsha inani ngezinyathelo zika-0.10, futhi amabhokisi aqondanisiwe.",
+        "**Image vs screen:** uma isithombe sisincane kunesikrini, ibhokisi libonisa ukuthi kusele kangakanani, futhi linenkinobho yokusetha kabusha."
+      ],
+      "fil": [
+        "**Screen:** kapag isang projector, i-drag ang projector sa 3D drawing para baguhin ang distansya, o i-click ito at iikot ang gulong ng mouse para baguhin ang zoom. Ang liwanag na lumalampas sa screen ay umaabot na ngayon sa sahig.",
+        "**Throw:** binabago ng gulong ng mouse sa mga kahong Distance at Image ang halaga nang tig-0.10, at nakahanay na ang mga kahon.",
+        "**Image vs screen:** kapag mas maliit ang larawan kaysa screen, ipinapakita ng kahon kung gaano ang kulang, at may reset button ito."
+      ],
+      "ta": [
+        "**Screen:** ஒரு புரொஜெக்டருடன், தூரத்தை மாற்ற 3D வரைபடத்தில் புரொஜெக்டரை இழுக்கவும், அல்லது ஜூமை மாற்ற அதைக் கிளிக் செய்து மவுஸ் சக்கரத்தைச் சுழற்றவும். திரையைத் தாண்டும் ஒளி இப்போது தரையை அடைகிறது.",
+        "**Throw:** Distance மற்றும் Image பெட்டிகளில் மவுஸ் சக்கரம் மதிப்பை 0.10 படிகளில் மாற்றுகிறது, பெட்டிகள் ஒரே வரிசையில் உள்ளன.",
+        "**Image vs screen:** படம் திரையை விட சிறியதாக இருக்கும்போது, எவ்வளவு குறைவு என்பதைப் பெட்டி காட்டுகிறது, மீட்டமை பொத்தானும் உள்ளது."
+      ],
+      "te": [
+        "**Screen:** ఒక ప్రొజెక్టర్‌తో, దూరాన్ని మార్చడానికి 3D చిత్రంలో ప్రొజెక్టర్‌ను లాగండి, లేదా జూమ్ మార్చడానికి దానిపై క్లిక్ చేసి మౌస్ చక్రాన్ని తిప్పండి. తెరను దాటే కాంతి ఇప్పుడు నేలను చేరుతుంది.",
+        "**Throw:** Distance మరియు Image పెట్టెల్లో మౌస్ చక్రం విలువను 0.10 అడుగుల్లో మారుస్తుంది, పెట్టెలు ఒకే వరుసలో ఉన్నాయి.",
+        "**Image vs screen:** చిత్రం తెర కంటే చిన్నదైనప్పుడు, ఎంత తక్కువ ఉందో పెట్టె చూపిస్తుంది, రీసెట్ బటన్ కూడా ఉంది."
+      ],
+      "mr": [
+        "**Screen:** एका प्रोजेक्टरसह, अंतर बदलण्यासाठी 3D चित्रात प्रोजेक्टर ओढा, किंवा झूम बदलण्यासाठी त्यावर क्लिक करून माउसचे चाक फिरवा. पडद्याबाहेर जाणारा प्रकाश आता जमिनीपर्यंत पोहोचतो.",
+        "**Throw:** Distance आणि Image चौकटींमध्ये माउसचे चाक मूल्य 0.10 च्या टप्प्यांनी बदलते, आणि चौकटी एका ओळीत आहेत.",
+        "**Image vs screen:** प्रतिमा पडद्यापेक्षा लहान असते तेव्हा चौकट किती कमी आहे ते दाखवते, आणि त्यात रीसेट बटण आहे."
+      ],
+      "da": [
+        "**Screen:** med én projektor trækker du projektoren i 3D-tegningen for at ændre afstanden, eller klikker på den og drejer musehjulet for at ændre zoomen. Lyset, der går ud over lærredet, når nu gulvet.",
+        "**Throw:** musehjulet i felterne Distance og Image ændrer værdien i trin på 0.10, og felterne er justeret på linje.",
+        "**Image vs screen:** når billedet er mindre end lærredet, viser feltet, hvor meget der mangler, og det har en nulstillingsknap."
+      ],
+      "nb": [
+        "**Screen:** med én projektor drar du projektoren i 3D-tegningen for å endre avstanden, eller klikker på den og ruller musehjulet for å endre zoomen. Lyset som går utenfor lerretet, når nå gulvet.",
+        "**Throw:** musehjulet i feltene Distance og Image endrer verdien i trinn på 0.10, og feltene er justert på linje.",
+        "**Image vs screen:** når bildet er mindre enn lerretet, viser feltet hvor mye som mangler, og det har en tilbakestillingsknapp."
+      ],
+      "lt": [
+        "**Screen:** su vienu projektoriumi vilkite projektorių 3D brėžinyje, kad pakeistumėte atstumą, arba spustelėkite jį ir sukite pelės ratuką, kad pakeistumėte mastelį. Už ekrano išeinanti šviesa dabar pasiekia grindis.",
+        "**Throw:** pelės ratukas laukuose Distance ir Image keičia reikšmę 0.10 žingsniais, o laukai sulygiuoti.",
+        "**Image vs screen:** kai vaizdas mažesnis už ekraną, langelis rodo, kiek trūksta, ir turi atkūrimo mygtuką."
+      ],
+      "et": [
+        "**Screen:** ühe projektoriga lohistage projektorit 3D-joonisel, et muuta kaugust, või klõpsake sellel ja kerige hiireratast, et muuta suumi. Ekraanist üle ulatuv valgus jõuab nüüd põrandale.",
+        "**Throw:** hiireratas väljadel Distance ja Image muudab väärtust 0.10 sammuga ning väljad on joondatud.",
+        "**Image vs screen:** kui pilt on ekraanist väiksem, näitab kast, kui palju puudu on, ja sellel on lähtestamisnupp."
+      ],
+      "sk": [
+        "**Screen:** s jedným projektorom potiahnite projektor v 3D kresbe a zmeňte vzdialenosť, alebo naň kliknite a otáčajte kolieskom myši na zmenu zoomu. Svetlo, ktoré presahuje plátno, teraz dopadá na podlahu.",
+        "**Throw:** koliesko myši v poliach Distance a Image mení hodnotu po krokoch 0.10 a polia sú zarovnané.",
+        "**Image vs screen:** keď je obraz menší než plátno, pole ukazuje, koľko chýba, a má tlačidlo na reset."
+      ],
+      "bg": [
+        "**Screen:** с един проектор плъзнете проектора в 3D чертежа, за да промените разстоянието, или щракнете върху него и завъртете колелцето на мишката, за да промените зума. Светлината, която излиза извън екрана, вече стига до пода.",
+        "**Throw:** колелцето на мишката в полетата Distance и Image променя стойността на стъпки от 0.10, а полетата са подравнени.",
+        "**Image vs screen:** когато изображението е по-малко от екрана, полето показва колко не достига и има бутон за нулиране."
+      ],
+      "sr": [
+        "**Screen:** са једним пројектором превуците пројектор на 3D цртежу да промените растојање, или кликните на њега и окрећите точкић миша да промените зум. Светло које прелази платно сада стиже до пода.",
+        "**Throw:** точкић миша у пољима Distance и Image мења вредност у корацима од 0.10, а поља су поравната.",
+        "**Image vs screen:** када је слика мања од платна, поље показује колико недостаје и има дугме за ресетовање."
+      ],
+      "hr": [
+        "**Screen:** s jednim projektorom povucite projektor na 3D crtežu da promijenite udaljenost, ili kliknite na njega i okrećite kotačić miša da promijenite zum. Svjetlo koje prelazi platno sada dopire do poda.",
+        "**Throw:** kotačić miša u poljima Distance i Image mijenja vrijednost u koracima od 0.10, a polja su poravnata.",
+        "**Image vs screen:** kada je slika manja od platna, polje pokazuje koliko nedostaje i ima gumb za resetiranje."
+      ],
+      "gu": [
+        "**Screen:** એક પ્રોજેક્ટર સાથે, અંતર બદલવા 3D ચિત્રમાં પ્રોજેક્ટરને ખેંચો, અથવા ઝૂમ બદલવા તેના પર ક્લિક કરીને માઉસનું ચક્ર ફેરવો. પડદાની બહાર જતો પ્રકાશ હવે ભોંય સુધી પહોંચે છે.",
+        "**Throw:** Distance અને Image ખાનાંમાં માઉસનું ચક્ર મૂલ્યને 0.10 નાં પગલાંમાં બદલે છે, અને ખાનાં એક હારમાં છે.",
+        "**Image vs screen:** જ્યારે છબી પડદા કરતાં નાની હોય, ત્યારે ખાનું બતાવે છે કે કેટલું ઓછું છે, અને તેમાં રીસેટ બટન છે."
+      ],
+      "pa": [
+        "**Screen:** ਇੱਕ ਪ੍ਰੋਜੈਕਟਰ ਨਾਲ, ਦੂਰੀ ਬਦਲਣ ਲਈ 3D ਡਰਾਇੰਗ ਵਿੱਚ ਪ੍ਰੋਜੈਕਟਰ ਨੂੰ ਖਿੱਚੋ, ਜਾਂ ਜ਼ੂਮ ਬਦਲਣ ਲਈ ਉਸ 'ਤੇ ਕਲਿੱਕ ਕਰਕੇ ਮਾਊਸ ਦਾ ਪਹੀਆ ਘੁਮਾਓ। ਸਕ੍ਰੀਨ ਤੋਂ ਬਾਹਰ ਜਾਣ ਵਾਲੀ ਰੌਸ਼ਨੀ ਹੁਣ ਫ਼ਰਸ਼ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।",
+        "**Throw:** Distance ਅਤੇ Image ਖਾਨਿਆਂ ਵਿੱਚ ਮਾਊਸ ਦਾ ਪਹੀਆ ਮੁੱਲ ਨੂੰ 0.10 ਦੇ ਕਦਮਾਂ ਵਿੱਚ ਬਦਲਦਾ ਹੈ, ਅਤੇ ਖਾਨੇ ਇੱਕ ਸੇਧ ਵਿੱਚ ਹਨ।",
+        "**Image vs screen:** ਜਦੋਂ ਤਸਵੀਰ ਸਕ੍ਰੀਨ ਤੋਂ ਛੋਟੀ ਹੁੰਦੀ ਹੈ, ਖਾਨਾ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਕਿੰਨੀ ਘੱਟ ਹੈ, ਅਤੇ ਇਸ ਵਿੱਚ ਰੀਸੈੱਟ ਬਟਨ ਹੈ।"
+      ],
+      "kn": [
+        "**Screen:** ಒಂದು ಪ್ರೊಜೆಕ್ಟರ್‌ನೊಂದಿಗೆ, ದೂರವನ್ನು ಬದಲಿಸಲು 3D ಚಿತ್ರದಲ್ಲಿ ಪ್ರೊಜೆಕ್ಟರ್ ಅನ್ನು ಎಳೆಯಿರಿ, ಅಥವಾ ಜೂಮ್ ಬದಲಿಸಲು ಅದರ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ಮೌಸ್ ಚಕ್ರವನ್ನು ತಿರುಗಿಸಿ. ಪರದೆಯನ್ನು ದಾಟುವ ಬೆಳಕು ಈಗ ನೆಲವನ್ನು ತಲುಪುತ್ತದೆ.",
+        "**Throw:** Distance ಮತ್ತು Image ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ಮೌಸ್ ಚಕ್ರವು ಮೌಲ್ಯವನ್ನು 0.10 ಹಂತಗಳಲ್ಲಿ ಬದಲಿಸುತ್ತದೆ, ಮತ್ತು ಪೆಟ್ಟಿಗೆಗಳು ಒಂದೇ ಸಾಲಿನಲ್ಲಿವೆ.",
+        "**Image vs screen:** ಚಿತ್ರವು ಪರದೆಗಿಂತ ಚಿಕ್ಕದಾಗಿದ್ದಾಗ, ಎಷ್ಟು ಕಡಿಮೆ ಇದೆ ಎಂದು ಪೆಟ್ಟಿಗೆ ತೋರಿಸುತ್ತದೆ, ಮತ್ತು ಅದರಲ್ಲಿ ರೀಸೆಟ್ ಬಟನ್ ಇದೆ."
+      ],
+      "ne": [
+        "**Screen:** एउटा प्रोजेक्टरसँग, दूरी बदल्न 3D चित्रमा प्रोजेक्टरलाई तान्नुहोस्, वा जुम बदल्न त्यसमा क्लिक गरेर माउसको पाङ्ग्रा घुमाउनुहोस्। पर्दाबाहिर जाने प्रकाश अब भुइँसम्म पुग्छ।",
+        "**Throw:** Distance र Image बाकसमा माउसको पाङ्ग्राले मानलाई 0.10 को चरणमा बदल्छ, र बाकसहरू एउटै लहरमा छन्।",
+        "**Image vs screen:** छवि पर्दाभन्दा सानो हुँदा बाकसले कति कम छ भनेर देखाउँछ, र यसमा रिसेट बटन छ।"
+      ],
+      "km": [
+        "**Screen:** ជាមួយម៉ាស៊ីនបញ្ចាំងមួយ សូមអូសម៉ាស៊ីនបញ្ចាំងក្នុងគំនូរ 3D ដើម្បីប្ដូរចម្ងាយ ឬចុចលើវាហើយបង្វិលកង់កណ្ដុរដើម្បីប្ដូរ zoom។ ពន្លឺដែលហួសអេក្រង់ឥឡូវទៅដល់កម្រាលឥដ្ឋ។",
+        "**Throw:** កង់កណ្ដុរក្នុងប្រអប់ Distance និង Image ប្ដូរតម្លៃម្ដង 0.10 ហើយប្រអប់ទាំងនោះត្រូវបានតម្រឹមជួរ។",
+        "**Image vs screen:** ពេលរូបភាពតូចជាងអេក្រង់ ប្រអប់បង្ហាញថាខ្វះប៉ុន្មាន ហើយមានប៊ូតុងកំណត់ឡើងវិញ។"
+      ],
+      "kk": [
+        "**Screen:** бір проекторда қашықтықты өзгерту үшін 3D сызбада проекторды сүйреңіз, немесе зумды өзгерту үшін оны басып, тінтуір дөңгелегін айналдырыңыз. Экраннан асқан жарық енді еденге жетеді.",
+        "**Throw:** Distance және Image өрістерінде тінтуір дөңгелегі мәнді 0.10 қадаммен өзгертеді, ал өрістер тураланған.",
+        "**Image vs screen:** кескін экраннан кіші болғанда, өріс қанша жетпейтінін көрсетеді және онда қалпына келтіру түймесі бар."
+      ],
+      "uz": [
+        "**Screen:** bitta proyektor bilan masofani o‘zgartirish uchun 3D chizmada proyektorni suring, yoki zumni o‘zgartirish uchun uni bosib, sichqoncha g‘ildiragini aylantiring. Ekrandan chiqqan yorug‘lik endi polga yetadi.",
+        "**Throw:** Distance va Image maydonlarida sichqoncha g‘ildiragi qiymatni 0.10 qadam bilan o‘zgartiradi, maydonlar esa tekislangan.",
+        "**Image vs screen:** tasvir ekrandan kichik bo‘lganda, maydon qancha yetishmasligini ko‘rsatadi va unda tiklash tugmasi bor."
+      ],
+      "am": [
+        "**Screen:** በአንድ ፕሮጀክተር፣ ርቀቱን ለመቀየር በ3D ስዕሉ ላይ ፕሮጀክተሩን ይጎትቱ፣ ወይም ዙሙን ለመቀየር ጠቅ አድርገው የመዳፊቱን ጎማ ያሽከርክሩ። ከስክሪኑ የሚያልፈው ብርሃን አሁን ወለሉ ላይ ይደርሳል።",
+        "**Throw:** በDistance እና Image ሳጥኖች ውስጥ የመዳፊቱ ጎማ እሴቱን በ0.10 ደረጃ ይቀይራል፣ ሳጥኖቹም ተሰልፈዋል።",
+        "**Image vs screen:** ምስሉ ከስክሪኑ ሲያንስ ሳጥኑ ምን ያህል እንደጎደለ ያሳያል፣ የዳግም ማስጀመሪያ አዝራርም አለው።"
+      ],
+      "sl": [
+        "**Screen:** z enim projektorjem povlecite projektor v 3D risbi, da spremenite razdaljo, ali kliknite nanj in zavrtite kolesce miške, da spremenite zum. Svetloba, ki sega čez platno, zdaj doseže tla.",
+        "**Throw:** kolesce miške v poljih Distance in Image spreminja vrednost v korakih po 0.10, polja pa so poravnana.",
+        "**Image vs screen:** ko je slika manjša od platna, polje pokaže, koliko manjka, in ima gumb za ponastavitev."
+      ],
+      "kab": [
+        "**Screen:** s yiwen n uprojektur, zuɣer aprojektur deg wunuɣ 3D akken ad tbeddleḍ ameccaq, neɣ sit fell-as u zzi tarudect n umumed akken ad tbeddleḍ zoom. Tafat i iɛeddan agdil tura tettaweḍ ɣer wakal.",
+        "**Throw:** tarudect n umumed deg tebwaḍin Distance d Image tettbeddil azal s yisurifen n 0.10, yerna tibwaḍin ttwarewsent.",
+        "**Image vs screen:** mi ara tili tugna meẓẓiyet ɣef ugdil, tabwaṭ tesskan acḥal i ixuṣṣen, yerna tesɛa taqeffalt n reset."
+      ]
+    },
     "3.1.3": {
       "en": [
         "**R-A Grid:** the program is called R-A Grid again. The start screen now has two large cards, LED in red and Projection in blue, and the Update arrows are green again.",
@@ -786,428 +1088,6 @@
         "**Properties:** yiwet n tenkult Step i Width d Height, ɣer uyeffus n yizirigen i sin.",
         "**Shortcuts:** afeggag n ufella n Projection yesɛa tura umuɣ Shortcuts, gar Settings d Help, am deg LED.",
         "**Projection:** asenfar yettmekti iccer yeldin (Screen neɣ Grid) u ad yeldi daɣen fell-as, asebter Screen yesɛa iran n Grid, s wadeg ugar i Throw."
-      ]
-    },
-    "3.0.0": {
-      "en": [
-        "**Projection:** new section with the Screen page: screen size, number of projectors, overlap and blends, the Panasonic PT-RZ970 lenses with the throw distance, brightness and power consumption, and Export to PNG, JPEG, PSD or PDF.",
-        "**Grid and extended screen:** the Grid is now in the Projection, and the extended screen has the new Screen view, with the projection and its blends live.",
-        "**Home screen:** R-A opens on a home screen with the LED, Projection and Tools sections (Signal is in Tools). New versions show up next to the Update button, and before updating R-A saves your project and reopens it where you were.",
-        "**Connection:** after each cable the next RJ45 port is already selected, with the same tool and preset, so you can keep drawing; you can change anything at any time.",
-        "**3D Stage:** the tape measure snaps to any point of the edges and to the corners, the right-click box has Reset all and works on several selected screens, and a new stage comes with the size of the screens, centered on them."
-      ],
-      "pt": [
-        "**Projection:** seção nova com a página Screen: tamanho da tela, número de projetores, overlap e blends, as lentes do Panasonic PT-RZ970 com a distância de projeção, o brilho e o consumo elétrico, e o Export em PNG, JPEG, PSD ou PDF.",
-        "**Grid e tela estendida:** a Grid agora fica na Projection, e a tela estendida ganhou a visão Screen, com a projeção e os blends ao vivo.",
-        "**Tela inicial:** o R-A abre numa tela inicial com as seções LED, Projection e Tools (a Signal fica no Tools). As versões novas aparecem ao lado do botão Update e, antes de atualizar, o R-A salva o seu projeto e depois o reabre onde você estava.",
-        "**Connection:** depois de cada cabo, a próxima porta RJ45 já fica escolhida, com a mesma ferramenta e o mesmo preset, para você seguir desenhando; dá para mudar tudo a qualquer hora.",
-        "**3D Stage:** a fita métrica gruda em qualquer ponto das bordas e nas quinas, a caixa do botão direito tem o Reset all e vale para várias telas selecionadas, e o palco novo vem do tamanho das telas, no meio delas."
-      ],
-      "es": [
-        "**Projection:** nueva sección con la página Screen: tamaño de la pantalla, número de proyectores, overlap y blends, las lentes del Panasonic PT-RZ970 con la distancia de proyección, el brillo y el consumo eléctrico, y Export en PNG, JPEG, PSD o PDF.",
-        "**Grid y pantalla extendida:** la Grid ahora está en la Projection, y la pantalla extendida tiene la nueva vista Screen, con la proyección y sus blends en vivo.",
-        "**Pantalla de inicio:** R-A se abre en una pantalla de inicio con las secciones LED, Projection y Tools (Signal está en Tools). Las versiones nuevas aparecen junto al botón Update y, antes de actualizar, R-A guarda su proyecto y luego lo vuelve a abrir donde usted estaba.",
-        "**Connection:** después de cada cable, el siguiente puerto RJ45 ya queda elegido, con la misma herramienta y el mismo preset, para seguir dibujando; puede cambiarlo todo en cualquier momento.",
-        "**3D Stage:** la cinta métrica se ajusta a cualquier punto de los bordes y a las esquinas, el cuadro del clic derecho tiene Reset all y sirve para varias pantallas seleccionadas, y el escenario nuevo viene del tamaño de las pantallas, centrado en ellas."
-      ],
-      "fr": [
-        "**Projection :** nouvelle section avec la page Screen : taille de l'écran, nombre de projecteurs, overlap et blends, les objectifs du Panasonic PT-RZ970 avec la distance de projection, la luminosité et la consommation électrique, et Export en PNG, JPEG, PSD ou PDF.",
-        "**Grid et écran étendu :** la Grid est maintenant dans la Projection, et l'écran étendu a la nouvelle vue Screen, avec la projection et ses blends en direct.",
-        "**Écran d'accueil :** R-A s'ouvre sur un écran d'accueil avec les sections LED, Projection et Tools (Signal est dans Tools). Les nouvelles versions apparaissent à côté du bouton Update et, avant la mise à jour, R-A enregistre votre projet puis le rouvre là où vous étiez.",
-        "**Connection :** après chaque câble, le port RJ45 suivant est déjà choisi, avec le même outil et le même preset, pour continuer à dessiner ; vous pouvez tout changer à tout moment.",
-        "**3D Stage :** le mètre ruban s'accroche à n'importe quel point des bords et aux coins, la boîte du clic droit a Reset all et vaut pour plusieurs écrans sélectionnés, et la nouvelle scène arrive à la taille des écrans, centrée sur eux."
-      ],
-      "de": [
-        "**Projection:** neuer Bereich mit der Seite Screen: Leinwandgröße, Anzahl der Projektoren, Overlap und Blends, die Objektive des Panasonic PT-RZ970 mit dem Projektionsabstand, die Helligkeit und der Stromverbrauch, dazu Export als PNG, JPEG, PSD oder PDF.",
-        "**Grid und erweiterter Bildschirm:** die Grid ist jetzt in der Projection, und der erweiterte Bildschirm hat die neue Ansicht Screen, mit der Projektion und ihren Blends live.",
-        "**Startbildschirm:** R-A öffnet mit einem Startbildschirm mit den Bereichen LED, Projection und Tools (Signal ist in Tools). Neue Versionen erscheinen neben der Schaltfläche Update; vor dem Aktualisieren speichert R-A Ihr Projekt und öffnet es danach wieder dort, wo Sie waren.",
-        "**Connection:** nach jedem Kabel ist der nächste RJ45-Port schon ausgewählt, mit demselben Werkzeug und demselben Preset, damit Sie weiterzeichnen können; Sie können jederzeit alles ändern.",
-        "**3D Stage:** das Maßband rastet an jedem Punkt der Kanten und an den Ecken ein, das Rechtsklick-Feld hat Reset all und gilt für mehrere ausgewählte Bildschirme, und eine neue Bühne kommt in der Größe der Bildschirme, mittig zu ihnen ausgerichtet."
-      ],
-      "it": [
-        "**Projection:** nuova sezione con la pagina Screen: dimensioni dello schermo, numero di proiettori, overlap e blend, le ottiche del Panasonic PT-RZ970 con la distanza di proiezione, la luminosità e il consumo elettrico, ed Export in PNG, JPEG, PSD o PDF.",
-        "**Grid e schermo esteso:** la Grid ora è nella Projection, e lo schermo esteso ha la nuova vista Screen, con la proiezione e i suoi blend dal vivo.",
-        "**Schermata iniziale:** R-A si apre su una schermata iniziale con le sezioni LED, Projection e Tools (Signal è in Tools). Le nuove versioni compaiono accanto al pulsante Update e, prima di aggiornare, R-A salva il tuo progetto e poi lo riapre dove eri.",
-        "**Connection:** dopo ogni cavo la porta RJ45 successiva è già scelta, con lo stesso strumento e lo stesso preset, per continuare a disegnare; puoi cambiare tutto in qualsiasi momento.",
-        "**3D Stage:** il metro si aggancia a qualsiasi punto dei bordi e agli angoli, il riquadro del clic destro ha Reset all e vale per più schermi selezionati, e il nuovo palco arriva della misura degli schermi, centrato su di essi."
-      ],
-      "nl": [
-        "**Projection:** nieuwe sectie met de pagina Screen: schermgrootte, aantal projectoren, overlap en blends, de lenzen van de Panasonic PT-RZ970 met de projectieafstand, de helderheid en het stroomverbruik, en Export naar PNG, JPEG, PSD of PDF.",
-        "**Grid en uitgebreid scherm:** de Grid staat nu in de Projection, en het uitgebreide scherm heeft de nieuwe weergave Screen, met de projectie en de blends live.",
-        "**Startscherm:** R-A opent op een startscherm met de secties LED, Projection en Tools (Signal staat in Tools). Nieuwe versies verschijnen naast de knop Update en vóór het bijwerken slaat R-A uw project op en opent het daarna weer waar u was.",
-        "**Connection:** na elke kabel is de volgende RJ45-poort al gekozen, met hetzelfde gereedschap en dezelfde preset, zodat u verder kunt tekenen; u kunt alles op elk moment wijzigen.",
-        "**3D Stage:** het meetlint klikt vast op elk punt van de randen en op de hoeken, het rechtsklikvak heeft Reset all en werkt voor meerdere geselecteerde schermen, en een nieuw podium krijgt de grootte van de schermen, in het midden ervan."
-      ],
-      "ru": [
-        "**Projection:** новый раздел со страницей Screen: размер экрана, количество проекторов, overlap и blends, объективы Panasonic PT-RZ970 с проекционным расстоянием, яркость и энергопотребление, а также Export в PNG, JPEG, PSD или PDF.",
-        "**Grid и расширенный экран:** Grid теперь находится в Projection, а у расширенного экрана есть новый вид Screen с проекцией и её blends в реальном времени.",
-        "**Начальный экран:** R-A открывается на начальном экране с разделами LED, Projection и Tools (Signal находится в Tools). Новые версии появляются рядом с кнопкой Update; перед обновлением R-A сохраняет ваш проект, а затем открывает его там, где вы были.",
-        "**Connection:** после каждого кабеля следующий порт RJ45 уже выбран, с тем же инструментом и тем же preset, чтобы продолжать рисовать; всё можно изменить в любой момент.",
-        "**3D Stage:** рулетка прилипает к любой точке краёв и к углам, окно правого клика содержит Reset all и работает для нескольких выбранных экранов, а новая сцена создаётся по размеру экранов, по центру относительно них."
-      ],
-      "tr": [
-        "**Projection:** Screen sayfasıyla yeni bölüm: ekran boyutu, projektör sayısı, overlap ve blend'ler, projeksiyon mesafesiyle birlikte Panasonic PT-RZ970 lensleri, parlaklık ve güç tüketimi, ayrıca PNG, JPEG, PSD veya PDF olarak Export.",
-        "**Grid ve genişletilmiş ekran:** Grid artık Projection'da ve genişletilmiş ekranda, projeksiyonu ve blend'lerini canlı gösteren yeni Screen görünümü var.",
-        "**Başlangıç ekranı:** R-A, LED, Projection ve Tools bölümlerinin bulunduğu bir başlangıç ekranında açılır (Signal, Tools'ta). Yeni sürümler Update düğmesinin yanında görünür; güncellemeden önce R-A projenizi kaydeder ve ardından kaldığınız yerde yeniden açar.",
-        "**Connection:** her kablodan sonra sıradaki RJ45 portu aynı araç ve aynı preset ile zaten seçilidir, böylece çizmeye devam edebilirsiniz; her şeyi istediğiniz zaman değiştirebilirsiniz.",
-        "**3D Stage:** şerit metre kenarların herhangi bir noktasına ve köşelere yapışır, sağ tık kutusunda Reset all vardır ve birden fazla seçili ekranda çalışır; yeni sahne ekranların boyutunda ve onların ortasında gelir."
-      ],
-      "id": [
-        "**Projection:** bagian baru dengan halaman Screen: ukuran layar, jumlah proyektor, overlap dan blend, lensa Panasonic PT-RZ970 dengan jarak proyeksi, kecerahan dan konsumsi daya, serta Export ke PNG, JPEG, PSD atau PDF.",
-        "**Grid dan layar perluasan:** Grid kini ada di Projection, dan layar perluasan punya tampilan Screen baru, dengan proyeksi dan blend-nya secara langsung.",
-        "**Layar awal:** R-A terbuka di layar awal dengan bagian LED, Projection dan Tools (Signal ada di Tools). Versi baru muncul di samping tombol Update; sebelum memperbarui, R-A menyimpan proyek Anda lalu membukanya kembali di tempat Anda tadi.",
-        "**Connection:** setelah setiap kabel, port RJ45 berikutnya sudah terpilih, dengan alat dan preset yang sama, agar Anda bisa terus menggambar; Anda dapat mengubah apa pun kapan saja.",
-        "**3D Stage:** pita ukur menempel ke titik mana pun di tepi dan ke sudut, kotak klik kanan punya Reset all dan berlaku untuk beberapa layar terpilih, dan panggung baru dibuat seukuran layar, di tengahnya."
-      ],
-      "hu": [
-        "**Projection:** új szakasz a Screen oldallal: vászonméret, a projektorok száma, overlap és blendek, a Panasonic PT-RZ970 objektívjei a vetítési távolsággal, a fényerő és az áramfogyasztás, valamint Export PNG, JPEG, PSD vagy PDF formátumba.",
-        "**Grid és kiterjesztett képernyő:** a Grid mostantól a Projectionben van, a kiterjesztett képernyőn pedig ott az új Screen nézet, élőben a vetítéssel és a blendekkel.",
-        "**Kezdőképernyő:** az R-A egy kezdőképernyőn nyílik meg a LED, Projection és Tools szakaszokkal (a Signal a Toolsban van). Az új verziók az Update gomb mellett jelennek meg; frissítés előtt az R-A menti a projektjét, majd ott nyitja meg újra, ahol abbahagyta.",
-        "**Connection:** minden kábel után a következő RJ45 port már ki van választva, ugyanazzal az eszközzel és presettel, így folytathatja a rajzolást; bármikor bármit módosíthat.",
-        "**3D Stage:** a mérőszalag a szélek bármely pontjához és a sarkokhoz tapad, a jobb gombos ablakban van Reset all, és több kijelölt képernyőre is érvényes, az új színpad pedig a képernyők méretében, középen érkezik."
-      ],
-      "zh-Hans": [
-        "**Projection：** 全新分区，含 Screen 页面：屏幕尺寸、投影机数量、overlap 和 blend、Panasonic PT-RZ970 镜头及投射距离、亮度和功耗，还可 Export 为 PNG、JPEG、PSD 或 PDF。",
-        "**Grid 和扩展屏幕：** Grid 现在位于 Projection 中，扩展屏幕新增 Screen 视图，实时显示投影及其 blend。",
-        "**主屏幕：** R-A 打开时显示主屏幕，包含 LED、Projection 和 Tools 三个分区（Signal 在 Tools 中）。新版本显示在 Update 按钮旁边；更新前 R-A 会保存您的项目，之后在您原来的位置重新打开。",
-        "**Connection：** 每画完一条线缆，下一个 RJ45 端口已自动选好，工具和 preset 保持不变，方便您继续绘制；您可以随时更改任何设置。",
-        "**3D Stage：** 卷尺可吸附到边缘上的任意点和角点，右键框提供 Reset all 并可用于多个选中的屏幕，新舞台按屏幕尺寸创建并居中对齐。"
-      ],
-      "zh-Hant": [
-        "**Projection：** 全新區段，含 Screen 頁面：螢幕尺寸、投影機數量、overlap 和 blend、Panasonic PT-RZ970 鏡頭及投射距離、亮度和耗電，還可 Export 為 PNG、JPEG、PSD 或 PDF。",
-        "**Grid 和延伸螢幕：** Grid 現在位於 Projection 中，延伸螢幕新增 Screen 檢視，即時顯示投影及其 blend。",
-        "**主畫面：** R-A 開啟時顯示主畫面，包含 LED、Projection 和 Tools 三個區段（Signal 在 Tools 中）。新版本會顯示在 Update 按鈕旁；更新前 R-A 會儲存您的專案，之後在您原本的位置重新開啟。",
-        "**Connection：** 每畫完一條線材，下一個 RJ45 連接埠已自動選好，工具和 preset 保持不變，方便您繼續繪製；您可以隨時變更任何設定。",
-        "**3D Stage：** 捲尺可吸附到邊緣上的任意點和角落，右鍵方塊提供 Reset all 並可用於多個選取的螢幕，新舞台依螢幕尺寸建立並置中對齊。"
-      ],
-      "ja": [
-        "**Projection：** Screen ページを備えた新しいセクション：スクリーンサイズ、プロジェクター台数、overlap と blend、投写距離付きの Panasonic PT-RZ970 のレンズ、明るさと消費電力、そして PNG・JPEG・PSD・PDF への Export。",
-        "**Grid と拡張スクリーン：** Grid は Projection に移り、拡張スクリーンには投写と blend をリアルタイムで表示する新しい Screen ビューが加わりました。",
-        "**ホーム画面：** R-A は LED・Projection・Tools のセクションがあるホーム画面で開きます（Signal は Tools 内）。新しいバージョンは Update ボタンの横に表示され、更新前に R-A がプロジェクトを保存し、更新後は作業していた場所で開き直します。",
-        "**Connection：** ケーブルを 1 本引くたびに次の RJ45 ポートが同じツールと preset のまま選択済みになるので、そのまま描き続けられます。いつでも自由に変更できます。",
-        "**3D Stage：** メジャーが辺の任意の点と角にスナップし、右クリックのボックスに Reset all が加わって複数選択したスクリーンにも使えます。新しいステージはスクリーンのサイズで、中央に配置されます。"
-      ],
-      "ko": [
-        "**Projection:** Screen 페이지가 있는 새 섹션: 스크린 크기, 프로젝터 수, overlap과 blend, 투사 거리와 함께 Panasonic PT-RZ970 렌즈, 밝기와 소비 전력, 그리고 PNG, JPEG, PSD 또는 PDF로 Export.",
-        "**Grid와 확장 화면:** Grid가 이제 Projection에 있으며, 확장 화면에 투사와 blend를 실시간으로 보여 주는 새 Screen 보기가 추가되었습니다.",
-        "**시작 화면:** R-A가 LED, Projection, Tools 섹션이 있는 시작 화면으로 열립니다(Signal은 Tools에 있음). 새 버전은 Update 버튼 옆에 표시되며, 업데이트 전에 R-A가 프로젝트를 저장하고 작업하던 위치에서 다시 엽니다.",
-        "**Connection:** 케이블을 하나 그릴 때마다 다음 RJ45 포트가 같은 도구와 preset으로 이미 선택되어 있어 계속 그릴 수 있으며, 언제든지 무엇이든 바꿀 수 있습니다.",
-        "**3D Stage:** 줄자가 가장자리의 모든 지점과 모서리에 스냅되고, 오른쪽 클릭 상자에 Reset all이 생겼으며 여러 선택된 스크린에도 적용되고, 새 무대는 스크린 크기로 가운데에 만들어집니다."
-      ],
-      "ar": [
-        "**Projection:** قسم جديد مع صفحة Screen: حجم الشاشة وعدد أجهزة العرض وoverlap وblends وعدسات Panasonic PT-RZ970 مع مسافة الإسقاط والسطوع واستهلاك الكهرباء، مع Export إلى PNG أو JPEG أو PSD أو PDF.",
-        "**Grid والشاشة الممتدة:** أصبحت Grid الآن في Projection، وللشاشة الممتدة عرض Screen جديد يُظهر الإسقاط وblends مباشرةً.",
-        "**الشاشة الرئيسية:** يفتح R-A على شاشة رئيسية فيها أقسام LED وProjection وTools (Signal موجود في Tools). تظهر الإصدارات الجديدة بجانب زر Update، وقبل التحديث يحفظ R-A مشروعك ثم يعيد فتحه حيث كنت.",
-        "**Connection:** بعد كل كابل يكون منفذ RJ45 التالي مختارًا مسبقًا بنفس الأداة ونفس preset، لتواصل الرسم؛ ويمكنك تغيير أي شيء في أي وقت.",
-        "**3D Stage:** يلتصق شريط القياس بأي نقطة على الحواف وبالزوايا، ومربع النقر بالزر الأيمن فيه Reset all ويعمل على عدة شاشات محددة، والمسرح الجديد يأتي بحجم الشاشات وفي وسطها."
-      ],
-      "th": [
-        "**Projection:** ส่วนใหม่พร้อมหน้า Screen: ขนาดจอ จำนวนโปรเจกเตอร์ overlap และ blend เลนส์ของ Panasonic PT-RZ970 พร้อมระยะฉาย ความสว่างและการใช้ไฟฟ้า รวมถึง Export เป็น PNG, JPEG, PSD หรือ PDF",
-        "**Grid และหน้าจอต่อขยาย:** ตอนนี้ Grid อยู่ใน Projection และหน้าจอต่อขยายมีมุมมอง Screen ใหม่ ที่แสดงภาพฉายและ blend แบบสด",
-        "**หน้าจอหลัก:** R-A เปิดที่หน้าจอหลักซึ่งมีส่วน LED, Projection และ Tools (Signal อยู่ใน Tools) เวอร์ชันใหม่จะแสดงข้างปุ่ม Update และก่อนอัปเดต R-A จะบันทึกโปรเจกต์ของคุณ แล้วเปิดกลับมาตรงที่คุณทำงานอยู่",
-        "**Connection:** หลังสายแต่ละเส้น พอร์ต RJ45 ถัดไปจะถูกเลือกไว้แล้วด้วยเครื่องมือและ preset เดิม เพื่อให้วาดต่อได้ทันที และเปลี่ยนอะไรก็ได้ทุกเมื่อ",
-        "**3D Stage:** ตลับเมตรยึดติดกับจุดใดก็ได้บนขอบและที่มุม กล่องคลิกขวามี Reset all และใช้กับหลายจอที่เลือกได้ และเวทีใหม่จะมีขนาดเท่าจอและอยู่ตรงกลาง"
-      ],
-      "hi": [
-        "**Projection:** Screen पेज वाला नया सेक्शन: स्क्रीन का आकार, प्रोजेक्टरों की संख्या, overlap और blends, थ्रो डिस्टेंस के साथ Panasonic PT-RZ970 के लेंस, ब्राइटनेस और बिजली की खपत, और PNG, JPEG, PSD या PDF में Export।",
-        "**Grid और एक्सटेंडेड स्क्रीन:** Grid अब Projection में है, और एक्सटेंडेड स्क्रीन में नया Screen व्यू है, जिसमें प्रोजेक्शन और उसके blends लाइव दिखते हैं।",
-        "**होम स्क्रीन:** R-A एक होम स्क्रीन पर खुलता है जिसमें LED, Projection और Tools सेक्शन हैं (Signal, Tools में है)। नए वर्ज़न Update बटन के पास दिखते हैं; अपडेट से पहले R-A आपका प्रोजेक्ट सेव करता है और फिर उसे वहीं खोलता है जहाँ आप थे।",
-        "**Connection:** हर केबल के बाद अगला RJ45 पोर्ट उसी टूल और उसी preset के साथ पहले से चुना रहता है, ताकि आप ड्रॉ करते रहें; आप कभी भी कुछ भी बदल सकते हैं।",
-        "**3D Stage:** मापने वाला टेप किनारों के किसी भी बिंदु और कोनों पर चिपक जाता है, राइट-क्लिक बॉक्स में Reset all है और यह कई चुनी गई स्क्रीन पर काम करता है, और नया स्टेज स्क्रीनों के आकार का, उनके बीच में आता है।"
-      ],
-      "vi": [
-        "**Projection:** mục mới với trang Screen: kích thước màn chiếu, số máy chiếu, overlap và blend, các ống kính của Panasonic PT-RZ970 với khoảng cách chiếu, độ sáng và điện năng tiêu thụ, cùng Export sang PNG, JPEG, PSD hoặc PDF.",
-        "**Grid và màn hình mở rộng:** Grid nay nằm trong Projection, và màn hình mở rộng có chế độ xem Screen mới, hiển thị trực tiếp hình chiếu và các blend.",
-        "**Màn hình chính:** R-A mở ra ở màn hình chính với các mục LED, Projection và Tools (Signal nằm trong Tools). Phiên bản mới hiện cạnh nút Update; trước khi cập nhật, R-A lưu dự án của bạn rồi mở lại đúng chỗ bạn đang làm.",
-        "**Connection:** sau mỗi cáp, cổng RJ45 tiếp theo đã được chọn sẵn, với cùng công cụ và cùng preset, để bạn vẽ tiếp; bạn có thể thay đổi mọi thứ bất cứ lúc nào.",
-        "**3D Stage:** thước dây bám vào bất kỳ điểm nào trên cạnh và vào các góc, hộp nhấp chuột phải có Reset all và dùng được cho nhiều màn hình đã chọn, còn sân khấu mới có kích thước bằng các màn hình, nằm giữa chúng."
-      ],
-      "bn": [
-        "**Projection:** Screen পেজসহ নতুন সেকশন: স্ক্রিনের আকার, প্রজেক্টরের সংখ্যা, overlap ও blend, থ্রো দূরত্বসহ Panasonic PT-RZ970-এর লেন্স, উজ্জ্বলতা ও বিদ্যুৎ খরচ, আর PNG, JPEG, PSD বা PDF-এ Export।",
-        "**Grid ও এক্সটেন্ডেড স্ক্রিন:** Grid এখন Projection-এ, আর এক্সটেন্ডেড স্ক্রিনে নতুন Screen ভিউ আছে, যেখানে প্রজেকশন ও তার blend লাইভ দেখা যায়।",
-        "**হোম স্ক্রিন:** R-A একটি হোম স্ক্রিনে খোলে, যেখানে LED, Projection ও Tools সেকশন আছে (Signal আছে Tools-এ)। নতুন ভার্সন Update বোতামের পাশে দেখা যায়; আপডেটের আগে R-A আপনার প্রজেক্ট সেভ করে এবং পরে আপনি যেখানে ছিলেন সেখানেই আবার খোলে।",
-        "**Connection:** প্রতিটি কেবলের পরে পরের RJ45 পোর্ট একই টুল ও একই preset সহ আগে থেকেই বাছাই করা থাকে, যাতে আপনি আঁকতে থাকতে পারেন; যেকোনো সময় যেকোনো কিছু বদলাতে পারেন।",
-        "**3D Stage:** মাপার ফিতা কিনারার যেকোনো বিন্দুতে ও কোণে আটকে যায়, রাইট-ক্লিক বক্সে Reset all আছে এবং একাধিক বাছাই করা স্ক্রিনে কাজ করে, আর নতুন স্টেজ স্ক্রিনগুলোর মাপে, তাদের মাঝখানে আসে।"
-      ],
-      "ms": [
-        "**Projection:** bahagian baharu dengan halaman Screen: saiz skrin, bilangan projektor, overlap dan blend, kanta Panasonic PT-RZ970 dengan jarak unjuran, kecerahan dan penggunaan kuasa, serta Export ke PNG, JPEG, PSD atau PDF.",
-        "**Grid dan skrin lanjutan:** Grid kini berada dalam Projection, dan skrin lanjutan mempunyai paparan Screen baharu, dengan unjuran dan blend secara langsung.",
-        "**Skrin utama:** R-A dibuka pada skrin utama dengan bahagian LED, Projection dan Tools (Signal berada dalam Tools). Versi baharu muncul di sebelah butang Update; sebelum mengemas kini, R-A menyimpan projek anda dan kemudian membukanya semula di tempat anda berada.",
-        "**Connection:** selepas setiap kabel, port RJ45 seterusnya sudah dipilih, dengan alat dan preset yang sama, supaya anda boleh terus melukis; anda boleh menukar apa-apa sahaja pada bila-bila masa.",
-        "**3D Stage:** pita pengukur melekat pada mana-mana titik di tepi dan pada sudut, kotak klik kanan mempunyai Reset all dan berfungsi untuk beberapa skrin yang dipilih, dan pentas baharu dibuat sebesar skrin, di tengah-tengahnya."
-      ],
-      "sv": [
-        "**Projection:** ny sektion med sidan Screen: skärmstorlek, antal projektorer, overlap och blends, objektiven för Panasonic PT-RZ970 med projektionsavståndet, ljusstyrkan och elförbrukningen, samt Export till PNG, JPEG, PSD eller PDF.",
-        "**Grid och utökad skärm:** Grid finns nu i Projection, och den utökade skärmen har den nya vyn Screen, med projektionen och dess blends live.",
-        "**Startskärm:** R-A öppnas på en startskärm med sektionerna LED, Projection och Tools (Signal finns i Tools). Nya versioner visas bredvid knappen Update; före uppdateringen sparar R-A ditt projekt och öppnar det sedan igen där du var.",
-        "**Connection:** efter varje kabel är nästa RJ45-port redan vald, med samma verktyg och samma preset, så att du kan fortsätta rita; du kan ändra vad som helst när som helst.",
-        "**3D Stage:** måttbandet fäster vid valfri punkt på kanterna och vid hörnen, högerklicksrutan har Reset all och fungerar för flera markerade skärmar, och en ny scen får skärmarnas storlek, centrerad mot dem."
-      ],
-      "ur": [
-        "**Projection:** Screen صفحے کے ساتھ نیا سیکشن: اسکرین کا سائز، پروجیکٹرز کی تعداد، overlap اور blends، تھرو فاصلے کے ساتھ Panasonic PT-RZ970 کے لینز، روشنی اور بجلی کی کھپت، اور PNG، JPEG، PSD یا PDF میں Export۔",
-        "**Grid اور ایکسٹینڈڈ اسکرین:** Grid اب Projection میں ہے، اور ایکسٹینڈڈ اسکرین میں نیا Screen ویو ہے، جس میں پروجیکشن اور اس کے blends براہِ راست نظر آتے ہیں۔",
-        "**ہوم اسکرین:** R-A ایک ہوم اسکرین پر کھلتا ہے جس میں LED، Projection اور Tools سیکشن ہیں (Signal، Tools میں ہے)۔ نئے ورژن Update بٹن کے ساتھ نظر آتے ہیں؛ اپ ڈیٹ سے پہلے R-A آپ کا پروجیکٹ محفوظ کرتا ہے اور پھر اسے وہیں کھولتا ہے جہاں آپ تھے۔",
-        "**Connection:** ہر کیبل کے بعد اگلا RJ45 پورٹ اسی ٹول اور اسی preset کے ساتھ پہلے سے منتخب ہوتا ہے، تاکہ آپ ڈرا کرتے رہیں؛ آپ کسی بھی وقت کچھ بھی بدل سکتے ہیں۔",
-        "**3D Stage:** ناپنے والا فیتہ کناروں کے کسی بھی نقطے اور کونوں سے چپک جاتا ہے، رائٹ کلک باکس میں Reset all ہے اور یہ کئی منتخب اسکرینوں پر کام کرتا ہے، اور نیا اسٹیج اسکرینوں کے سائز کا، ان کے بیچ میں آتا ہے۔"
-      ],
-      "sw": [
-        "**Projection:** sehemu mpya yenye ukurasa wa Screen: ukubwa wa skrini, idadi ya projekta, overlap na blend, lenzi za Panasonic PT-RZ970 pamoja na umbali wa kuonyeshea, mwangaza na matumizi ya umeme, na Export kwenda PNG, JPEG, PSD au PDF.",
-        "**Grid na skrini ya ziada:** Grid sasa iko kwenye Projection, na skrini ya ziada ina mwonekano mpya wa Screen, unaoonyesha picha ya projekta na blend zake moja kwa moja.",
-        "**Skrini ya mwanzo:** R-A hufunguka kwenye skrini ya mwanzo yenye sehemu za LED, Projection na Tools (Signal iko kwenye Tools). Matoleo mapya huonekana kando ya kitufe cha Update; kabla ya kusasisha, R-A huhifadhi mradi wako kisha huufungua tena pale ulipokuwa.",
-        "**Connection:** baada ya kila kebo, mlango unaofuata wa RJ45 tayari umechaguliwa, kwa zana ile ile na preset ile ile, ili uendelee kuchora; unaweza kubadilisha chochote wakati wowote.",
-        "**3D Stage:** utepe wa kupimia hunasa kwenye sehemu yoyote ya kingo na kwenye pembe, kisanduku cha kubofya kulia kina Reset all na hufanya kazi kwa skrini kadhaa zilizochaguliwa, na jukwaa jipya huja kwa ukubwa wa skrini, katikati yake."
-      ],
-      "gn": [
-        "**Projection:** sección pyahu Screen kuatiarogue ndive: pantalla tuichakue, mboy proyector, overlap ha blend, Panasonic PT-RZ970 lente-kuéra distancia de proyección ndive, tesape ha electricidad ojepurúva, ha Export PNG, JPEG, PSD térã PDF-pe.",
-        "**Grid ha pantalla jepysokue:** Grid ko'ág̃a oĩ Projection-pe, ha pantalla jepysokue oguereko Screen jehecha pyahu, ohechaukáva proyección ha blend-kuéra ko'ág̃aite.",
-        "**Pantalla ñepyrũ:** R-A ojepe'a peteĩ pantalla ñepyrũme LED, Projection ha Tools sección-kuéra ndive (Signal oĩ Tools-pe). Versión pyahu-kuéra ojehechauka botón Update ykére; oñembopyahu mboyve, R-A oñongatu nde proyecto ha upéi ombojepe'a jey eiméhape.",
-        "**Connection:** cable ha cable rire, puerto RJ45 oúva oñeporavóma, herramienta ha preset peteĩchaguáva ndive, rehai hag̃ua tapiaite; ikatu remoambue opa mba'e araka'eve.",
-        "**3D Stage:** cinta métrica ojejoko oimeraẽ punto ijembe'ýpe ha esquina-kuérape, caja botón akatúa oguereko Reset all ha ojepuru heta pantalla oñeporavóvape, ha escenario pyahu ou pantalla-kuéra tuichakuépe, imbytépe."
-      ],
-      "he": [
-        "**Projection:** מקטע חדש עם הדף Screen: גודל המסך, מספר המקרנים, overlap ו-blends, העדשות של Panasonic PT-RZ970 עם מרחק ההקרנה, הבהירות וצריכת החשמל, ו-Export ל-PNG, JPEG, PSD או PDF.",
-        "**Grid ומסך מורחב:** ה-Grid נמצא עכשיו ב-Projection, ולמסך המורחב יש תצוגת Screen חדשה, עם ההקרנה וה-blends שלה בזמן אמת.",
-        "**מסך הבית:** R-A נפתח במסך בית עם המקטעים LED, Projection ו-Tools (Signal נמצא ב-Tools). גרסאות חדשות מופיעות ליד הכפתור Update, ולפני העדכון R-A שומר את הפרויקט שלכם ואחר כך פותח אותו שוב היכן שהייתם.",
-        "**Connection:** אחרי כל כבל, יציאת ה-RJ45 הבאה כבר נבחרת, עם אותו כלי ואותו preset, כדי שתמשיכו לצייר; אפשר לשנות הכול בכל רגע.",
-        "**3D Stage:** סרט המדידה נצמד לכל נקודה בקצוות ולפינות, בתיבת הלחיצה הימנית יש Reset all והיא פועלת על כמה מסכים נבחרים, ובמה חדשה מגיעה בגודל המסכים, במרכזם."
-      ],
-      "lv": [
-        "**Projection:** jauna sadaļa ar lapu Screen: ekrāna izmērs, projektoru skaits, overlap un blends, Panasonic PT-RZ970 objektīvi ar projicēšanas attālumu, spilgtums un elektroenerģijas patēriņš, kā arī Export uz PNG, JPEG, PSD vai PDF.",
-        "**Grid un paplašinātais ekrāns:** Grid tagad ir Projection, un paplašinātajam ekrānam ir jaunais skats Screen ar projekciju un tās blends tiešraidē.",
-        "**Sākuma ekrāns:** R-A atveras sākuma ekrānā ar sadaļām LED, Projection un Tools (Signal ir sadaļā Tools). Jaunas versijas parādās blakus pogai Update; pirms atjaunināšanas R-A saglabā jūsu projektu un pēc tam to atkal atver tur, kur jūs bijāt.",
-        "**Connection:** pēc katra kabeļa nākamais RJ45 ports jau ir izvēlēts ar to pašu rīku un to pašu preset, lai jūs varētu turpināt zīmēt; jebko var mainīt jebkurā brīdī.",
-        "**3D Stage:** mērlente pielīp jebkuram malu punktam un stūriem, labā klikšķa lodziņā ir Reset all, un tas darbojas vairākiem atlasītiem ekrāniem, bet jauna skatuve tiek izveidota ekrānu izmērā, to vidū."
-      ],
-      "fa": [
-        "**Projection:** بخش جدید با صفحهٔ Screen: اندازهٔ پرده، تعداد پروژکتورها، overlap و blendها، لنزهای Panasonic PT-RZ970 با فاصلهٔ پرتاب، روشنایی و مصرف برق، و Export به PNG، JPEG، PSD یا PDF.",
-        "**Grid و صفحهٔ گسترش‌یافته:** Grid اکنون در Projection است و صفحهٔ گسترش‌یافته نمای جدید Screen را دارد که پروژکشن و blendهای آن را زنده نشان می‌دهد.",
-        "**صفحهٔ خانه:** R-A در یک صفحهٔ خانه با بخش‌های LED، Projection و Tools باز می‌شود (Signal در Tools است). نسخه‌های جدید کنار دکمهٔ Update نمایش داده می‌شوند و پیش از به‌روزرسانی، R-A پروژهٔ شما را ذخیره می‌کند و سپس همان‌جا که بودید دوباره بازش می‌کند.",
-        "**Connection:** پس از هر کابل، پورت RJ45 بعدی با همان ابزار و همان preset از پیش انتخاب شده است تا به رسم ادامه دهید؛ هر چیزی را هر زمان می‌توانید تغییر دهید.",
-        "**3D Stage:** متر نواری به هر نقطه از لبه‌ها و به گوشه‌ها می‌چسبد، کادر کلیک راست Reset all دارد و برای چند صفحهٔ انتخاب‌شده هم کار می‌کند، و صحنهٔ جدید به اندازهٔ صفحه‌ها و در وسط آن‌ها ساخته می‌شود."
-      ],
-      "pl": [
-        "**Projection:** nowa sekcja ze stroną Screen: rozmiar ekranu, liczba projektorów, overlap i blendy, obiektywy Panasonic PT-RZ970 z odległością projekcji, jasność i pobór mocy, a także Export do PNG, JPEG, PSD lub PDF.",
-        "**Grid i ekran rozszerzony:** Grid jest teraz w Projection, a ekran rozszerzony ma nowy widok Screen z projekcją i jej blendami na żywo.",
-        "**Ekran startowy:** R-A otwiera się na ekranie startowym z sekcjami LED, Projection i Tools (Signal jest w Tools). Nowe wersje pojawiają się obok przycisku Update; przed aktualizacją R-A zapisuje projekt, a potem otwiera go ponownie tam, gdzie był otwarty.",
-        "**Connection:** po każdym kablu następny port RJ45 jest już wybrany, z tym samym narzędziem i tym samym presetem, aby można było dalej rysować; wszystko można zmienić w dowolnej chwili.",
-        "**3D Stage:** taśma miernicza przyciąga się do dowolnego punktu krawędzi i do narożników, okno prawego kliknięcia ma Reset all i działa dla kilku zaznaczonych ekranów, a nowa scena ma rozmiar ekranów i jest wyśrodkowana względem nich."
-      ],
-      "uk": [
-        "**Projection:** новий розділ зі сторінкою Screen: розмір екрана, кількість проєкторів, overlap і blends, об'єктиви Panasonic PT-RZ970 з проєкційною відстанню, яскравість і споживання електроенергії, а також Export у PNG, JPEG, PSD або PDF.",
-        "**Grid і розширений екран:** Grid тепер у Projection, а розширений екран має новий вигляд Screen із проєкцією та її blends наживо.",
-        "**Початковий екран:** R-A відкривається на початковому екрані з розділами LED, Projection і Tools (Signal — у Tools). Нові версії з'являються поруч із кнопкою Update; перед оновленням R-A зберігає ваш проєкт, а потім знову відкриває його там, де ви були.",
-        "**Connection:** після кожного кабелю наступний порт RJ45 уже вибрано, з тим самим інструментом і тим самим preset, щоб ви могли малювати далі; будь-що можна змінити будь-коли.",
-        "**3D Stage:** рулетка прилипає до будь-якої точки країв і до кутів, вікно правого клацання має Reset all і працює для кількох вибраних екранів, а нова сцена створюється за розміром екранів, по центру відносно них."
-      ],
-      "ca": [
-        "**Projection:** secció nova amb la pàgina Screen: mida de la pantalla, nombre de projectors, overlap i blends, les òptiques del Panasonic PT-RZ970 amb la distància de projecció, la brillantor i el consum elèctric, i Export a PNG, JPEG, PSD o PDF.",
-        "**Grid i pantalla estesa:** la Grid ara és a la Projection, i la pantalla estesa té la vista nova Screen, amb la projecció i els seus blends en directe.",
-        "**Pantalla d'inici:** R-A s'obre en una pantalla d'inici amb les seccions LED, Projection i Tools (Signal és a Tools). Les versions noves apareixen al costat del botó Update i, abans d'actualitzar, R-A desa el vostre projecte i després el torna a obrir on éreu.",
-        "**Connection:** després de cada cable, el port RJ45 següent ja queda triat, amb la mateixa eina i el mateix preset, per continuar dibuixant; podeu canviar-ho tot en qualsevol moment.",
-        "**3D Stage:** la cinta mètrica s'enganxa a qualsevol punt de les vores i a les cantonades, la caixa del clic dret té Reset all i serveix per a diverses pantalles seleccionades, i l'escenari nou arriba amb la mida de les pantalles, centrat respecte a elles."
-      ],
-      "cs": [
-        "**Projection:** nová sekce se stránkou Screen: velikost plátna, počet projektorů, overlap a blendy, objektivy Panasonic PT-RZ970 s projekční vzdáleností, jas a spotřeba elektřiny a také Export do PNG, JPEG, PSD nebo PDF.",
-        "**Grid a rozšířená obrazovka:** Grid je nyní v Projection a rozšířená obrazovka má nové zobrazení Screen s projekcí a jejími blendy živě.",
-        "**Úvodní obrazovka:** R-A se otevře na úvodní obrazovce se sekcemi LED, Projection a Tools (Signal je v Tools). Nové verze se zobrazují vedle tlačítka Update; před aktualizací R-A uloží váš projekt a potom ho znovu otevře tam, kde jste byli.",
-        "**Connection:** po každém kabelu je další port RJ45 už vybraný, se stejným nástrojem a stejným presetem, abyste mohli dál kreslit; cokoli můžete kdykoli změnit.",
-        "**3D Stage:** svinovací metr se přichytí k libovolnému bodu hran i k rohům, okno pravého kliknutí má Reset all a funguje pro více vybraných obrazovek a nové pódium má velikost obrazovek a je uprostřed nich."
-      ],
-      "fi": [
-        "**Projection:** uusi osio, jossa on Screen-sivu: kankaan koko, projektorien määrä, overlap ja blendit, Panasonic PT-RZ970:n objektiivit heittoetäisyyksineen, kirkkaus ja sähkönkulutus sekä Export PNG-, JPEG-, PSD- tai PDF-muotoon.",
-        "**Grid ja laajennettu näyttö:** Grid on nyt Projectionissa, ja laajennetulla näytöllä on uusi Screen-näkymä, jossa projektio ja sen blendit näkyvät reaaliajassa.",
-        "**Aloitusnäyttö:** R-A avautuu aloitusnäyttöön, jossa ovat osiot LED, Projection ja Tools (Signal on Toolsissa). Uudet versiot näkyvät Update-painikkeen vieressä; ennen päivitystä R-A tallentaa projektisi ja avaa sen sitten uudelleen siihen kohtaan, jossa olit.",
-        "**Connection:** jokaisen kaapelin jälkeen seuraava RJ45-portti on jo valittuna samalla työkalulla ja samalla presetillä, joten voit jatkaa piirtämistä; voit muuttaa mitä tahansa milloin tahansa.",
-        "**3D Stage:** mittanauha tarttuu mihin tahansa reunojen kohtaan ja kulmiin, oikean napsautuksen ruudussa on Reset all ja se toimii useille valituille näytöille, ja uusi lava tulee näyttöjen kokoisena niiden keskelle."
-      ],
-      "el": [
-        "**Projection:** νέα ενότητα με τη σελίδα Screen: μέγεθος οθόνης, αριθμός προβολέων, overlap και blends, οι φακοί του Panasonic PT-RZ970 με την απόσταση προβολής, η φωτεινότητα και η κατανάλωση ρεύματος, καθώς και Export σε PNG, JPEG, PSD ή PDF.",
-        "**Grid και εκτεταμένη οθόνη:** το Grid βρίσκεται πλέον στο Projection, και η εκτεταμένη οθόνη έχει τη νέα προβολή Screen, με την προβολή και τα blends της ζωντανά.",
-        "**Αρχική οθόνη:** το R-A ανοίγει σε μια αρχική οθόνη με τις ενότητες LED, Projection και Tools (το Signal είναι στο Tools). Οι νέες εκδόσεις εμφανίζονται δίπλα στο κουμπί Update· πριν από την ενημέρωση, το R-A αποθηκεύει το έργο σας και μετά το ανοίγει ξανά εκεί που ήσασταν.",
-        "**Connection:** μετά από κάθε καλώδιο, η επόμενη θύρα RJ45 είναι ήδη επιλεγμένη, με το ίδιο εργαλείο και το ίδιο preset, για να συνεχίσετε να σχεδιάζετε· μπορείτε να αλλάξετε οτιδήποτε οποιαδήποτε στιγμή.",
-        "**3D Stage:** η μετροταινία κουμπώνει σε οποιοδήποτε σημείο των άκρων και στις γωνίες, το πλαίσιο του δεξιού κλικ έχει Reset all και λειτουργεί για πολλές επιλεγμένες οθόνες, και η νέα σκηνή έρχεται στο μέγεθος των οθονών, στο κέντρο τους."
-      ],
-      "ha": [
-        "**Projection:** sabon sashe mai shafin Screen: girman allo, yawan na'urorin majigi, overlap da blend, ruwan tabaran Panasonic PT-RZ970 tare da nisan haskawa, haske da amfani da wutar lantarki, da kuma Export zuwa PNG, JPEG, PSD ko PDF.",
-        "**Grid da allo mai faɗaɗawa:** Grid yanzu yana cikin Projection, kuma allo mai faɗaɗawa yana da sabon kallon Screen, wanda ke nuna hoton majigi da blend ɗinsa kai tsaye.",
-        "**Allon farko:** R-A yana buɗewa a allon farko mai sassan LED, Projection da Tools (Signal yana cikin Tools). Sababbin sigogi suna bayyana kusa da maɓallin Update; kafin sabuntawa, R-A yana adana aikinka sannan ya sake buɗe shi inda kake.",
-        "**Connection:** bayan kowane kebul, tashar RJ45 ta gaba an riga an zaɓe ta, da kayan aiki ɗaya da preset ɗaya, don ka ci gaba da zana; za ka iya canza komai a kowane lokaci.",
-        "**3D Stage:** tef ɗin aunawa yana manne wa kowane wuri a gefuna da kuma kusurwoyi, akwatin danna dama yana da Reset all kuma yana aiki a kan allunan da aka zaɓa da yawa, kuma sabon dandali yana zuwa da girman allunan, a tsakiyarsu."
-      ],
-      "ro": [
-        "**Projection:** secțiune nouă cu pagina Screen: dimensiunea ecranului, numărul de proiectoare, overlap și blend-uri, obiectivele Panasonic PT-RZ970 cu distanța de proiecție, luminozitatea și consumul electric, plus Export în PNG, JPEG, PSD sau PDF.",
-        "**Grid și ecranul extins:** Grid este acum în Projection, iar ecranul extins are noua vedere Screen, cu proiecția și blend-urile ei în direct.",
-        "**Ecranul de start:** R-A se deschide pe un ecran de start cu secțiunile LED, Projection și Tools (Signal este în Tools). Versiunile noi apar lângă butonul Update; înainte de actualizare, R-A salvează proiectul și apoi îl redeschide acolo unde erați.",
-        "**Connection:** după fiecare cablu, următorul port RJ45 este deja ales, cu aceeași unealtă și același preset, ca să continuați desenul; puteți schimba orice oricând.",
-        "**3D Stage:** ruleta se lipește de orice punct al marginilor și de colțuri, caseta clicului dreapta are Reset all și funcționează pentru mai multe ecrane selectate, iar scena nouă vine de mărimea ecranelor, centrată pe ele."
-      ],
-      "yo": [
-        "**Projection:** abala tuntun pẹ̀lú ojú-ìwé Screen: ìwọ̀n ìbòjú, iye àwọn projector, overlap àti blend, àwọn lẹ́ńsì Panasonic PT-RZ970 pẹ̀lú jíjìnnà ìtànṣán, ìmọ́lẹ̀ àti lílo iná mànàmáná, àti Export sí PNG, JPEG, PSD tàbí PDF.",
-        "**Grid àti ìbòjú tí a fà gùn:** Grid ti wà nínú Projection báyìí, ìbòjú tí a fà gùn sì ní ìwò Screen tuntun, tí ó ń fi àwòrán projector àti àwọn blend rẹ̀ hàn ní tààrà.",
-        "**Ojú ìbẹ̀rẹ̀:** R-A ń ṣí sí ojú ìbẹ̀rẹ̀ tí ó ní àwọn abala LED, Projection àti Tools (Signal wà nínú Tools). Àwọn ẹ̀yà tuntun ń hàn lẹ́gbẹ̀ẹ́ bọ́tìnnì Update; kí ó tó ṣe ìmúdójúìwọ̀n, R-A ń fi iṣẹ́ rẹ pamọ́, lẹ́yìn náà ó tún ṣí i níbi tí o wà.",
-        "**Connection:** lẹ́yìn okùn kọ̀ọ̀kan, ibùdó RJ45 tí ó tẹ̀lé e ti wà ní yíyàn tẹ́lẹ̀, pẹ̀lú irinṣẹ́ kan náà àti preset kan náà, kí o lè máa yà á lọ; o lè yí ohunkóhun padà nígbàkigbà.",
-        "**3D Stage:** téèpù ìwọ̀n ń lẹ̀ mọ́ ibikíbi lórí àwọn etí àti mọ́ àwọn igun, àpótí títẹ̀ ọ̀tún ní Reset all ó sì ń ṣiṣẹ́ fún ọ̀pọ̀ ìbòjú tí a yàn, pèpéle tuntun sì ń wá ní ìwọ̀n àwọn ìbòjú, ní àárín wọn."
-      ],
-      "zu": [
-        "**Projection:** isigaba esisha esinekhasi le-Screen: usayizi wesikrini, inani lama-projector, i-overlap nama-blend, amalensi e-Panasonic PT-RZ970 nebanga lokuphonsa, ukukhanya nokusetshenziswa kukagesi, kanye ne-Export ku-PNG, JPEG, PSD noma PDF.",
-        "**I-Grid nesikrini esinwetshiwe:** i-Grid manje iku-Projection, futhi isikrini esinwetshiwe sinokubuka okusha kwe-Screen, okubonisa isithombe esiphonswayo nama-blend aso bukhoma.",
-        "**Isikrini sokuqala:** i-R-A ivuleka esikrinini sokuqala esinezigaba ze-LED, Projection ne-Tools (i-Signal iku-Tools). Izinguqulo ezintsha zivela eduze kwenkinobho ethi Update; ngaphambi kokubuyekeza, i-R-A ilondoloza iphrojekthi yakho bese iyivula futhi lapho ubukhona.",
-        "**Connection:** ngemuva kwekhebula ngalinye, i-port ye-RJ45 elandelayo isivele ikhethiwe, ngethuluzi elifanayo ne-preset efanayo, ukuze uqhubeke udweba; ungashintsha noma yini nganoma yisiphi isikhathi.",
-        "**3D Stage:** itheyiphu yokulinganisa inamathela kunoma iliphi iphuzu lemiphetho nasemakhoneni, ibhokisi lokuchofoza kwesokudla line-Reset all futhi lisebenza ezikrinini eziningi ezikhethiwe, futhi isiteji esisha siza ngosayizi wezikrini, phakathi kwazo."
-      ],
-      "fil": [
-        "**Projection:** bagong seksiyon na may pahinang Screen: laki ng screen, bilang ng mga projector, overlap at mga blend, ang mga lens ng Panasonic PT-RZ970 kasama ang throw distance, ang liwanag at ang konsumo ng kuryente, at Export sa PNG, JPEG, PSD o PDF.",
-        "**Grid at extended screen:** nasa Projection na ang Grid, at may bagong Screen view ang extended screen, na ipinapakita nang live ang projection at ang mga blend nito.",
-        "**Home screen:** nagbubukas ang R-A sa isang home screen na may mga seksiyong LED, Projection at Tools (nasa Tools ang Signal). Lumalabas ang mga bagong bersyon sa tabi ng button na Update; bago mag-update, sine-save ng R-A ang iyong proyekto at saka ito binubuksan muli kung saan ka naroon.",
-        "**Connection:** pagkatapos ng bawat cable, nakapili na ang susunod na RJ45 port, gamit ang parehong tool at parehong preset, para tuloy-tuloy kang makaguhit; mababago mo ang kahit ano anumang oras.",
-        "**3D Stage:** kumakapit ang tape measure sa anumang punto ng mga gilid at sa mga sulok, may Reset all ang kahon ng right-click at gumagana ito sa ilang napiling screen, at ang bagong stage ay kasinlaki ng mga screen at nasa gitna nila."
-      ],
-      "ta": [
-        "**Projection:** Screen பக்கத்துடன் புதிய பிரிவு: திரையின் அளவு, ப்ரொஜெக்டர்களின் எண்ணிக்கை, overlap மற்றும் blend, த்ரோ தூரத்துடன் Panasonic PT-RZ970 லென்ஸ்கள், ஒளிர்வு மற்றும் மின் நுகர்வு, மேலும் PNG, JPEG, PSD அல்லது PDF ஆக Export.",
-        "**Grid மற்றும் நீட்டிக்கப்பட்ட திரை:** Grid இப்போது Projection இல் உள்ளது; நீட்டிக்கப்பட்ட திரையில் ப்ரொஜெக்ஷனையும் அதன் blend களையும் நேரலையாகக் காட்டும் புதிய Screen காட்சி உள்ளது.",
-        "**முகப்புத் திரை:** R-A, LED, Projection, Tools பிரிவுகளைக் கொண்ட முகப்புத் திரையில் திறக்கும் (Signal, Tools இல் உள்ளது). புதிய பதிப்புகள் Update பொத்தானுக்கு அருகில் தோன்றும்; புதுப்பிப்பதற்கு முன் R-A உங்கள் திட்டத்தைச் சேமித்து, பின்னர் நீங்கள் இருந்த இடத்திலேயே மீண்டும் திறக்கும்.",
-        "**Connection:** ஒவ்வொரு கேபிளுக்குப் பிறகும் அடுத்த RJ45 போர்ட் அதே கருவி மற்றும் அதே preset உடன் ஏற்கனவே தேர்ந்தெடுக்கப்பட்டிருக்கும், எனவே நீங்கள் தொடர்ந்து வரையலாம்; எதையும் எப்போது வேண்டுமானாலும் மாற்றலாம்.",
-        "**3D Stage:** அளவு நாடா விளிம்புகளின் எந்தப் புள்ளியிலும் மூலைகளிலும் ஒட்டிக்கொள்ளும்; வலது-கிளிக் பெட்டியில் Reset all உள்ளது, அது தேர்ந்தெடுத்த பல திரைகளுக்கும் வேலை செய்யும்; புதிய மேடை திரைகளின் அளவில், அவற்றின் நடுவில் வரும்."
-      ],
-      "te": [
-        "**Projection:** Screen పేజీతో కొత్త విభాగం: స్క్రీన్ పరిమాణం, ప్రొజెక్టర్ల సంఖ్య, overlap మరియు blend, త్రో దూరంతో Panasonic PT-RZ970 లెన్సులు, ప్రకాశం మరియు విద్యుత్ వినియోగం, అలాగే PNG, JPEG, PSD లేదా PDF కి Export.",
-        "**Grid మరియు విస్తరించిన స్క్రీన్:** Grid ఇప్పుడు Projection లో ఉంది, విస్తరించిన స్క్రీన్‌లో ప్రొజెక్షన్ మరియు దాని blend లను ప్రత్యక్షంగా చూపే కొత్త Screen వీక్షణ ఉంది.",
-        "**హోమ్ స్క్రీన్:** R-A, LED, Projection మరియు Tools విభాగాలు ఉన్న హోమ్ స్క్రీన్‌లో తెరుచుకుంటుంది (Signal, Tools లో ఉంది). కొత్త వెర్షన్లు Update బటన్ పక్కన కనిపిస్తాయి; అప్‌డేట్ చేసే ముందు R-A మీ ప్రాజెక్ట్‌ను సేవ్ చేసి, ఆ తర్వాత మీరు ఉన్న చోటే మళ్లీ తెరుస్తుంది.",
-        "**Connection:** ప్రతి కేబుల్ తర్వాత తదుపరి RJ45 పోర్ట్ అదే సాధనం మరియు అదే preset తో ఇప్పటికే ఎంచుకోబడి ఉంటుంది, కాబట్టి మీరు గీయడం కొనసాగించవచ్చు; ఎప్పుడైనా ఏదైనా మార్చవచ్చు.",
-        "**3D Stage:** కొలత టేప్ అంచుల ఏ బిందువుకైనా మరియు మూలలకు అతుక్కుంటుంది, రైట్-క్లిక్ పెట్టెలో Reset all ఉంది మరియు అది ఎంచుకున్న అనేక స్క్రీన్‌లకు పనిచేస్తుంది, కొత్త వేదిక స్క్రీన్‌ల పరిమాణంలో, వాటి మధ్యలో వస్తుంది."
-      ],
-      "mr": [
-        "**Projection:** Screen पानासह नवीन विभाग: स्क्रीनचा आकार, प्रोजेक्टरची संख्या, overlap आणि blends, थ्रो अंतरासह Panasonic PT-RZ970 चे लेन्स, प्रखरता आणि वीज वापर, तसेच PNG, JPEG, PSD किंवा PDF मध्ये Export.",
-        "**Grid आणि विस्तारित स्क्रीन:** Grid आता Projection मध्ये आहे, आणि विस्तारित स्क्रीनवर प्रोजेक्शन व त्याचे blends थेट दाखवणारे नवीन Screen दृश्य आहे.",
-        "**होम स्क्रीन:** R-A, LED, Projection आणि Tools विभाग असलेल्या होम स्क्रीनवर उघडते (Signal, Tools मध्ये आहे). नवीन आवृत्त्या Update बटणाशेजारी दिसतात; अपडेट करण्यापूर्वी R-A तुमचा प्रकल्प सेव्ह करते आणि नंतर तुम्ही जिथे होता तिथेच तो पुन्हा उघडते.",
-        "**Connection:** प्रत्येक केबलनंतर पुढचा RJ45 पोर्ट त्याच टूल आणि त्याच preset सह आधीच निवडलेला असतो, म्हणजे तुम्ही काढणे चालू ठेवू शकता; कधीही काहीही बदलता येते.",
-        "**3D Stage:** मोजपट्टी कडांच्या कोणत्याही बिंदूला आणि कोपऱ्यांना चिकटते, राइट-क्लिक बॉक्समध्ये Reset all आहे आणि तो निवडलेल्या अनेक स्क्रीनसाठी चालतो, आणि नवीन स्टेज स्क्रीनच्या आकाराचा, त्यांच्या मध्यभागी येतो."
-      ],
-      "da": [
-        "**Projection:** ny sektion med siden Screen: skærmstørrelse, antal projektorer, overlap og blends, objektiverne til Panasonic PT-RZ970 med projektionsafstanden, lysstyrken og strømforbruget, samt Export til PNG, JPEG, PSD eller PDF.",
-        "**Grid og udvidet skærm:** Grid ligger nu i Projection, og den udvidede skærm har den nye visning Screen med projektionen og dens blends live.",
-        "**Startskærm:** R-A åbner på en startskærm med sektionerne LED, Projection og Tools (Signal ligger i Tools). Nye versioner vises ved siden af knappen Update; før opdateringen gemmer R-A dit projekt og åbner det derefter igen, hvor du var.",
-        "**Connection:** efter hvert kabel er den næste RJ45-port allerede valgt, med samme værktøj og samme preset, så du kan fortsætte med at tegne; du kan ændre alt når som helst.",
-        "**3D Stage:** målebåndet fanger ethvert punkt på kanterne og hjørnerne, højreklik-boksen har Reset all og virker på flere valgte skærme, og en ny scene får skærmenes størrelse, centreret ud for dem."
-      ],
-      "nb": [
-        "**Projection:** ny seksjon med siden Screen: skjermstørrelse, antall projektorer, overlap og blends, objektivene til Panasonic PT-RZ970 med projeksjonsavstanden, lysstyrken og strømforbruket, samt Export til PNG, JPEG, PSD eller PDF.",
-        "**Grid og utvidet skjerm:** Grid ligger nå i Projection, og den utvidede skjermen har den nye visningen Screen med projeksjonen og blendene live.",
-        "**Startskjerm:** R-A åpner på en startskjerm med seksjonene LED, Projection og Tools (Signal ligger i Tools). Nye versjoner vises ved siden av knappen Update; før oppdateringen lagrer R-A prosjektet ditt og åpner det deretter igjen der du var.",
-        "**Connection:** etter hver kabel er neste RJ45-port allerede valgt, med samme verktøy og samme preset, slik at du kan fortsette å tegne; du kan endre alt når som helst.",
-        "**3D Stage:** målebåndet fester seg til ethvert punkt på kantene og til hjørnene, høyreklikkboksen har Reset all og virker på flere valgte skjermer, og en ny scene får skjermenes størrelse, sentrert etter dem."
-      ],
-      "lt": [
-        "**Projection:** naujas skyrius su puslapiu Screen: ekrano dydis, projektorių skaičius, overlap ir blend, Panasonic PT-RZ970 objektyvai su projekcijos atstumu, ryškumas ir elektros sąnaudos, taip pat Export į PNG, JPEG, PSD arba PDF.",
-        "**Grid ir išplėstinis ekranas:** Grid dabar yra Projection, o išplėstinis ekranas turi naują vaizdą Screen su projekcija ir jos blend tiesiogiai.",
-        "**Pradžios ekranas:** R-A atsidaro pradžios ekrane su skyriais LED, Projection ir Tools (Signal yra Tools). Naujos versijos rodomos šalia mygtuko Update; prieš atnaujindama R-A įrašo jūsų projektą ir paskui vėl jį atidaro ten, kur buvote.",
-        "**Connection:** po kiekvieno kabelio kitas RJ45 prievadas jau pasirinktas, su tuo pačiu įrankiu ir tuo pačiu preset, kad galėtumėte toliau piešti; bet ką galima pakeisti bet kada.",
-        "**3D Stage:** matavimo juosta prilimpa prie bet kurio kraštų taško ir prie kampų, dešiniojo spustelėjimo langelyje yra Reset all ir jis veikia keliems pasirinktiems ekranams, o nauja scena sukuriama ekranų dydžio, jų viduryje."
-      ],
-      "et": [
-        "**Projection:** uus jaotis lehega Screen: ekraani suurus, projektorite arv, overlap ja blendid, Panasonic PT-RZ970 objektiivid koos projektsioonikaugusega, heledus ja voolutarve ning Export PNG-, JPEG-, PSD- või PDF-vormingusse.",
-        "**Grid ja laiendatud ekraan:** Grid on nüüd Projectionis ja laiendatud ekraanil on uus vaade Screen, kus projektsioon ja selle blendid on näha otse.",
-        "**Avakuva:** R-A avaneb avakuval, kus on jaotised LED, Projection ja Tools (Signal on Toolsis). Uued versioonid ilmuvad nupu Update kõrvale; enne uuendamist salvestab R-A teie projekti ja avab selle siis uuesti seal, kus te olite.",
-        "**Connection:** pärast iga kaablit on järgmine RJ45-port juba valitud sama tööriista ja sama presetiga, et saaksite edasi joonistada; kõike saab igal ajal muuta.",
-        "**3D Stage:** mõõdulint haakub servade mis tahes punkti ja nurkade külge, paremklõpsu kastis on Reset all ja see töötab mitme valitud ekraani puhul ning uus lava tuleb ekraanide suuruses, nende keskele."
-      ],
-      "sk": [
-        "**Projection:** nová sekcia so stránkou Screen: veľkosť plátna, počet projektorov, overlap a blendy, objektívy Panasonic PT-RZ970 s projekčnou vzdialenosťou, jas a spotreba elektriny a tiež Export do PNG, JPEG, PSD alebo PDF.",
-        "**Grid a rozšírená obrazovka:** Grid je teraz v Projection a rozšírená obrazovka má nové zobrazenie Screen s projekciou a jej blendmi naživo.",
-        "**Úvodná obrazovka:** R-A sa otvorí na úvodnej obrazovke so sekciami LED, Projection a Tools (Signal je v Tools). Nové verzie sa zobrazujú vedľa tlačidla Update; pred aktualizáciou R-A uloží váš projekt a potom ho znova otvorí tam, kde ste boli.",
-        "**Connection:** po každom kábli je ďalší port RJ45 už vybraný, s tým istým nástrojom a tým istým presetom, aby ste mohli ďalej kresliť; čokoľvek môžete kedykoľvek zmeniť.",
-        "**3D Stage:** zvinovací meter sa prichytí k ľubovoľnému bodu hrán aj k rohom, okno pravého kliknutia má Reset all a funguje pre viac vybraných obrazoviek a nové pódium má veľkosť obrazoviek a je v ich strede."
-      ],
-      "bg": [
-        "**Projection:** нов раздел със страницата Screen: размер на екрана, брой проектори, overlap и blends, обективите на Panasonic PT-RZ970 с проекционното разстояние, яркостта и консумацията на ток, както и Export в PNG, JPEG, PSD или PDF.",
-        "**Grid и разширен екран:** Grid вече е в Projection, а разширеният екран има новия изглед Screen с проекцията и нейните blends на живо.",
-        "**Начален екран:** R-A се отваря на начален екран с разделите LED, Projection и Tools (Signal е в Tools). Новите версии се появяват до бутона Update; преди обновяването R-A запазва проекта ви и след това го отваря отново там, където бяхте.",
-        "**Connection:** след всеки кабел следващият порт RJ45 вече е избран, със същия инструмент и същия preset, за да продължите да рисувате; можете да промените всичко по всяко време.",
-        "**3D Stage:** ролетката залепва за всяка точка от ръбовете и за ъглите, полето на десния бутон има Reset all и работи за няколко избрани екрана, а новата сцена идва с размера на екраните, центрирана спрямо тях."
-      ],
-      "sr": [
-        "**Projection:** нови одељак са страницом Screen: величина екрана, број пројектора, overlap и blends, објективи за Panasonic PT-RZ970 са растојањем пројекције, осветљеност и потрошња струје, као и Export у PNG, JPEG, PSD или PDF.",
-        "**Grid и проширени екран:** Grid је сада у Projection, а проширени екран има нови приказ Screen, са пројекцијом и њеним blends уживо.",
-        "**Почетни екран:** R-A се отвара на почетном екрану са одељцима LED, Projection и Tools (Signal је у Tools). Нове верзије се појављују поред дугмета Update; пре ажурирања R-A чува ваш пројекат, а затим га поново отвара тамо где сте били.",
-        "**Connection:** после сваког кабла следећи RJ45 порт је већ изабран, са истим алатом и истим preset, да бисте наставили да цртате; било шта можете да промените у било ком тренутку.",
-        "**3D Stage:** метар се лепи за било коју тачку ивица и за углове, поље десног клика има Reset all и ради за више изабраних екрана, а нова бина долази у величини екрана, у њиховом средишту."
-      ],
-      "hr": [
-        "**Projection:** novi odjeljak sa stranicom Screen: veličina platna, broj projektora, overlap i blendovi, objektivi za Panasonic PT-RZ970 s udaljenošću projekcije, svjetlina i potrošnja struje te Export u PNG, JPEG, PSD ili PDF.",
-        "**Grid i prošireni zaslon:** Grid je sada u Projection, a prošireni zaslon ima novi prikaz Screen s projekcijom i njezinim blendovima uživo.",
-        "**Početni zaslon:** R-A se otvara na početnom zaslonu s odjeljcima LED, Projection i Tools (Signal je u Tools). Nove verzije pojavljuju se pokraj gumba Update; prije ažuriranja R-A sprema vaš projekt, a zatim ga ponovno otvara ondje gdje ste bili.",
-        "**Connection:** nakon svakog kabela sljedeći RJ45 priključak već je odabran, s istim alatom i istim presetom, kako biste nastavili crtati; bilo što možete promijeniti u bilo kojem trenutku.",
-        "**3D Stage:** metar se lijepi za bilo koju točku rubova i za kutove, okvir desnog klika ima Reset all i radi za više odabranih zaslona, a nova pozornica dolazi u veličini zaslona, u njihovoj sredini."
-      ],
-      "gu": [
-        "**Projection:** Screen પેજ સાથે નવો વિભાગ: સ્ક્રીનનું કદ, પ્રોજેક્ટરની સંખ્યા, overlap અને blends, થ્રો અંતર સાથે Panasonic PT-RZ970ના લેન્સ, તેજ અને વીજ વપરાશ, તેમ જ PNG, JPEG, PSD અથવા PDFમાં Export.",
-        "**Grid અને વિસ્તૃત સ્ક્રીન:** Grid હવે Projectionમાં છે, અને વિસ્તૃત સ્ક્રીનમાં પ્રોજેક્શન અને તેના blends લાઇવ બતાવતો નવો Screen વ્યૂ છે.",
-        "**હોમ સ્ક્રીન:** R-A, LED, Projection અને Tools વિભાગોવાળી હોમ સ્ક્રીન પર ખૂલે છે (Signal, Toolsમાં છે). નવી આવૃત્તિઓ Update બટનની બાજુમાં દેખાય છે; અપડેટ પહેલાં R-A તમારો પ્રોજેક્ટ સેવ કરે છે અને પછી તમે જ્યાં હતા ત્યાં જ તેને ફરી ખોલે છે.",
-        "**Connection:** દરેક કેબલ પછી આગળનો RJ45 પોર્ટ એ જ ટૂલ અને એ જ preset સાથે પહેલેથી પસંદ થયેલો હોય છે, જેથી તમે દોરવાનું ચાલુ રાખી શકો; ક્યારેય પણ કંઈ પણ બદલી શકો છો.",
-        "**3D Stage:** માપપટ્ટી કિનારીઓના કોઈ પણ બિંદુ અને ખૂણાઓ સાથે ચોંટી જાય છે, રાઇટ-ક્લિક બોક્સમાં Reset all છે અને તે પસંદ કરેલી ઘણી સ્ક્રીન માટે કામ કરે છે, અને નવો સ્ટેજ સ્ક્રીનના કદનો, તેમની વચ્ચે આવે છે."
-      ],
-      "pa": [
-        "**Projection:** Screen ਪੰਨੇ ਵਾਲਾ ਨਵਾਂ ਭਾਗ: ਸਕ੍ਰੀਨ ਦਾ ਆਕਾਰ, ਪ੍ਰੋਜੈਕਟਰਾਂ ਦੀ ਗਿਣਤੀ, overlap ਅਤੇ blends, ਥ੍ਰੋ ਦੂਰੀ ਸਮੇਤ Panasonic PT-RZ970 ਦੇ ਲੈਂਜ਼, ਚਮਕ ਅਤੇ ਬਿਜਲੀ ਦੀ ਖਪਤ, ਨਾਲ ਹੀ PNG, JPEG, PSD ਜਾਂ PDF ਵਿੱਚ Export।",
-        "**Grid ਅਤੇ ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ:** Grid ਹੁਣ Projection ਵਿੱਚ ਹੈ, ਅਤੇ ਵਿਸਤ੍ਰਿਤ ਸਕ੍ਰੀਨ ਵਿੱਚ ਨਵਾਂ Screen ਵਿਊ ਹੈ, ਜੋ ਪ੍ਰੋਜੈਕਸ਼ਨ ਅਤੇ ਇਸਦੇ blends ਲਾਈਵ ਦਿਖਾਉਂਦਾ ਹੈ।",
-        "**ਹੋਮ ਸਕ੍ਰੀਨ:** R-A ਇੱਕ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ ਜਿਸ ਵਿੱਚ LED, Projection ਅਤੇ Tools ਭਾਗ ਹਨ (Signal, Tools ਵਿੱਚ ਹੈ)। ਨਵੇਂ ਵਰਜਨ Update ਬਟਨ ਦੇ ਕੋਲ ਦਿਖਦੇ ਹਨ; ਅੱਪਡੇਟ ਤੋਂ ਪਹਿਲਾਂ R-A ਤੁਹਾਡਾ ਪ੍ਰੋਜੈਕਟ ਸੇਵ ਕਰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਉਸਨੂੰ ਉੱਥੇ ਹੀ ਖੋਲ੍ਹਦਾ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਸੀ।",
-        "**Connection:** ਹਰ ਕੇਬਲ ਤੋਂ ਬਾਅਦ ਅਗਲਾ RJ45 ਪੋਰਟ ਉਸੇ ਟੂਲ ਅਤੇ ਉਸੇ preset ਨਾਲ ਪਹਿਲਾਂ ਹੀ ਚੁਣਿਆ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਡਰਾਅ ਕਰਦੇ ਰਹੋ; ਤੁਸੀਂ ਕਦੇ ਵੀ ਕੁਝ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ।",
-        "**3D Stage:** ਮਾਪਣ ਵਾਲੀ ਟੇਪ ਕਿਨਾਰਿਆਂ ਦੇ ਕਿਸੇ ਵੀ ਬਿੰਦੂ ਅਤੇ ਕੋਨਿਆਂ ਨਾਲ ਚਿਪਕ ਜਾਂਦੀ ਹੈ, ਰਾਈਟ-ਕਲਿੱਕ ਬਾਕਸ ਵਿੱਚ Reset all ਹੈ ਅਤੇ ਇਹ ਕਈ ਚੁਣੀਆਂ ਸਕ੍ਰੀਨਾਂ 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ, ਅਤੇ ਨਵਾਂ ਸਟੇਜ ਸਕ੍ਰੀਨਾਂ ਦੇ ਆਕਾਰ ਦਾ, ਉਹਨਾਂ ਦੇ ਵਿਚਕਾਰ ਆਉਂਦਾ ਹੈ।"
-      ],
-      "kn": [
-        "**Projection:** Screen ಪುಟದೊಂದಿಗೆ ಹೊಸ ವಿಭಾಗ: ಪರದೆಯ ಗಾತ್ರ, ಪ್ರೊಜೆಕ್ಟರ್‌ಗಳ ಸಂಖ್ಯೆ, overlap ಮತ್ತು blend, ಥ್ರೋ ದೂರದೊಂದಿಗೆ Panasonic PT-RZ970 ಲೆನ್ಸ್‌ಗಳು, ಪ್ರಕಾಶ ಮತ್ತು ವಿದ್ಯುತ್ ಬಳಕೆ, ಜೊತೆಗೆ PNG, JPEG, PSD ಅಥವಾ PDF ಗೆ Export.",
-        "**Grid ಮತ್ತು ವಿಸ್ತೃತ ಪರದೆ:** Grid ಈಗ Projection ನಲ್ಲಿದೆ, ಮತ್ತು ವಿಸ್ತೃತ ಪರದೆಯಲ್ಲಿ ಪ್ರೊಜೆಕ್ಷನ್ ಹಾಗೂ ಅದರ blend ಗಳನ್ನು ನೇರವಾಗಿ ತೋರಿಸುವ ಹೊಸ Screen ನೋಟವಿದೆ.",
-        "**ಮುಖಪುಟ ಪರದೆ:** R-A, LED, Projection ಮತ್ತು Tools ವಿಭಾಗಗಳಿರುವ ಮುಖಪುಟ ಪರದೆಯಲ್ಲಿ ತೆರೆಯುತ್ತದೆ (Signal, Tools ನಲ್ಲಿದೆ). ಹೊಸ ಆವೃತ್ತಿಗಳು Update ಬಟನ್ ಪಕ್ಕದಲ್ಲಿ ಕಾಣುತ್ತವೆ; ನವೀಕರಿಸುವ ಮೊದಲು R-A ನಿಮ್ಮ ಯೋಜನೆಯನ್ನು ಉಳಿಸುತ್ತದೆ, ನಂತರ ನೀವು ಇದ್ದ ಸ್ಥಳದಲ್ಲೇ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ.",
-        "**Connection:** ಪ್ರತಿ ಕೇಬಲ್ ನಂತರ ಮುಂದಿನ RJ45 ಪೋರ್ಟ್ ಅದೇ ಉಪಕರಣ ಮತ್ತು ಅದೇ preset ಜೊತೆಗೆ ಈಗಾಗಲೇ ಆಯ್ಕೆಯಾಗಿರುತ್ತದೆ, ಹೀಗಾಗಿ ನೀವು ಚಿತ್ರಿಸುವುದನ್ನು ಮುಂದುವರಿಸಬಹುದು; ಯಾವಾಗ ಬೇಕಾದರೂ ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಬಹುದು.",
-        "**3D Stage:** ಅಳತೆ ಟೇಪ್ ಅಂಚುಗಳ ಯಾವುದೇ ಬಿಂದುವಿಗೆ ಮತ್ತು ಮೂಲೆಗಳಿಗೆ ಅಂಟಿಕೊಳ್ಳುತ್ತದೆ, ರೈಟ್-ಕ್ಲಿಕ್ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ Reset all ಇದೆ ಮತ್ತು ಅದು ಆಯ್ಕೆ ಮಾಡಿದ ಹಲವು ಪರದೆಗಳಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಹಾಗೂ ಹೊಸ ವೇದಿಕೆ ಪರದೆಗಳ ಗಾತ್ರದಲ್ಲಿ, ಅವುಗಳ ಮಧ್ಯದಲ್ಲಿ ಬರುತ್ತದೆ."
-      ],
-      "ne": [
-        "**Projection:** Screen पृष्ठसहितको नयाँ खण्ड: स्क्रिनको आकार, प्रोजेक्टरको संख्या, overlap र blends, थ्रो दूरीसहित Panasonic PT-RZ970 का लेन्सहरू, उज्यालोपन र बिजुली खपत, साथै PNG, JPEG, PSD वा PDF मा Export।",
-        "**Grid र विस्तारित स्क्रिन:** Grid अब Projection मा छ, र विस्तारित स्क्रिनमा प्रोजेक्सन र यसका blends प्रत्यक्ष देखाउने नयाँ Screen दृश्य छ।",
-        "**गृह स्क्रिन:** R-A, LED, Projection र Tools खण्डहरू भएको गृह स्क्रिनमा खुल्छ (Signal, Tools मा छ)। नयाँ संस्करणहरू Update बटनको छेउमा देखिन्छन्; अद्यावधिक गर्नुअघि R-A ले तपाईंको परियोजना सेभ गर्छ र त्यसपछि तपाईं जहाँ हुनुहुन्थ्यो त्यहीँ फेरि खोल्छ।",
-        "**Connection:** हरेक केबलपछि अर्को RJ45 पोर्ट उही उपकरण र उही preset सँग पहिल्यै छानिएको हुन्छ, ताकि तपाईं कोर्न जारी राख्न सक्नुहुन्छ; जुनसुकै बेला जे पनि बदल्न सकिन्छ।",
-        "**3D Stage:** नाप्ने टेप किनाराको कुनै पनि बिन्दु र कुनाहरूमा टाँसिन्छ, दायाँ-क्लिक बाकसमा Reset all छ र यो छानिएका धेरै स्क्रिनमा काम गर्छ, र नयाँ स्टेज स्क्रिनहरूको आकारमा, तिनीहरूको बीचमा आउँछ।"
-      ],
-      "km": [
-        "**Projection:** ផ្នែកថ្មីដែលមានទំព័រ Screen៖ ទំហំអេក្រង់ ចំនួនម៉ាស៊ីនបញ្ចាំង overlap និង blend កញ្ចក់របស់ Panasonic PT-RZ970 ជាមួយចម្ងាយបញ្ចាំង ពន្លឺ និងការប្រើប្រាស់អគ្គិសនី ព្រមទាំង Export ទៅ PNG, JPEG, PSD ឬ PDF។",
-        "**Grid និងអេក្រង់ពង្រីក:** ឥឡូវ Grid នៅក្នុង Projection ហើយអេក្រង់ពង្រីកមានទិដ្ឋភាព Screen ថ្មី ដែលបង្ហាញការបញ្ចាំង និង blend របស់វាផ្ទាល់។",
-        "**អេក្រង់ដើម:** R-A បើកនៅអេក្រង់ដើមដែលមានផ្នែក LED, Projection និង Tools (Signal នៅក្នុង Tools)។ កំណែថ្មីបង្ហាញនៅក្បែរប៊ូតុង Update ហើយមុនពេលធ្វើបច្ចុប្បន្នភាព R-A រក្សាទុកគម្រោងរបស់អ្នក រួចបើកវាឡើងវិញនៅកន្លែងដែលអ្នកនៅ។",
-        "**Connection:** បន្ទាប់ពីខ្សែនីមួយៗ ច្រក RJ45 បន្ទាប់ត្រូវបានជ្រើសរួចជាស្រេច ជាមួយឧបករណ៍ដដែល និង preset ដដែល ដើម្បីឱ្យអ្នកគូរបន្ត ហើយអ្នកអាចផ្លាស់ប្តូរអ្វីៗបានគ្រប់ពេល។",
-        "**3D Stage:** ខ្សែវាស់ជាប់នឹងចំណុចណាមួយនៃគែម និងនៅជ្រុង ប្រអប់ចុចខាងស្តាំមាន Reset all ហើយប្រើបានសម្រាប់អេក្រង់ច្រើនដែលបានជ្រើស ហើយឆាកថ្មីមានទំហំស្មើអេក្រង់ នៅចំកណ្តាលពួកវា។"
-      ],
-      "kk": [
-        "**Projection:** Screen беті бар жаңа бөлім: экран өлшемі, проекторлар саны, overlap және blends, проекция қашықтығымен бірге Panasonic PT-RZ970 объективтері, жарықтық және электр тұтынуы, сондай-ақ PNG, JPEG, PSD немесе PDF пішіміне Export.",
-        "**Grid және кеңейтілген экран:** Grid енді Projection ішінде, ал кеңейтілген экранда проекция мен оның blends тікелей көрсетілетін жаңа Screen көрінісі бар.",
-        "**Бастапқы экран:** R-A LED, Projection және Tools бөлімдері бар бастапқы экранда ашылады (Signal Tools ішінде). Жаңа нұсқалар Update түймесінің жанында көрінеді; жаңартудан бұрын R-A жобаңызды сақтайды, содан кейін оны сіз болған жерде қайта ашады.",
-        "**Connection:** әр кабельден кейін келесі RJ45 порты сол құралмен және сол preset-пен алдын ала таңдалып тұрады, сондықтан сызуды жалғастыра бересіз; кез келгенін кез келген уақытта өзгерте аласыз.",
-        "**3D Stage:** өлшеуіш таспа жиектердің кез келген нүктесіне және бұрыштарға жабысады, оң жақ шерту терезесінде Reset all бар және ол бірнеше таңдалған экранға жұмыс істейді, ал жаңа сахна экрандардың өлшемінде, олардың ортасында пайда болады."
-      ],
-      "uz": [
-        "**Projection:** Screen sahifali yangi bo‘lim: ekran o‘lchami, proyektorlar soni, overlap va blendlar, proyeksiya masofasi bilan Panasonic PT-RZ970 obyektivlari, yorqinlik va elektr sarfi, shuningdek PNG, JPEG, PSD yoki PDF’ga Export.",
-        "**Grid va kengaytirilgan ekran:** Grid endi Projection’da, kengaytirilgan ekranda esa proyeksiya va uning blendlarini jonli ko‘rsatadigan yangi Screen ko‘rinishi bor.",
-        "**Bosh ekran:** R-A LED, Projection va Tools bo‘limlari bo‘lgan bosh ekranda ochiladi (Signal Tools’da). Yangi versiyalar Update tugmasi yonida ko‘rinadi; yangilashdan oldin R-A loyihangizni saqlaydi va keyin uni siz turgan joyda qayta ochadi.",
-        "**Connection:** har bir kabeldan keyin keyingi RJ45 port o‘sha asbob va o‘sha preset bilan allaqachon tanlangan bo‘ladi, shuning uchun chizishda davom etasiz; istalgan narsani istalgan vaqtda o‘zgartirishingiz mumkin.",
-        "**3D Stage:** o‘lchov lentasi qirralarning istalgan nuqtasiga va burchaklarga yopishadi, o‘ng tugma oynasida Reset all bor va u bir nechta tanlangan ekranlar uchun ishlaydi, yangi sahna esa ekranlar o‘lchamida, ularning o‘rtasida paydo bo‘ladi."
-      ],
-      "am": [
-        "**Projection:** Screen ገጽ ያለው አዲስ ክፍል፦ የማያ መጠን፣ የፕሮጀክተሮች ብዛት፣ overlap እና blend፣ የPanasonic PT-RZ970 ሌንሶች ከመወርወሪያ ርቀት ጋር፣ ብሩህነት እና የኤሌክትሪክ ፍጆታ፣ እንዲሁም ወደ PNG፣ JPEG፣ PSD ወይም PDF Export።",
-        "**Grid እና የተዘረጋው ማያ:** Grid አሁን በProjection ውስጥ ነው፣ የተዘረጋው ማያም ፕሮጀክሽኑን እና blendዎቹን በቀጥታ የሚያሳይ አዲስ Screen እይታ አለው።",
-        "**የመነሻ ማያ:** R-A የLED፣ Projection እና Tools ክፍሎች ባሉት የመነሻ ማያ ላይ ይከፈታል (Signal በTools ውስጥ ነው)። አዳዲስ ስሪቶች ከUpdate አዝራሩ አጠገብ ይታያሉ፤ ከማዘመኑ በፊት R-A ፕሮጀክትዎን ያስቀምጣል፣ ከዚያም ባሉበት ቦታ እንደገና ይከፍተዋል።",
-        "**Connection:** ከእያንዳንዱ ገመድ በኋላ ቀጣዩ RJ45 ወደብ በዚያው መሣሪያ እና በዚያው preset አስቀድሞ ተመርጦ ይቆያል፣ ስለዚህ መሳልዎን መቀጠል ይችላሉ፤ ማንኛውንም ነገር በማንኛውም ጊዜ መቀየር ይችላሉ።",
-        "**3D Stage:** የመለኪያ ቴፑ ከጠርዞቹ ማንኛውም ነጥብ እና ከማዕዘኖቹ ጋር ይጣበቃል፣ የቀኝ ጠቅታ ሳጥኑ Reset all አለው እና ለብዙ የተመረጡ ማያዎች ይሠራል፣ አዲሱ መድረክም በማያዎቹ መጠን በመሃላቸው ይመጣል።"
-      ],
-      "sl": [
-        "**Projection:** nov razdelek s stranjo Screen: velikost platna, število projektorjev, overlap in blendi, objektivi za Panasonic PT-RZ970 z razdaljo projekcije, svetlost in poraba elektrike ter Export v PNG, JPEG, PSD ali PDF.",
-        "**Grid in razširjeni zaslon:** Grid je zdaj v Projection, razširjeni zaslon pa ima nov pogled Screen s projekcijo in njenimi blendi v živo.",
-        "**Začetni zaslon:** R-A se odpre na začetnem zaslonu z razdelki LED, Projection in Tools (Signal je v Tools). Nove različice se prikažejo ob gumbu Update; pred posodobitvijo R-A shrani vaš projekt in ga nato znova odpre tam, kjer ste bili.",
-        "**Connection:** po vsakem kablu so naslednja vrata RJ45 že izbrana, z istim orodjem in istim presetom, da lahko nadaljujete z risanjem; karkoli lahko kadarkoli spremenite.",
-        "**3D Stage:** merilni trak se pripne na katero koli točko robov in na vogale, okno desnega klika ima Reset all in deluje za več izbranih zaslonov, nov oder pa pride v velikosti zaslonov, na sredini med njimi."
-      ],
-      "kab": [
-        "**Projection:** tigezmi tamaynutt s usebter Screen: tiddi n ugdil, amḍan n yiprojecteurs, overlap d blend, tilentiyin n Panasonic PT-RZ970 d ubeɛɛed n usenɛet, tafat d trisiti yettwaseqdacen, akked Export ɣer PNG, JPEG, PSD neɣ PDF.",
-        "**Grid d ugdil yettwasmeɣren:** Grid tura atan deg Projection, ugdil yettwasmeɣren yesɛa tamuɣli tamaynutt Screen, s usenɛet d yiblend-is srid.",
-        "**Agdil n tazwara:** R-A yettweldi ɣef ugdil n tazwara s tgezmiwin LED, Projection d Tools (Signal atan deg Tools). Ileqman imaynuten ttbanen ɣer yidis n tqeffalt Update; send aleqqem, R-A ad isekles asenfar-ik, syin ad t-yeldi tikkelt nniḍen anda tellid.",
-        "**Connection:** deffir yal akabl, tawwurt RJ45 i d-iteddun tettwafren yakan, s yiwen n ufecku d yiwen n preset, akken ad tkemmleḍ asuneɣ; tzemreḍ ad tbeddleḍ kullec melmi i tebɣiḍ.",
-        "**3D Stage:** tasfift n uktazal tetteṭṭef deg yal tanqiḍt n yiran d tiɣmar, tanaka n usiti ayeffus tesɛa Reset all u tleḥḥu i kra n yigdilen yettwafernen, asayes amaynut ad d-yili s tiddi n yigdilen, deg tlemmast-nsen."
       ]
     }
   }
