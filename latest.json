@@ -1,9 +1,65 @@
 {
-  "version": "3.1.4",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.4/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v3.1.4/RAGrid-Mac.dmg",
+  "version": "4.0.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.0.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.0.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.0.0": {
+      "en": [
+        "**3D Stage:** the new Projection tool to build the whole show in 3D, with real-scale screens (flat, curved, rooms, domes, buildings), projectors with their real lenses, ready-made demo scenes, a library of structures, layers and undo.",
+        "**Video:** the 3D Stage plays the content on the screens, including HAP and DXV, for a quick preview.",
+        "**Remote control:** control R-A Grid from Bitfocus Companion and OSC.",
+        "**LED:** compatible LED controllers and floor plans imported from DWG files."
+      ],
+      "pt": [
+        "**3D Stage:** a nova ferramenta da Projection para montar o show inteiro em 3D, com telas em escala real (plana, curva, salas, domos, prédios), projetores com as lentes reais, cenas de demonstração prontas, biblioteca de estruturas, camadas e desfazer.",
+        "**Vídeo:** o 3D Stage toca o conteúdo nas telas, incluindo HAP e DXV, para uma prévia rápida.",
+        "**Controle remoto:** controle o R-A Grid pelo Bitfocus Companion e por OSC.",
+        "**LED:** controladoras de LED compatíveis e plantas importadas de arquivos DWG."
+      ],
+      "es": [
+        "**3D Stage:** la nueva herramienta de Projection para montar todo el show en 3D, con pantallas a escala real (plana, curva, salas, domos, edificios), proyectores con sus lentes reales, escenas de demostración listas, biblioteca de estructuras, capas y deshacer.",
+        "**Vídeo:** el 3D Stage reproduce el contenido en las pantallas, incluidos HAP y DXV, para una vista previa rápida.",
+        "**Control remoto:** controla R-A Grid desde Bitfocus Companion y por OSC.",
+        "**LED:** controladoras LED compatibles y planos importados desde archivos DWG."
+      ],
+      "fr": [
+        "**3D Stage :** le nouvel outil de Projection pour monter tout le show en 3D, avec des écrans à l'échelle réelle (plat, courbe, salles, dômes, bâtiments), des projecteurs avec leurs vraies optiques, des scènes de démonstration prêtes, une bibliothèque de structures, des calques et l'annulation.",
+        "**Vidéo :** le 3D Stage lit le contenu sur les écrans, y compris HAP et DXV, pour un aperçu rapide.",
+        "**Télécommande :** pilotez R-A Grid depuis Bitfocus Companion et par OSC.",
+        "**LED :** contrôleurs LED compatibles et plans importés depuis des fichiers DWG."
+      ],
+      "de": [
+        "**3D Stage:** das neue Projection-Werkzeug, um die ganze Show in 3D aufzubauen, mit Leinwänden im Originalmaßstab (flach, gebogen, Räume, Kuppeln, Gebäude), Projektoren mit ihren echten Objektiven, fertigen Demo-Szenen, einer Bibliothek von Strukturen, Ebenen und Rückgängig.",
+        "**Video:** das 3D Stage spielt den Inhalt auf den Leinwänden ab, auch HAP und DXV, für eine schnelle Vorschau.",
+        "**Fernsteuerung:** steuern Sie R-A Grid über Bitfocus Companion und per OSC.",
+        "**LED:** kompatible LED-Controller und aus DWG-Dateien importierte Grundrisse."
+      ],
+      "it": [
+        "**3D Stage:** il nuovo strumento di Projection per montare tutto lo show in 3D, con schermi in scala reale (piano, curvo, sale, cupole, edifici), proiettori con le loro ottiche reali, scene dimostrative pronte, libreria di strutture, livelli e annulla.",
+        "**Video:** il 3D Stage riproduce il contenuto sugli schermi, inclusi HAP e DXV, per un'anteprima rapida.",
+        "**Controllo remoto:** controlla R-A Grid da Bitfocus Companion e tramite OSC.",
+        "**LED:** controller LED compatibili e planimetrie importate da file DWG."
+      ],
+      "ja": [
+        "**3D Stage:** ショー全体を3Dで組み立てる Projection の新ツール。実寸のスクリーン(平面、曲面、ホール、ドーム、建物)、実際のレンズを持つプロジェクター、すぐ使えるデモシーン、構造物ライブラリ、レイヤー、元に戻す機能に対応。",
+        "**ビデオ:** 3D Stage はスクリーン上にコンテンツを再生します(HAP と DXV を含む)。素早いプレビューに便利です。",
+        "**リモートコントロール:** Bitfocus Companion と OSC から R-A Grid を操作できます。",
+        "**LED:** 対応する LED コントローラーと、DWG ファイルから読み込んだ平面図。"
+      ],
+      "zh-Hans": [
+        "**3D Stage:** Projection 的新工具,可在 3D 中搭建整场演出,支持实际比例的屏幕(平面、弧形、房间、穹顶、建筑)、带真实镜头的投影机、现成的演示场景、结构库、图层和撤销。",
+        "**视频:** 3D Stage 可在屏幕上播放内容,包括 HAP 和 DXV,方便快速预览。",
+        "**远程控制:** 可通过 Bitfocus Companion 和 OSC 控制 R-A Grid。",
+        "**LED:** 兼容的 LED 控制器,以及从 DWG 文件导入的平面图。"
+      ],
+      "ru": [
+        "**3D Stage:** новый инструмент Projection для сборки всего шоу в 3D: экраны в реальном масштабе (плоские, изогнутые, залы, купола, здания), проекторы с настоящими объективами, готовые демо-сцены, библиотека конструкций, слои и отмена.",
+        "**Видео:** 3D Stage воспроизводит контент на экранах, включая HAP и DXV, для быстрого просмотра.",
+        "**Дистанционное управление:** управляйте R-A Grid через Bitfocus Companion и по OSC.",
+        "**LED:** совместимые LED-контроллеры и планы, импортированные из файлов DWG."
+      ]
+    },
     "3.1.4": {
       "en": [
         "**Screen:** with one projector, drag the projector in the 3D drawing to change the distance, or click it and turn the mouse wheel to change the zoom. The light that passes the screen now reaches the floor.",
@@ -726,368 +782,6 @@
         "**Screen:** s yiwen n uprojektur, unuɣ yettezzi s 3D, s ugdil ɣef sin n tripod, truss, akal d uɣrab n deffir. Tankult tamaynutt Image vs screen tesskanay amek tettemṣada tugna d ugdil.",
         "**Throw:** ineccaben ɣef yidisan i sin n ufeggag n tugna d zoom, u tugna tebda s Width. Blend yezmer ad yettwaru deg Properties, s % neɣ px.",
         "**Tutlayin:** iḍrisen imeẓyanen deg 31 n tutlayin, i wakken aḥric Electrical d tibzimin-nniḍen ad mmṣadan deg yal tutlayt."
-      ]
-    },
-    "3.1.2": {
-      "en": [
-        "**Throw:** new Projector switch: Generic, to type the throw ratio from the spec sheet (the same number at both ends is a fixed lens), or Database, with the Panasonic PT-RZ970 lenses by group. New projects start on Generic, and Reset brings both sides back.",
-        "**Properties:** a single Step box for Width and Height, to the right of the two lines.",
-        "**Shortcuts:** the Projection top bar now has the Shortcuts menu, between Settings and Help, as in the LED.",
-        "**Projection:** the project remembers the open tab (Screen or Grid) and reopens on it, and the Screen page has the margins of the Grid, with more room for the Throw."
-      ],
-      "pt": [
-        "**Throw:** chave nova do projetor: Generic, para digitar o throw ratio da ficha técnica (o mesmo número nas duas pontas é uma lente fixa), ou Database, com as lentes do Panasonic PT-RZ970 por grupo. Os projetos novos começam no Generic, e o Reset volta os dois lados.",
-        "**Properties:** uma caixa Step só para o Width e o Height, à direita das duas linhas.",
-        "**Shortcuts:** a barra de cima da Projection agora tem o menu Shortcuts, entre o Settings e o Help, como no LED.",
-        "**Projection:** o projeto lembra a aba aberta (Screen ou Grid) e reabre nela, e a página Screen tem as margens da Grid, com mais espaço para o Throw."
-      ],
-      "es": [
-        "**Throw:** nuevo interruptor del proyector: Generic, para escribir el throw ratio de la ficha técnica (el mismo número en los dos extremos es una lente fija), o Database, con las lentes del Panasonic PT-RZ970 por grupo. Los proyectos nuevos empiezan en Generic, y Reset restablece los dos lados.",
-        "**Properties:** una sola casilla Step para Width y Height, a la derecha de las dos líneas.",
-        "**Shortcuts:** la barra superior de la Projection ahora tiene el menú Shortcuts, entre Settings y Help, como en el LED.",
-        "**Projection:** el proyecto recuerda la pestaña abierta (Screen o Grid) y se vuelve a abrir en ella, y la página Screen tiene los márgenes de la Grid, con más espacio para el Throw."
-      ],
-      "fr": [
-        "**Throw :** nouvel interrupteur du projecteur : Generic, pour saisir le throw ratio de la fiche technique (le même nombre aux deux bouts est un objectif fixe), ou Database, avec les objectifs du Panasonic PT-RZ970 par groupe. Les nouveaux projets démarrent sur Generic, et Reset rétablit les deux côtés.",
-        "**Properties :** une seule case Step pour Width et Height, à droite des deux lignes.",
-        "**Shortcuts :** la barre du haut de la Projection a maintenant le menu Shortcuts, entre Settings et Help, comme dans le LED.",
-        "**Projection :** le projet retient l'onglet ouvert (Screen ou Grid) et se rouvre dessus, et la page Screen a les marges de la Grid, avec plus de place pour le Throw."
-      ],
-      "de": [
-        "**Throw:** neuer Projektor-Schalter: Generic, um das Throw Ratio aus dem Datenblatt einzugeben (dieselbe Zahl an beiden Enden ist ein Festobjektiv), oder Database, mit den Objektiven des Panasonic PT-RZ970 nach Gruppen. Neue Projekte starten mit Generic, und Reset setzt beide Seiten zurück.",
-        "**Properties:** ein einziges Step-Feld für Width und Height, rechts neben den beiden Zeilen.",
-        "**Shortcuts:** die obere Leiste der Projection hat jetzt das Menü Shortcuts, zwischen Settings und Help, wie beim LED.",
-        "**Projection:** das Projekt merkt sich den offenen Reiter (Screen oder Grid) und öffnet wieder darauf, und die Seite Screen hat die Ränder der Grid, mit mehr Platz für den Throw."
-      ],
-      "it": [
-        "**Throw:** nuovo interruttore del proiettore: Generic, per inserire il throw ratio dalla scheda tecnica (lo stesso numero ai due estremi è un'ottica fissa), o Database, con le ottiche del Panasonic PT-RZ970 per gruppo. I nuovi progetti partono da Generic, e Reset riporta entrambi i lati.",
-        "**Properties:** una sola casella Step per Width e Height, a destra delle due righe.",
-        "**Shortcuts:** la barra in alto della Projection ora ha il menu Shortcuts, tra Settings e Help, come nel LED.",
-        "**Projection:** il progetto ricorda la scheda aperta (Screen o Grid) e si riapre lì, e la pagina Screen ha i margini della Grid, con più spazio per il Throw."
-      ],
-      "nl": [
-        "**Throw:** nieuwe projectorschakelaar: Generic, om de throw ratio uit het specificatieblad in te voeren (hetzelfde getal aan beide kanten is een vaste lens), of Database, met de lenzen van de Panasonic PT-RZ970 per groep. Nieuwe projecten beginnen op Generic, en Reset zet beide kanten terug.",
-        "**Properties:** één Step-vak voor Width en Height, rechts van de twee regels.",
-        "**Shortcuts:** de bovenste balk van de Projection heeft nu het menu Shortcuts, tussen Settings en Help, zoals bij het LED.",
-        "**Projection:** het project onthoudt het open tabblad (Screen of Grid) en opent daar weer, en de pagina Screen heeft de marges van de Grid, met meer ruimte voor de Throw."
-      ],
-      "ru": [
-        "**Throw:** новый переключатель проектора: Generic, чтобы ввести throw ratio из паспорта (одно и то же число на обоих концах — фиксированный объектив), или Database, с объективами Panasonic PT-RZ970 по группам. Новые проекты начинаются с Generic, а Reset возвращает обе стороны.",
-        "**Properties:** одно поле Step для Width и Height, справа от двух строк.",
-        "**Shortcuts:** в верхней панели Projection теперь есть меню Shortcuts, между Settings и Help, как в LED.",
-        "**Projection:** проект запоминает открытую вкладку (Screen или Grid) и открывается на ней, а у страницы Screen поля как у Grid, и больше места для Throw."
-      ],
-      "tr": [
-        "**Throw:** yeni projektör anahtarı: teknik föydeki throw ratio değerini yazmak için Generic (iki uçta aynı sayı sabit lens demektir) veya Panasonic PT-RZ970 lenslerinin gruplara göre listelendiği Database. Yeni projeler Generic ile başlar ve Reset iki tarafı da sıfırlar.",
-        "**Properties:** Width ve Height için iki satırın sağında tek bir Step kutusu.",
-        "**Shortcuts:** Projection üst çubuğunda artık LED'deki gibi Settings ile Help arasında Shortcuts menüsü var.",
-        "**Projection:** proje açık sekmeyi (Screen veya Grid) hatırlar ve onda yeniden açılır; Screen sayfası Grid'in kenar boşluklarına sahip ve Throw için daha fazla yer var."
-      ],
-      "id": [
-        "**Throw:** sakelar proyektor baru: Generic, untuk mengetik throw ratio dari lembar spesifikasi (angka yang sama di kedua ujung berarti lensa tetap), atau Database, dengan lensa Panasonic PT-RZ970 per kelompok. Proyek baru dimulai di Generic, dan Reset mengembalikan kedua sisi.",
-        "**Properties:** satu kotak Step untuk Width dan Height, di sebelah kanan kedua baris.",
-        "**Shortcuts:** bilah atas Projection kini memiliki menu Shortcuts, di antara Settings dan Help, seperti di LED.",
-        "**Projection:** proyek mengingat tab yang terbuka (Screen atau Grid) dan dibuka kembali di sana, dan halaman Screen memakai margin Grid, dengan ruang lebih untuk Throw."
-      ],
-      "hu": [
-        "**Throw:** új projektorkapcsoló: Generic, hogy beírja az adatlap throw ratio értékét (ugyanaz a szám mindkét végén fix objektívet jelent), vagy Database, a Panasonic PT-RZ970 objektívjeivel csoportonként. Az új projektek Generic állásban indulnak, a Reset pedig mindkét oldalt visszaállítja.",
-        "**Properties:** egyetlen Step mező a Width és a Height számára, a két sor jobb oldalán.",
-        "**Shortcuts:** a Projection felső sávjában most ott a Shortcuts menü a Settings és a Help között, mint a LED-nél.",
-        "**Projection:** a projekt megjegyzi a nyitott fület (Screen vagy Grid), és azon nyílik meg újra, a Screen oldal pedig a Grid margóit kapta, több hellyel a Throw számára."
-      ],
-      "zh-Hans": [
-        "**Throw:** 新的投影机开关:Generic 用于输入规格书中的 throw ratio(两端数字相同即为定焦镜头),Database 则按组列出 Panasonic PT-RZ970 的镜头。新项目从 Generic 开始,Reset 会恢复两边。",
-        "**Properties:** Width 和 Height 共用一个 Step 框,位于两行右侧。",
-        "**Shortcuts:** Projection 顶部栏现在有 Shortcuts 菜单,位于 Settings 和 Help 之间,与 LED 相同。",
-        "**Projection:** 项目会记住打开的标签页(Screen 或 Grid)并在其中重新打开,Screen 页面采用 Grid 的边距,为 Throw 留出更多空间。"
-      ],
-      "zh-Hant": [
-        "**Throw:** 新的投影機開關:Generic 用於輸入規格書中的 throw ratio(兩端數字相同即為定焦鏡頭),Database 則依群組列出 Panasonic PT-RZ970 的鏡頭。新專案從 Generic 開始,Reset 會還原兩邊。",
-        "**Properties:** Width 與 Height 共用一個 Step 方塊,位於兩列右側。",
-        "**Shortcuts:** Projection 上方列現在有 Shortcuts 選單,位於 Settings 與 Help 之間,與 LED 相同。",
-        "**Projection:** 專案會記住開啟的分頁(Screen 或 Grid)並在其中重新開啟,Screen 頁面採用 Grid 的邊界,為 Throw 留出更多空間。"
-      ],
-      "ja": [
-        "**Throw:** プロジェクターの新しいスイッチ:仕様書の throw ratio を入力する Generic(両端が同じ数値なら固定レンズ)と、Panasonic PT-RZ970 のレンズをグループ別に並べた Database。新しいプロジェクトは Generic で始まり、Reset で両方が元に戻ります。",
-        "**Properties:** Width と Height に共通の Step ボックスを 1 つ、2 行の右側に配置。",
-        "**Shortcuts:** Projection の上部バーに、LED と同じく Settings と Help の間に Shortcuts メニューが加わりました。",
-        "**Projection:** プロジェクトは開いていたタブ(Screen または Grid)を覚えてそこで開き直し、Screen ページは Grid と同じ余白になり、Throw の場所が広がりました。"
-      ],
-      "ko": [
-        "**Throw:** 새 프로젝터 스위치: 사양서의 throw ratio를 입력하는 Generic(양쪽 끝 숫자가 같으면 고정 렌즈) 또는 Panasonic PT-RZ970 렌즈를 그룹별로 보여 주는 Database. 새 프로젝트는 Generic으로 시작하며 Reset은 양쪽을 모두 되돌립니다.",
-        "**Properties:** Width와 Height에 하나의 Step 상자가 두 줄 오른쪽에 있습니다.",
-        "**Shortcuts:** Projection 상단 막대에 LED처럼 Settings와 Help 사이에 Shortcuts 메뉴가 생겼습니다.",
-        "**Projection:** 프로젝트가 열려 있던 탭(Screen 또는 Grid)을 기억해 그 탭으로 다시 열리며, Screen 페이지는 Grid의 여백을 사용해 Throw 공간이 넓어졌습니다."
-      ],
-      "ar": [
-        "**Throw:** مفتاح جديد للبروجكتور: Generic لكتابة throw ratio من ورقة المواصفات (الرقم نفسه في الطرفين يعني عدسة ثابتة)، أو Database مع عدسات Panasonic PT-RZ970 حسب المجموعة. تبدأ المشاريع الجديدة على Generic، ويعيد Reset الجانبين معًا.",
-        "**Properties:** خانة Step واحدة لـ Width وHeight، على يمين السطرين.",
-        "**Shortcuts:** أصبح في الشريط العلوي لـ Projection قائمة Shortcuts بين Settings وHelp، كما في LED.",
-        "**Projection:** يتذكر المشروع التبويب المفتوح (Screen أو Grid) ويُفتح عليه من جديد، وصارت لصفحة Screen هوامش Grid مع مساحة أكبر لـ Throw."
-      ],
-      "th": [
-        "**Throw:** สวิตช์โปรเจกเตอร์ใหม่: Generic สำหรับพิมพ์ throw ratio จากสเปกชีต (ตัวเลขเท่ากันทั้งสองปลายคือเลนส์คงที่) หรือ Database ที่มีเลนส์ของ Panasonic PT-RZ970 แยกตามกลุ่ม โปรเจกต์ใหม่เริ่มที่ Generic และ Reset จะคืนค่าทั้งสองฝั่ง",
-        "**Properties:** ช่อง Step ช่องเดียวสำหรับ Width และ Height อยู่ทางขวาของทั้งสองบรรทัด",
-        "**Shortcuts:** แถบด้านบนของ Projection มีเมนู Shortcuts แล้ว อยู่ระหว่าง Settings กับ Help เหมือนใน LED",
-        "**Projection:** โปรเจกต์จำแท็บที่เปิดอยู่ (Screen หรือ Grid) และเปิดกลับมาที่แท็บนั้น ส่วนหน้า Screen ใช้ขอบแบบเดียวกับ Grid และมีพื้นที่ให้ Throw มากขึ้น"
-      ],
-      "hi": [
-        "**Throw:** प्रोजेक्टर का नया स्विच: Generic, स्पेक शीट से throw ratio लिखने के लिए (दोनों सिरों पर एक ही संख्या का मतलब फ़िक्स्ड लेंस), या Database, जिसमें Panasonic PT-RZ970 के लेंस समूह के अनुसार हैं। नए प्रोजेक्ट Generic पर शुरू होते हैं, और Reset दोनों तरफ़ को वापस लाता है।",
-        "**Properties:** Width और Height के लिए एक ही Step बॉक्स, दोनों पंक्तियों के दाईं ओर।",
-        "**Shortcuts:** Projection की ऊपरी पट्टी में अब LED की तरह Settings और Help के बीच Shortcuts मेनू है।",
-        "**Projection:** प्रोजेक्ट खुले टैब (Screen या Grid) को याद रखता है और उसी पर दोबारा खुलता है, और Screen पेज में Grid जैसे मार्जिन हैं, Throw के लिए ज़्यादा जगह के साथ।"
-      ],
-      "vi": [
-        "**Throw:** công tắc máy chiếu mới: Generic để nhập throw ratio từ bảng thông số (cùng một số ở hai đầu là ống kính cố định), hoặc Database với các ống kính của Panasonic PT-RZ970 theo nhóm. Dự án mới bắt đầu ở Generic, và Reset đưa cả hai bên về như cũ.",
-        "**Properties:** một ô Step duy nhất cho Width và Height, ở bên phải hai dòng.",
-        "**Shortcuts:** thanh trên cùng của Projection nay có menu Shortcuts, giữa Settings và Help, giống như ở LED.",
-        "**Projection:** dự án nhớ thẻ đang mở (Screen hoặc Grid) và mở lại ở đó, còn trang Screen có lề như Grid, với nhiều chỗ hơn cho Throw."
-      ],
-      "bn": [
-        "**Throw:** প্রজেক্টরের নতুন সুইচ: Generic, স্পেক শিট থেকে throw ratio লেখার জন্য (দুই প্রান্তে একই সংখ্যা মানে ফিক্সড লেন্স), অথবা Database, যেখানে Panasonic PT-RZ970-এর লেন্স গ্রুপ অনুযায়ী আছে। নতুন প্রজেক্ট Generic-এ শুরু হয়, আর Reset দুই দিকই আগের মতো করে দেয়।",
-        "**Properties:** Width ও Height-এর জন্য একটিই Step বাক্স, দুই লাইনের ডান পাশে।",
-        "**Shortcuts:** Projection-এর ওপরের বারে এখন LED-এর মতো Settings ও Help-এর মাঝে Shortcuts মেনু আছে।",
-        "**Projection:** প্রজেক্ট খোলা ট্যাব (Screen বা Grid) মনে রাখে এবং সেখানেই আবার খোলে, আর Screen পাতায় Grid-এর মতো মার্জিন, Throw-এর জন্য বেশি জায়গা সহ।"
-      ],
-      "ms": [
-        "**Throw:** suis projektor baharu: Generic, untuk menaip throw ratio daripada helaian spesifikasi (nombor yang sama di kedua-dua hujung ialah kanta tetap), atau Database, dengan kanta Panasonic PT-RZ970 mengikut kumpulan. Projek baharu bermula pada Generic, dan Reset mengembalikan kedua-dua belah.",
-        "**Properties:** satu kotak Step untuk Width dan Height, di sebelah kanan kedua-dua baris.",
-        "**Shortcuts:** bar atas Projection kini mempunyai menu Shortcuts, di antara Settings dan Help, seperti dalam LED.",
-        "**Projection:** projek mengingati tab yang terbuka (Screen atau Grid) dan dibuka semula di situ, dan halaman Screen menggunakan margin Grid, dengan lebih ruang untuk Throw."
-      ],
-      "sv": [
-        "**Throw:** ny projektoromkopplare: Generic, för att skriva in throw ratio från databladet (samma tal i båda ändarna är ett fast objektiv), eller Database, med objektiven till Panasonic PT-RZ970 per grupp. Nya projekt börjar på Generic, och Reset återställer båda sidorna.",
-        "**Properties:** en enda Step-ruta för Width och Height, till höger om de två raderna.",
-        "**Shortcuts:** den övre raden i Projection har nu menyn Shortcuts, mellan Settings och Help, som i LED.",
-        "**Projection:** projektet minns den öppna fliken (Screen eller Grid) och öppnas där igen, och sidan Screen har Grid-marginalerna, med mer plats för Throw."
-      ],
-      "ur": [
-        "**Throw:** پروجیکٹر کا نیا سوئچ: Generic، اسپیک شیٹ سے throw ratio لکھنے کے لیے (دونوں سروں پر ایک ہی عدد کا مطلب فکسڈ لینز)، یا Database، جس میں Panasonic PT-RZ970 کے لینز گروپ کے لحاظ سے ہیں۔ نئے پروجیکٹ Generic پر شروع ہوتے ہیں، اور Reset دونوں طرف واپس لے آتا ہے۔",
-        "**Properties:** Width اور Height کے لیے ایک ہی Step خانہ، دونوں سطروں کے دائیں جانب۔",
-        "**Shortcuts:** Projection کی اوپری پٹی میں اب LED کی طرح Settings اور Help کے درمیان Shortcuts مینو ہے۔",
-        "**Projection:** پروجیکٹ کھلا ہوا ٹیب (Screen یا Grid) یاد رکھتا ہے اور اسی پر دوبارہ کھلتا ہے، اور Screen صفحے کے حاشیے Grid جیسے ہیں، Throw کے لیے زیادہ جگہ کے ساتھ۔"
-      ],
-      "sw": [
-        "**Throw:** swichi mpya ya projekta: Generic, kuandika throw ratio kutoka kwenye karatasi ya vipimo (namba ileile pande zote mbili ni lenzi isiyobadilika), au Database, yenye lenzi za Panasonic PT-RZ970 kwa makundi. Miradi mipya huanza kwenye Generic, na Reset hurudisha pande zote mbili.",
-        "**Properties:** kisanduku kimoja cha Step kwa Width na Height, upande wa kulia wa mistari miwili.",
-        "**Shortcuts:** upau wa juu wa Projection sasa una menyu ya Shortcuts, kati ya Settings na Help, kama kwenye LED.",
-        "**Projection:** mradi hukumbuka kichupo kilichofunguliwa (Screen au Grid) na kufunguka tena hapo, na ukurasa wa Screen una pambizo za Grid, na nafasi zaidi kwa Throw."
-      ],
-      "gn": [
-        "**Throw:** proyector rehegua llave pyahu: Generic, rehai hag̃ua throw ratio ficha técnica-gui (pe número peteĩchagua mokõive ladope ha'e lente fija), térã Database, oguerekóva Panasonic PT-RZ970 lente-kuéra aty rupi. Proyecto pyahukuéra oñepyrũ Generic-pe, ha Reset ombojevy mokõive lado.",
-        "**Properties:** peteĩ caja Step añoite Width ha Height-pe g̃uarã, mokõi línea akatúa gotyo.",
-        "**Shortcuts:** Projection barra yvategua oguereko ko'ágã menú Shortcuts, Settings ha Help mbytépe, LED-pe ojapoháicha.",
-        "**Projection:** proyecto imandu'a pestaña ojeipe'áva rehe (Screen térã Grid) ha ojepe'a jey upépe, ha página Screen oguereko Grid margen, tenda hetavéva Throw-pe g̃uarã."
-      ],
-      "he": [
-        "**Throw:** מתג מקרן חדש: Generic, להקלדת ה-throw ratio מדף המפרט (אותו מספר בשני הקצוות הוא עדשה קבועה), או Database, עם העדשות של Panasonic PT-RZ970 לפי קבוצה. פרויקטים חדשים מתחילים ב-Generic, ו-Reset מחזיר את שני הצדדים.",
-        "**Properties:** תיבת Step אחת ל-Width ול-Height, מימין לשתי השורות.",
-        "**Shortcuts:** בסרגל העליון של Projection יש עכשיו תפריט Shortcuts, בין Settings ל-Help, כמו ב-LED.",
-        "**Projection:** הפרויקט זוכר את הלשונית הפתוחה (Screen או Grid) ונפתח בה מחדש, ולעמוד Screen יש את השוליים של Grid, עם יותר מקום ל-Throw."
-      ],
-      "lv": [
-        "**Throw:** jauns projektora slēdzis: Generic, lai ievadītu throw ratio no specifikācijas lapas (vienāds skaitlis abos galos nozīmē fiksētu objektīvu), vai Database ar Panasonic PT-RZ970 objektīviem pa grupām. Jaunie projekti sākas ar Generic, un Reset atjauno abas puses.",
-        "**Properties:** viens Step lodziņš gan Width, gan Height, pa labi no abām rindām.",
-        "**Shortcuts:** Projection augšējā joslā tagad ir izvēlne Shortcuts starp Settings un Help, tāpat kā LED.",
-        "**Projection:** projekts atceras atvērto cilni (Screen vai Grid) un atveras tajā atkal, un lapai Screen ir Grid malas ar vairāk vietas priekš Throw."
-      ],
-      "fa": [
-        "**Throw:** کلید تازهٔ پروژکتور: Generic برای وارد کردن throw ratio از برگهٔ مشخصات (یک عدد در هر دو سر یعنی لنز ثابت) یا Database با لنزهای Panasonic PT-RZ970 به تفکیک گروه. پروژه‌های تازه با Generic شروع می‌شوند و Reset هر دو طرف را برمی‌گرداند.",
-        "**Properties:** یک کادر Step برای Width و Height، سمت راست دو سطر.",
-        "**Shortcuts:** نوار بالای Projection اکنون منوی Shortcuts را میان Settings و Help دارد، مانند LED.",
-        "**Projection:** پروژه زبانهٔ باز (Screen یا Grid) را به یاد می‌سپارد و دوباره روی همان باز می‌شود، و صفحهٔ Screen حاشیه‌های Grid را دارد، با جای بیشتر برای Throw."
-      ],
-      "pl": [
-        "**Throw:** nowy przełącznik projektora: Generic, aby wpisać throw ratio z karty katalogowej (ta sama liczba na obu końcach to obiektyw stały), lub Database, z obiektywami Panasonic PT-RZ970 według grup. Nowe projekty zaczynają od Generic, a Reset przywraca obie strony.",
-        "**Properties:** jedno pole Step dla Width i Height, po prawej stronie obu wierszy.",
-        "**Shortcuts:** górny pasek Projection ma teraz menu Shortcuts, między Settings a Help, jak w LED.",
-        "**Projection:** projekt pamięta otwartą kartę (Screen lub Grid) i otwiera się na niej ponownie, a strona Screen ma marginesy Grid, z większą ilością miejsca na Throw."
-      ],
-      "uk": [
-        "**Throw:** новий перемикач проєктора: Generic, щоб ввести throw ratio з паспорта (однакове число на обох кінцях — фіксований об'єктив), або Database, з об'єктивами Panasonic PT-RZ970 за групами. Нові проєкти починаються з Generic, а Reset повертає обидві сторони.",
-        "**Properties:** одне поле Step для Width і Height, праворуч від двох рядків.",
-        "**Shortcuts:** у верхній панелі Projection тепер є меню Shortcuts, між Settings і Help, як у LED.",
-        "**Projection:** проєкт пам'ятає відкриту вкладку (Screen або Grid) і відкривається на ній знову, а сторінка Screen має поля Grid, з більшим місцем для Throw."
-      ],
-      "ca": [
-        "**Throw:** nou interruptor del projector: Generic, per escriure el throw ratio de la fitxa tècnica (el mateix número als dos extrems és una òptica fixa), o Database, amb les òptiques del Panasonic PT-RZ970 per grups. Els projectes nous comencen a Generic, i Reset restableix els dos costats.",
-        "**Properties:** una sola casella Step per a Width i Height, a la dreta de les dues línies.",
-        "**Shortcuts:** la barra superior de la Projection ara té el menú Shortcuts, entre Settings i Help, com al LED.",
-        "**Projection:** el projecte recorda la pestanya oberta (Screen o Grid) i es torna a obrir en ella, i la pàgina Screen té els marges de la Grid, amb més espai per al Throw."
-      ],
-      "cs": [
-        "**Throw:** nový přepínač projektoru: Generic pro zadání throw ratio z technického listu (stejné číslo na obou koncích je pevný objektiv), nebo Database s objektivy Panasonic PT-RZ970 podle skupin. Nové projekty začínají na Generic a Reset vrátí obě strany.",
-        "**Properties:** jediné pole Step pro Width i Height, vpravo od obou řádků.",
-        "**Shortcuts:** horní lišta Projection má nyní nabídku Shortcuts mezi Settings a Help, stejně jako LED.",
-        "**Projection:** projekt si pamatuje otevřenou kartu (Screen nebo Grid) a znovu se na ní otevře, a stránka Screen má okraje jako Grid, s více místem pro Throw."
-      ],
-      "fi": [
-        "**Throw:** uusi projektorikytkin: Generic, jolla syötetään tekniseltä tietolehdeltä throw ratio (sama luku molemmissa päissä tarkoittaa kiinteää objektiivia), tai Database, jossa Panasonic PT-RZ970 -objektiivit ryhmittäin. Uudet projektit alkavat Generic-tilassa, ja Reset palauttaa molemmat puolet.",
-        "**Properties:** yksi Step-ruutu sekä Width- että Height-arvolle kahden rivin oikealla puolella.",
-        "**Shortcuts:** Projection-yläpalkissa on nyt Shortcuts-valikko Settingsin ja Helpin välissä, kuten LED-osiossa.",
-        "**Projection:** projekti muistaa avoimen välilehden (Screen tai Grid) ja avautuu siihen uudelleen, ja Screen-sivulla on Gridin marginaalit, jolloin Throw saa enemmän tilaa."
-      ],
-      "el": [
-        "**Throw:** νέος διακόπτης προβολέα: Generic, για να γράψετε το throw ratio από το φύλλο προδιαγραφών (ίδιος αριθμός και στα δύο άκρα σημαίνει σταθερό φακό), ή Database, με τους φακούς του Panasonic PT-RZ970 ανά ομάδα. Τα νέα έργα ξεκινούν στο Generic, και το Reset επαναφέρει και τις δύο πλευρές.",
-        "**Properties:** ένα μόνο πεδίο Step για Width και Height, δεξιά από τις δύο γραμμές.",
-        "**Shortcuts:** η πάνω γραμμή της Projection έχει τώρα το μενού Shortcuts, ανάμεσα σε Settings και Help, όπως στο LED.",
-        "**Projection:** το έργο θυμάται την ανοιχτή καρτέλα (Screen ή Grid) και ανοίγει ξανά σε αυτήν, και η σελίδα Screen έχει τα περιθώρια της Grid, με περισσότερο χώρο για το Throw."
-      ],
-      "ha": [
-        "**Throw:** sabon makunnin na'urar majigi: Generic, don rubuta throw ratio daga takardar bayanai (lamba ɗaya a ɓangarorin biyu tana nufin ruwan tabarau mai tsayayye), ko Database, tare da ruwan tabarau na Panasonic PT-RZ970 bisa rukuni. Sabbin ayyuka suna farawa a Generic, kuma Reset yana mayar da ɓangarorin biyu.",
-        "**Properties:** akwatin Step guda ɗaya don Width da Height, a dama da layuka biyu.",
-        "**Shortcuts:** sandar sama ta Projection yanzu tana da menu Shortcuts, tsakanin Settings da Help, kamar a LED.",
-        "**Projection:** aikin yana tuna shafin da aka buɗe (Screen ko Grid) kuma yana sake buɗewa a kansa, kuma shafin Screen yana da gefuna kamar Grid, da ƙarin wuri don Throw."
-      ],
-      "ro": [
-        "**Throw:** comutator nou de proiector: Generic, pentru a introduce throw ratio din fișa tehnică (același număr la ambele capete înseamnă obiectiv fix), sau Database, cu obiectivele Panasonic PT-RZ970 pe grupe. Proiectele noi încep pe Generic, iar Reset readuce ambele părți.",
-        "**Properties:** o singură casetă Step pentru Width și Height, în dreapta celor două rânduri.",
-        "**Shortcuts:** bara de sus a Projection are acum meniul Shortcuts, între Settings și Help, ca la LED.",
-        "**Projection:** proiectul ține minte fila deschisă (Screen sau Grid) și se redeschide pe ea, iar pagina Screen are marginile Grid, cu mai mult loc pentru Throw."
-      ],
-      "yo": [
-        "**Throw:** ìyípadà tuntun fún pirojẹ́kítọ̀: Generic, láti tẹ throw ratio láti inú ìwé àlàyé (nọ́ńbà kan náà ní òpin méjèèjì túmọ̀ sí lẹ́ńsì tí kì í yí padà), tàbí Database, pẹ̀lú àwọn lẹ́ńsì Panasonic PT-RZ970 ní ẹgbẹẹgbẹ́. Àwọn iṣẹ́ tuntun máa ń bẹ̀rẹ̀ lórí Generic, Reset sì máa ń dá ẹ̀gbẹ́ méjèèjì padà.",
-        "**Properties:** àpótí Step kan ṣoṣo fún Width àti Height, ní apá ọ̀tún àwọn ìlà méjèèjì.",
-        "**Shortcuts:** ọ̀pá òkè Projection ní àkójọ Shortcuts báyìí, láàrin Settings àti Help, gẹ́gẹ́ bí ti LED.",
-        "**Projection:** iṣẹ́ náà máa ń rántí táàbù tó ṣí (Screen tàbí Grid), á sì tún ṣí sórí rẹ̀, ojú-ìwé Screen sì ní ààlà bíi ti Grid, pẹ̀lú àyè púpọ̀ sí i fún Throw."
-      ],
-      "zu": [
-        "**Throw:** iswishi entsha ye-projector: i-Generic, ukuze uthayiphe i-throw ratio esuka eshidini lemininingwane (inombolo efanayo emaphethelweni omabili iyilensi engashintshi), noma i-Database, enamalensi e-Panasonic PT-RZ970 ngamaqembu. Amaphrojekthi amasha aqala ku-Generic, futhi i-Reset ibuyisela izinhlangothi zombili.",
-        "**Properties:** ibhokisi elilodwa le-Step le-Width ne-Height, ngakwesokudla semigqa emibili.",
-        "**Shortcuts:** ibha engaphezulu ye-Projection manje inemenyu ye-Shortcuts, phakathi kwe-Settings ne-Help, njengaku-LED.",
-        "**Projection:** iphrojekthi ikhumbula ithebhu evuliwe (Screen noma Grid) bese iphinde ivuleke kuyo, futhi ikhasi le-Screen linemiphetho ye-Grid, nesikhala esengeziwe se-Throw."
-      ],
-      "fil": [
-        "**Throw:** bagong switch ng projector: Generic, para i-type ang throw ratio mula sa spec sheet (parehong numero sa magkabilang dulo ay fixed lens), o Database, kasama ang mga lens ng Panasonic PT-RZ970 ayon sa grupo. Nagsisimula sa Generic ang mga bagong proyekto, at ibinabalik ng Reset ang dalawang panig.",
-        "**Properties:** iisang kahon na Step para sa Width at Height, sa kanan ng dalawang linya.",
-        "**Shortcuts:** may menu na Shortcuts na ngayon ang itaas na bar ng Projection, sa pagitan ng Settings at Help, gaya sa LED.",
-        "**Projection:** naaalala ng proyekto ang bukas na tab (Screen o Grid) at doon ito muling nagbubukas, at ang pahinang Screen ay may mga margin ng Grid, na may mas maraming puwang para sa Throw."
-      ],
-      "ta": [
-        "**Throw:** புதிய புரொஜெக்டர் சுவிட்ச்: ஸ்பெக் ஷீட்டில் உள்ள throw ratio-வை உள்ளிட Generic (இரு முனைகளிலும் ஒரே எண் என்றால் நிலையான லென்ஸ்), அல்லது Panasonic PT-RZ970 லென்ஸ்களைக் குழுவாரியாகக் காட்டும் Database. புதிய திட்டங்கள் Generic-இல் தொடங்கும், Reset இரு பக்கங்களையும் திருப்பிக் கொண்டுவரும்.",
-        "**Properties:** Width மற்றும் Height-க்கு ஒரே Step பெட்டி, இரண்டு வரிகளின் வலப்புறம்.",
-        "**Shortcuts:** Projection மேல் பட்டையில் இப்போது LED-இல் உள்ளதுபோல் Settings மற்றும் Help இடையே Shortcuts மெனு உள்ளது.",
-        "**Projection:** திட்டம் திறந்திருந்த தாவலை (Screen அல்லது Grid) நினைவில் வைத்து அதிலேயே மீண்டும் திறக்கும், Screen பக்கத்துக்கு Grid-இன் ஓரங்கள், Throw-க்கு அதிக இடத்துடன்."
-      ],
-      "te": [
-        "**Throw:** కొత్త ప్రొజెక్టర్ స్విచ్: స్పెక్ షీట్‌లోని throw ratio టైప్ చేయడానికి Generic (రెండు చివర్లలో ఒకే సంఖ్య అంటే ఫిక్స్‌డ్ లెన్స్), లేదా Panasonic PT-RZ970 లెన్స్‌లు గ్రూపుల వారీగా ఉన్న Database. కొత్త ప్రాజెక్టులు Generic‌తో మొదలవుతాయి, Reset రెండు వైపులనూ వెనక్కి తెస్తుంది.",
-        "**Properties:** Width, Height కోసం ఒకే Step పెట్టె, రెండు లైన్ల కుడివైపు.",
-        "**Shortcuts:** Projection పై బార్‌లో ఇప్పుడు LED‌లో లాగే Settings, Help మధ్య Shortcuts మెనూ ఉంది.",
-        "**Projection:** ప్రాజెక్ట్ తెరిచిన ట్యాబ్‌ను (Screen లేదా Grid) గుర్తుంచుకుని దానిలోనే మళ్లీ తెరుచుకుంటుంది, Screen పేజీకి Grid మార్జిన్లు, Throw‌కి ఎక్కువ చోటుతో."
-      ],
-      "mr": [
-        "**Throw:** प्रोजेक्टरचा नवा स्विच: Generic, स्पेक शीटमधील throw ratio लिहिण्यासाठी (दोन्ही टोकांना एकच आकडा म्हणजे फिक्स्ड लेन्स), किंवा Database, ज्यात Panasonic PT-RZ970 चे लेन्स गटानुसार आहेत. नवे प्रोजेक्ट Generic वर सुरू होतात, आणि Reset दोन्ही बाजू परत आणते.",
-        "**Properties:** Width आणि Height साठी एकच Step बॉक्स, दोन्ही ओळींच्या उजवीकडे.",
-        "**Shortcuts:** Projection च्या वरच्या पट्टीत आता LED प्रमाणे Settings आणि Help मध्ये Shortcuts मेनू आहे.",
-        "**Projection:** प्रोजेक्ट उघडा टॅब (Screen किंवा Grid) लक्षात ठेवतो आणि त्यावरच पुन्हा उघडतो, आणि Screen पानाला Grid चे मार्जिन आहेत, Throw साठी जास्त जागेसह."
-      ],
-      "da": [
-        "**Throw:** ny projektorkontakt: Generic, til at skrive throw ratio fra databladet (samme tal i begge ender er et fast objektiv), eller Database, med objektiverne til Panasonic PT-RZ970 efter gruppe. Nye projekter starter på Generic, og Reset nulstiller begge sider.",
-        "**Properties:** én Step-boks til Width og Height, til højre for de to linjer.",
-        "**Shortcuts:** den øverste bjælke i Projection har nu menuen Shortcuts, mellem Settings og Help, som i LED.",
-        "**Projection:** projektet husker den åbne fane (Screen eller Grid) og åbner der igen, og siden Screen har Grid-margenerne, med mere plads til Throw."
-      ],
-      "nb": [
-        "**Throw:** ny projektorbryter: Generic, for å skrive inn throw ratio fra databladet (samme tall i begge ender er et fast objektiv), eller Database, med objektivene til Panasonic PT-RZ970 etter gruppe. Nye prosjekter starter på Generic, og Reset tilbakestiller begge sider.",
-        "**Properties:** én Step-boks for Width og Height, til høyre for de to linjene.",
-        "**Shortcuts:** den øverste linjen i Projection har nå menyen Shortcuts, mellom Settings og Help, som i LED.",
-        "**Projection:** prosjektet husker den åpne fanen (Screen eller Grid) og åpnes der igjen, og siden Screen har Grid-margene, med mer plass til Throw."
-      ],
-      "lt": [
-        "**Throw:** naujas projektoriaus jungiklis: Generic, kad įvestumėte throw ratio iš techninio lapo (tas pats skaičius abiejuose galuose reiškia fiksuotą objektyvą), arba Database su Panasonic PT-RZ970 objektyvais pagal grupes. Nauji projektai prasideda nuo Generic, o Reset atkuria abi puses.",
-        "**Properties:** vienas Step laukelis Width ir Height, abiejų eilučių dešinėje.",
-        "**Shortcuts:** Projection viršutinėje juostoje dabar yra meniu Shortcuts tarp Settings ir Help, kaip ir LED.",
-        "**Projection:** projektas įsimena atidarytą skirtuką (Screen arba Grid) ir vėl jame atsidaro, o puslapis Screen turi Grid paraštes, su daugiau vietos Throw."
-      ],
-      "et": [
-        "**Throw:** uus projektori lüliti: Generic, et sisestada andmelehe throw ratio (sama number mõlemas otsas tähendab fikseeritud objektiivi), või Database, kus on Panasonic PT-RZ970 objektiivid rühmade kaupa. Uued projektid algavad Genericuga ja Reset taastab mõlemad pooled.",
-        "**Properties:** üks Step-kast nii Widthi kui ka Heighti jaoks, kahe rea paremal.",
-        "**Shortcuts:** Projectioni ülaribal on nüüd Shortcuts-menüü Settingsi ja Helpi vahel, nagu LED-is.",
-        "**Projection:** projekt jätab meelde avatud vahekaardi (Screen või Grid) ja avaneb sellel uuesti ning Screeni lehel on Gridi veerised, rohkem ruumi Throw jaoks."
-      ],
-      "sk": [
-        "**Throw:** nový prepínač projektora: Generic na zadanie throw ratio z technického listu (rovnaké číslo na oboch koncoch je pevný objektív), alebo Database s objektívmi Panasonic PT-RZ970 podľa skupín. Nové projekty začínajú na Generic a Reset vráti obe strany.",
-        "**Properties:** jediné pole Step pre Width aj Height, vpravo od oboch riadkov.",
-        "**Shortcuts:** horná lišta Projection má teraz ponuku Shortcuts medzi Settings a Help, rovnako ako LED.",
-        "**Projection:** projekt si pamätá otvorenú kartu (Screen alebo Grid) a znova sa na nej otvorí, a stránka Screen má okraje ako Grid, s väčším miestom pre Throw."
-      ],
-      "bg": [
-        "**Throw:** нов превключвател на проектора: Generic, за да въведете throw ratio от техническия лист (едно и също число в двата края е фиксиран обектив), или Database, с обективите на Panasonic PT-RZ970 по групи. Новите проекти започват с Generic, а Reset връща двете страни.",
-        "**Properties:** едно поле Step за Width и Height, вдясно от двата реда.",
-        "**Shortcuts:** горната лента на Projection вече има менюто Shortcuts, между Settings и Help, както в LED.",
-        "**Projection:** проектът помни отворения раздел (Screen или Grid) и се отваря отново в него, а страницата Screen има полетата на Grid, с повече място за Throw."
-      ],
-      "sr": [
-        "**Throw:** нови прекидач пројектора: Generic, за унос throw ratio из техничког листа (исти број на оба краја је фиксни објектив), или Database, са објективима Panasonic PT-RZ970 по групама. Нови пројекти почињу на Generic, а Reset враћа обе стране.",
-        "**Properties:** једно поље Step за Width и Height, десно од два реда.",
-        "**Shortcuts:** горња трака Projection сада има мени Shortcuts, између Settings и Help, као у LED.",
-        "**Projection:** пројекат памти отворену картицу (Screen или Grid) и поново се отвара на њој, а страница Screen има маргине као Grid, са више места за Throw."
-      ],
-      "hr": [
-        "**Throw:** novi prekidač projektora: Generic, za unos throw ratio iz tehničkog lista (isti broj na oba kraja je fiksni objektiv), ili Database, s objektivima Panasonic PT-RZ970 po grupama. Novi projekti počinju na Generic, a Reset vraća obje strane.",
-        "**Properties:** jedno polje Step za Width i Height, desno od dvaju redaka.",
-        "**Shortcuts:** gornja traka Projection sada ima izbornik Shortcuts, između Settings i Help, kao u LED-u.",
-        "**Projection:** projekt pamti otvorenu karticu (Screen ili Grid) i ponovno se otvara na njoj, a stranica Screen ima margine kao Grid, s više mjesta za Throw."
-      ],
-      "gu": [
-        "**Throw:** પ્રોજેક્ટરની નવી સ્વિચ: Generic, સ્પેક શીટમાંથી throw ratio લખવા માટે (બંને છેડે એક જ સંખ્યા એટલે ફિક્સ્ડ લેન્સ), અથવા Database, જેમાં Panasonic PT-RZ970 ના લેન્સ જૂથ પ્રમાણે છે. નવા પ્રોજેક્ટ Generic પર શરૂ થાય છે, અને Reset બંને બાજુ પાછી લાવે છે.",
-        "**Properties:** Width અને Height માટે એક જ Step બોક્સ, બંને લાઇનની જમણી બાજુએ.",
-        "**Shortcuts:** Projection ની ઉપરની પટ્ટીમાં હવે LED ની જેમ Settings અને Help વચ્ચે Shortcuts મેનુ છે.",
-        "**Projection:** પ્રોજેક્ટ ખુલ્લું ટેબ (Screen અથવા Grid) યાદ રાખે છે અને તેમાં જ ફરી ખૂલે છે, અને Screen પાનાને Grid જેવા માર્જિન છે, Throw માટે વધુ જગ્યા સાથે."
-      ],
-      "pa": [
-        "**Throw:** ਪ੍ਰੋਜੈਕਟਰ ਦਾ ਨਵਾਂ ਸਵਿੱਚ: Generic, ਸਪੈਕ ਸ਼ੀਟ ਤੋਂ throw ratio ਲਿਖਣ ਲਈ (ਦੋਵਾਂ ਸਿਰਿਆਂ ਤੇ ਇੱਕੋ ਨੰਬਰ ਦਾ ਮਤਲਬ ਫ਼ਿਕਸਡ ਲੈਂਜ਼), ਜਾਂ Database, ਜਿਸ ਵਿੱਚ Panasonic PT-RZ970 ਦੇ ਲੈਂਜ਼ ਸਮੂਹ ਅਨੁਸਾਰ ਹਨ। ਨਵੇਂ ਪ੍ਰੋਜੈਕਟ Generic ਤੇ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ, ਅਤੇ Reset ਦੋਵੇਂ ਪਾਸੇ ਵਾਪਸ ਲਿਆਉਂਦਾ ਹੈ।",
-        "**Properties:** Width ਅਤੇ Height ਲਈ ਇੱਕੋ Step ਡੱਬਾ, ਦੋਵਾਂ ਲਾਈਨਾਂ ਦੇ ਸੱਜੇ ਪਾਸੇ।",
-        "**Shortcuts:** Projection ਦੀ ਉੱਪਰਲੀ ਪੱਟੀ ਵਿੱਚ ਹੁਣ LED ਵਾਂਗ Settings ਅਤੇ Help ਵਿਚਕਾਰ Shortcuts ਮੀਨੂ ਹੈ।",
-        "**Projection:** ਪ੍ਰੋਜੈਕਟ ਖੁੱਲ੍ਹੀ ਟੈਬ (Screen ਜਾਂ Grid) ਯਾਦ ਰੱਖਦਾ ਹੈ ਅਤੇ ਉਸੇ ਤੇ ਮੁੜ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਅਤੇ Screen ਪੰਨੇ ਦੇ ਹਾਸ਼ੀਏ Grid ਵਰਗੇ ਹਨ, Throw ਲਈ ਵੱਧ ਥਾਂ ਨਾਲ।"
-      ],
-      "kn": [
-        "**Throw:** ಹೊಸ ಪ್ರೊಜೆಕ್ಟರ್ ಸ್ವಿಚ್: ಸ್ಪೆಕ್ ಶೀಟ್‌ನ throw ratio ಟೈಪ್ ಮಾಡಲು Generic (ಎರಡೂ ತುದಿಗಳಲ್ಲಿ ಒಂದೇ ಸಂಖ್ಯೆ ಎಂದರೆ ಸ್ಥಿರ ಲೆನ್ಸ್), ಅಥವಾ Panasonic PT-RZ970 ಲೆನ್ಸ್‌ಗಳು ಗುಂಪುವಾರು ಇರುವ Database. ಹೊಸ ಯೋಜನೆಗಳು Generic‌ನಿಂದ ಆರಂಭವಾಗುತ್ತವೆ, Reset ಎರಡೂ ಬದಿಗಳನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ.",
-        "**Properties:** Width ಮತ್ತು Height ಗೆ ಒಂದೇ Step ಪೆಟ್ಟಿಗೆ, ಎರಡೂ ಸಾಲುಗಳ ಬಲಕ್ಕೆ.",
-        "**Shortcuts:** Projection ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿ ಈಗ LED ಯಂತೆ Settings ಮತ್ತು Help ನಡುವೆ Shortcuts ಮೆನು ಇದೆ.",
-        "**Projection:** ಯೋಜನೆ ತೆರೆದ ಟ್ಯಾಬ್ ಅನ್ನು (Screen ಅಥವಾ Grid) ನೆನಪಿಟ್ಟು ಅದರಲ್ಲೇ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ, Screen ಪುಟಕ್ಕೆ Grid ನ ಅಂಚುಗಳಿವೆ, Throw ಗೆ ಹೆಚ್ಚು ಜಾಗದೊಂದಿಗೆ."
-      ],
-      "ne": [
-        "**Throw:** प्रोजेक्टरको नयाँ स्विच: Generic, स्पेक सिटबाट throw ratio लेख्न (दुवै छेउमा एउटै अङ्क भनेको फिक्स्ड लेन्स), वा Database, जसमा Panasonic PT-RZ970 का लेन्स समूहअनुसार छन्। नयाँ प्रोजेक्ट Generic मा सुरु हुन्छन्, र Reset ले दुवै पक्ष फर्काउँछ।",
-        "**Properties:** Width र Height का लागि एउटै Step बाकस, दुई लाइनको दायाँपट्टि।",
-        "**Shortcuts:** Projection को माथिल्लो पट्टीमा अब LED मा जस्तै Settings र Help बीच Shortcuts मेनु छ।",
-        "**Projection:** प्रोजेक्टले खुला ट्याब (Screen वा Grid) सम्झन्छ र त्यसैमा फेरि खुल्छ, र Screen पृष्ठमा Grid का मार्जिन छन्, Throw का लागि बढी ठाउँसहित।"
-      ],
-      "km": [
-        "**Throw:** កុងតាក់ម៉ាស៊ីនបញ្ចាំងថ្មី៖ Generic សម្រាប់វាយ throw ratio ពីសន្លឹកលក្ខណៈបច្ចេកទេស (លេខដូចគ្នានៅចុងទាំងពីរ គឺកែវថតថេរ) ឬ Database ដែលមានកែវថតរបស់ Panasonic PT-RZ970 តាមក្រុម។ គម្រោងថ្មីចាប់ផ្ដើមនៅ Generic ហើយ Reset នាំភាគីទាំងពីរត្រឡប់មកវិញ។",
-        "**Properties:** ប្រអប់ Step តែមួយសម្រាប់ Width និង Height នៅខាងស្ដាំបន្ទាត់ទាំងពីរ។",
-        "**Shortcuts:** របារខាងលើនៃ Projection ឥឡូវមានម៉ឺនុយ Shortcuts នៅចន្លោះ Settings និង Help ដូចនៅក្នុង LED។",
-        "**Projection:** គម្រោងចងចាំផ្ទាំងដែលបើក (Screen ឬ Grid) ហើយបើកឡើងវិញនៅលើវា ហើយទំព័រ Screen មានរឹមដូច Grid ដោយមានកន្លែងច្រើនជាងមុនសម្រាប់ Throw។"
-      ],
-      "kk": [
-        "**Throw:** жаңа проектор ауыстырғышы: Generic — техникалық парақтағы throw ratio мәнін енгізу үшін (екі шетте бірдей сан — тұрақты объектив), немесе Database — Panasonic PT-RZ970 объективтері топтар бойынша. Жаңа жобалар Generic күйінде басталады, ал Reset екі жақты да қалпына келтіреді.",
-        "**Properties:** Width пен Height үшін бір Step өрісі, екі жолдың оң жағында.",
-        "**Shortcuts:** Projection жоғарғы жолағында енді LED-тегідей Settings пен Help арасында Shortcuts мәзірі бар.",
-        "**Projection:** жоба ашық қойындыны (Screen немесе Grid) есте сақтап, қайта сонда ашылады, ал Screen бетінде Grid шеттері бар, Throw үшін көбірек орын бар."
-      ],
-      "uz": [
-        "**Throw:** proyektorning yangi kaliti: texnik varaqdagi throw ratio’ni yozish uchun Generic (ikki uchida bir xil son – qo‘zg‘almas obyektiv) yoki Panasonic PT-RZ970 obyektivlari guruhlar bo‘yicha berilgan Database. Yangi loyihalar Generic’da boshlanadi, Reset esa ikkala tomonni qaytaradi.",
-        "**Properties:** Width va Height uchun bitta Step katagi, ikki qatorning o‘ng tomonida.",
-        "**Shortcuts:** Projection’ning yuqori panelida endi LED’dagidek Settings va Help orasida Shortcuts menyusi bor.",
-        "**Projection:** loyiha ochiq varaqni (Screen yoki Grid) eslab qoladi va yana o‘sha yerda ochiladi, Screen sahifasida esa Grid chegaralari bor, Throw uchun ko‘proq joy bilan."
-      ],
-      "am": [
-        "**Throw:** አዲስ የፕሮጀክተር ማብሪያ፦ Generic ከመግለጫ ሉህ ላይ throw ratio ለመጻፍ (በሁለቱም ጫፍ ተመሳሳይ ቁጥር ቋሚ ሌንስ ነው)፣ ወይም Database የPanasonic PT-RZ970 ሌንሶችን በቡድን የያዘ። አዳዲስ ፕሮጀክቶች በGeneric ይጀምራሉ፣ Reset ደግሞ ሁለቱንም ጎኖች ይመልሳል።",
-        "**Properties:** ለWidth እና ለHeight አንድ የStep ሳጥን፣ ከሁለቱ መስመሮች በስተቀኝ።",
-        "**Shortcuts:** የProjection የላይኛው አሞሌ አሁን እንደ LED በSettings እና በHelp መካከል የShortcuts ምናሌ አለው።",
-        "**Projection:** ፕሮጀክቱ የተከፈተውን ትር (Screen ወይም Grid) ያስታውሳል እዚያው ላይ እንደገና ይከፈታል፣ የScreen ገጹም የGrid ህዳጎች አሉት፣ ለThrow ተጨማሪ ቦታ አለው።"
-      ],
-      "sl": [
-        "**Throw:** novo stikalo projektorja: Generic, za vnos throw ratio iz tehničnega lista (enaka številka na obeh koncih je fiksni objektiv), ali Database, z objektivi Panasonic PT-RZ970 po skupinah. Novi projekti se začnejo na Generic, Reset pa vrne obe strani.",
-        "**Properties:** eno polje Step za Width in Height, desno od obeh vrstic.",
-        "**Shortcuts:** zgornja vrstica Projection ima zdaj meni Shortcuts med Settings in Help, kot pri LED.",
-        "**Projection:** projekt si zapomni odprt zavihek (Screen ali Grid) in se znova odpre na njem, stran Screen pa ima robove kot Grid, z več prostora za Throw."
-      ],
-      "kab": [
-        "**Throw:** taqeffalt tamaynutt n uprojektur: Generic, i wakken ad taruḍ throw ratio seg tferkit n tlelli (yiwen wuṭṭun ɣer yixfawen i sin d tiṭ tusbiḍt), neɣ Database, s tiṭawin n Panasonic PT-RZ970 s ugraw. Isenfaren imaynuten ttbeddun deg Generic, u Reset yettarra idisan i sin.",
-        "**Properties:** yiwet n tenkult Step i Width d Height, ɣer uyeffus n yizirigen i sin.",
-        "**Shortcuts:** afeggag n ufella n Projection yesɛa tura umuɣ Shortcuts, gar Settings d Help, am deg LED.",
-        "**Projection:** asenfar yettmekti iccer yeldin (Screen neɣ Grid) u ad yeldi daɣen fell-as, asebter Screen yesɛa iran n Grid, s wadeg ugar i Throw."
       ]
     }
   }
