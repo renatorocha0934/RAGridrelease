@@ -1,9 +1,65 @@
 {
-  "version": "4.1.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.1.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.1.0/RAGrid-Mac.dmg",
+  "version": "4.2.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.2.0": {
+      "en": [
+        "**Dome projection:** images and videos on a dome are now carried by the projectors inside it: each one gets its own piece of the domemaster with the blend, computed on the graphics card. Videos on the dome play in every format, with no more green image, and images go up to 8K.",
+        "**Fit box for the dome:** Fit, Fill, Stretch, Auto (the image inside the area the projectors cover, finding the fisheye circle), scale and Play/Pause when you add an image or video; right-click Fit, Fill and Stretch also work on the dome.",
+        "**Dome scenes:** the Full dome demo with 5 projectors at the edge (they and their trusses move with the dome), Add projector around the edge, a translucent dome (See-through, opacity in 10% steps), four views (Below, Above, Diagonal, Inside) and a human-eye lens inside the dome. New Classic building with wings.",
+        "**3D Stage:** Grid and Beams switches to show only the projection, the test pattern matching at the seams of curved screens and on the extended screen, and new Layers icons for the dome, the square room, the laser level and the laser meter."
+      ],
+      "pt": [
+        "**Projeção no domo:** imagens e vídeos no domo agora vão pelos projetores de dentro dele: cada um recebe o seu pedaço do domemaster com o blend, calculado na placa de vídeo. Os vídeos no domo tocam em todos os formatos, sem a imagem verde, e as imagens vão até 8K.",
+        "**Caixa de encaixe do domo:** Fit, Fill, Stretch, Auto (a imagem dentro da área que os projetores cobrem, achando o círculo do fisheye), escala e Play/Pause ao inserir uma imagem ou vídeo; o Fit, Fill e Stretch do botão direito também valem no domo.",
+        "**Cenas de domo:** o demo do Full dome com 5 projetores na borda (eles e as treliças andam com o domo), o Add projector pela borda, o domo translúcido (See-through, opacidade de 10 em 10%), quatro vistas (Below, Above, Diagonal, Inside) e a lente do olho humano dentro do domo. Novo prédio clássico com as alas.",
+        "**3D Stage:** os interruptores Grid e Beams para ver só a projeção, o test pattern casando nas emendas das telas curvas e na tela estendida, e novos ícones no Layers para o domo, a sala quadrada, o laser level e o laser meter."
+      ],
+      "es": [
+        "**Proyección en el domo:** las imágenes y los videos en un domo ahora los llevan los proyectores de dentro: cada uno recibe su parte del domemaster con el blend, calculada en la tarjeta gráfica. Los videos en el domo se reproducen en todos los formatos, sin la imagen verde, y las imágenes llegan a 8K.",
+        "**Caja de ajuste del domo:** Fit, Fill, Stretch, Auto (la imagen dentro del área que cubren los proyectores, encontrando el círculo fisheye), escala y Play/Pause al insertar una imagen o un video; Fit, Fill y Stretch del clic derecho también funcionan en el domo.",
+        "**Escenas de domo:** la demo del Full dome con 5 proyectores en el borde (ellos y sus estructuras se mueven con el domo), Add projector por el borde, el domo translúcido (See-through, opacidad de 10 en 10%), cuatro vistas (Below, Above, Diagonal, Inside) y la lente del ojo humano dentro del domo. Nuevo edificio clásico con alas.",
+        "**3D Stage:** los interruptores Grid y Beams para ver solo la proyección, el test pattern que coincide en las uniones de las pantallas curvas y en la pantalla extendida, y nuevos iconos en Layers para el domo, la sala cuadrada, el laser level y el laser meter."
+      ],
+      "fr": [
+        "**Projection sur le dôme :** les images et vidéos sur un dôme sont désormais portées par les projecteurs placés à l'intérieur : chacun reçoit sa partie du domemaster avec le blend, calculée par la carte graphique. Les vidéos sur le dôme se lisent dans tous les formats, sans image verte, et les images vont jusqu'à 8K.",
+        "**Boîte d'ajustement du dôme :** Fit, Fill, Stretch, Auto (l'image dans la zone couverte par les projecteurs, en trouvant le cercle fisheye), échelle et Play/Pause à l'ajout d'une image ou d'une vidéo ; Fit, Fill et Stretch du clic droit fonctionnent aussi sur le dôme.",
+        "**Scènes de dôme :** la démo Full dome avec 5 projecteurs sur le bord (eux et leurs structures suivent le dôme), Add projector sur le bord, le dôme translucide (See-through, opacité par pas de 10 %), quatre vues (Below, Above, Diagonal, Inside) et l'objectif de l'œil humain à l'intérieur du dôme. Nouveau bâtiment classique avec ailes.",
+        "**3D Stage :** les interrupteurs Grid et Beams pour ne voir que la projection, le test pattern qui se raccorde aux jointures des écrans courbes et sur l'écran étendu, et de nouvelles icônes Layers pour le dôme, la salle carrée, le laser level et le laser meter."
+      ],
+      "de": [
+        "**Kuppelprojektion:** Bilder und Videos auf einer Kuppel werden jetzt von den Projektoren im Inneren getragen: Jeder erhält seinen Teil des Domemasters mit Blending, berechnet auf der Grafikkarte. Videos auf der Kuppel laufen in allen Formaten ohne grünes Bild, und Bilder gehen bis 8K.",
+        "**Einpassbox der Kuppel:** Fit, Fill, Stretch, Auto (das Bild innerhalb der von den Projektoren abgedeckten Fläche, mit Erkennung des Fisheye-Kreises), Skalierung und Play/Pause beim Einfügen eines Bildes oder Videos; Fit, Fill und Stretch per Rechtsklick wirken auch auf der Kuppel.",
+        "**Kuppelszenen:** die Full-dome-Demo mit 5 Projektoren am Rand (sie und ihre Traversen bewegen sich mit der Kuppel), Add projector am Rand, eine durchscheinende Kuppel (See-through, Deckkraft in 10-%-Schritten), vier Ansichten (Below, Above, Diagonal, Inside) und ein Objektiv wie das menschliche Auge in der Kuppel. Neues klassisches Gebäude mit Flügeln.",
+        "**3D Stage:** die Schalter Grid und Beams, um nur die Projektion zu sehen, das Testbild passend an den Nahtstellen gekrümmter Leinwände und auf dem erweiterten Bildschirm, und neue Layers-Symbole für Kuppel, quadratischen Raum, Laser level und Laser meter."
+      ],
+      "it": [
+        "**Proiezione sulla cupola:** immagini e video su una cupola ora sono portati dai proiettori al suo interno: ognuno riceve la sua parte del domemaster con il blend, calcolata dalla scheda grafica. I video sulla cupola si riproducono in tutti i formati, senza l'immagine verde, e le immagini arrivano a 8K.",
+        "**Riquadro di adattamento della cupola:** Fit, Fill, Stretch, Auto (l'immagine dentro l'area coperta dai proiettori, trovando il cerchio fisheye), scala e Play/Pause quando inserisci un'immagine o un video; Fit, Fill e Stretch del clic destro funzionano anche sulla cupola.",
+        "**Scene a cupola:** la demo Full dome con 5 proiettori sul bordo (loro e le strutture si muovono con la cupola), Add projector lungo il bordo, la cupola traslucida (See-through, opacità a passi del 10%), quattro viste (Below, Above, Diagonal, Inside) e l'obiettivo dell'occhio umano dentro la cupola. Nuovo edificio classico con le ali.",
+        "**3D Stage:** gli interruttori Grid e Beams per vedere solo la proiezione, il test pattern che combacia nelle giunzioni degli schermi curvi e sullo schermo esteso, e nuove icone di Layers per la cupola, la sala quadrata, il laser level e il laser meter."
+      ],
+      "ja": [
+        "**ドーム投影:** ドーム上の画像と動画は、内側のプロジェクターが投影するようになりました。各プロジェクターがブレンド付きでドームマスターの担当部分を受け取り、グラフィックカードで計算します。ドーム上の動画はすべての形式で再生され、緑色の画像は出なくなり、画像は 8K まで対応します。",
+        "**ドームのフィットボックス:** 画像や動画を挿入すると、Fit、Fill、Stretch、Auto(プロジェクターが照らす範囲に画像を収め、魚眼の円を自動検出)、スケール、Play/Pause が使えます。右クリックの Fit、Fill、Stretch もドームで有効です。",
+        "**ドームシーン:** 縁に 5 台のプロジェクターを置いた Full dome デモ(プロジェクターとトラスはドームと一緒に動く)、縁への Add projector、半透明ドーム(See-through、不透明度は 10% 刻み)、4 つのビュー(Below、Above、Diagonal、Inside)、ドーム内での人の目のレンズ。翼のある新しいクラシック建築。",
+        "**3D Stage:** 投影だけを見るための Grid と Beams のスイッチ、曲面スクリーンの継ぎ目と拡張画面で合うテストパターン、ドーム・正方形の部屋・Laser level・Laser meter の新しい Layers アイコン。"
+      ],
+      "zh-Hans": [
+        "**穹顶投影:** 穹顶上的图像和视频现在由穹顶内的投影机投射:每台投影机获得带融合的 domemaster 对应部分,由显卡计算。穹顶上的视频支持所有格式播放,不再出现绿色画面,图像最高支持 8K。",
+        "**穹顶适配框:** 插入图像或视频时提供 Fit、Fill、Stretch、Auto(将图像放入投影机覆盖的区域,并自动识别鱼眼圆)、缩放和 Play/Pause;右键的 Fit、Fill 和 Stretch 也适用于穹顶。",
+        "**穹顶场景:** 边缘有 5 台投影机的 Full dome 演示(投影机和桁架随穹顶一起移动)、沿边缘 Add projector、半透明穹顶(See-through,不透明度以 10% 递进)、四个视图(Below、Above、Diagonal、Inside)以及穹顶内的人眼镜头。新增带两翼的古典建筑。",
+        "**3D Stage:** 只看投影的 Grid 和 Beams 开关,曲面屏接缝处和扩展屏上对齐的测试图,以及穹顶、方形房间、Laser level 和 Laser meter 的新 Layers 图标。"
+      ],
+      "ru": [
+        "**Проекция на купол:** изображения и видео на куполе теперь передают проекторы внутри него: каждый получает свою часть domemaster с блендом, рассчитанную на видеокарте. Видео на куполе воспроизводится во всех форматах без зелёного изображения, а изображения — до 8K.",
+        "**Окно подгонки для купола:** Fit, Fill, Stretch, Auto (изображение в зоне, которую покрывают проекторы, с поиском круга fisheye), масштаб и Play/Pause при добавлении изображения или видео; Fit, Fill и Stretch из правого клика тоже работают на куполе.",
+        "**Сцены с куполом:** демо Full dome с 5 проекторами по краю (они и их фермы двигаются вместе с куполом), Add projector по краю, полупрозрачный купол (See-through, непрозрачность шагами по 10%), четыре вида (Below, Above, Diagonal, Inside) и объектив человеческого глаза внутри купола. Новое классическое здание с крыльями.",
+        "**3D Stage:** переключатели Grid и Beams, чтобы видеть только проекцию, тестовое изображение, совпадающее на стыках изогнутых экранов и на расширенном экране, и новые значки Layers для купола, квадратного зала, Laser level и Laser meter."
+      ]
+    },
     "4.1.0": {
       "en": [
         "**Dome:** Domemaster images now map correctly on domes. The new Dome box (right-click on the dome > Dome, in the left bar) adjusts everything in one place: preset, aperture, resolution from 1024 to 8192, azimuth, tilt and roll, offset, scale, aspect, flip, corner pin, opacity and the circle mask.",
@@ -114,308 +170,6 @@
         "**Видео:** 3D Stage воспроизводит контент на экранах, включая HAP и DXV, для быстрого просмотра.",
         "**Дистанционное управление:** управляйте R-A Grid через Bitfocus Companion и по OSC.",
         "**LED:** совместимые LED-контроллеры и планы, импортированные из файлов DWG."
-      ]
-    },
-    "3.1.4": {
-      "en": [
-        "**Screen:** with one projector, drag the projector in the 3D drawing to change the distance, or click it and turn the mouse wheel to change the zoom. The light that passes the screen now reaches the floor.",
-        "**Throw:** the mouse wheel in the Distance and Image boxes changes the value in steps of 0.10, and the boxes are aligned.",
-        "**Image vs screen:** when the image is smaller than the screen, the box shows how much is missing, and it has a reset button."
-      ],
-      "pt": [
-        "**Screen:** com um projetor, arraste o projetor no desenho 3D para mudar a distância, ou clique nele e gire a roda do mouse para mudar o zoom. A luz que passa da tela agora chega ao chão.",
-        "**Throw:** a roda do mouse nas caixas Distance e Image muda o valor em passos de 0.10, e as caixas ficaram alinhadas.",
-        "**Image vs screen:** quando a imagem é menor que a tela, a caixa mostra quanto falta, e ela ganhou um botão de reset."
-      ],
-      "es": [
-        "**Screen:** con un proyector, arrastra el proyector en el dibujo 3D para cambiar la distancia, o haz clic en él y gira la rueda del ratón para cambiar el zoom. La luz que sobrepasa la pantalla ahora llega al suelo.",
-        "**Throw:** la rueda del ratón en las casillas Distance e Image cambia el valor en pasos de 0.10, y las casillas quedaron alineadas.",
-        "**Image vs screen:** cuando la imagen es menor que la pantalla, la casilla muestra cuánto falta, y ahora tiene un botón de reinicio."
-      ],
-      "fr": [
-        "**Screen :** avec un projecteur, faites glisser le projecteur dans le dessin 3D pour changer la distance, ou cliquez dessus et tournez la molette de la souris pour changer le zoom. La lumière qui dépasse l'écran atteint maintenant le sol.",
-        "**Throw :** la molette de la souris dans les cases Distance et Image change la valeur par pas de 0.10, et les cases sont alignées.",
-        "**Image vs screen :** quand l'image est plus petite que l'écran, la case montre combien il manque, et elle a un bouton de réinitialisation."
-      ],
-      "de": [
-        "**Screen:** mit einem Projektor ziehen Sie den Projektor in der 3D-Zeichnung, um die Entfernung zu ändern, oder klicken Sie ihn an und drehen Sie das Mausrad, um den Zoom zu ändern. Das Licht, das über die Leinwand hinausgeht, erreicht jetzt den Boden.",
-        "**Throw:** das Mausrad in den Feldern Distance und Image ändert den Wert in Schritten von 0.10, und die Felder sind ausgerichtet.",
-        "**Image vs screen:** wenn das Bild kleiner als die Leinwand ist, zeigt das Feld, wie viel fehlt, und es hat eine Reset-Taste."
-      ],
-      "it": [
-        "**Screen:** con un proiettore, trascina il proiettore nel disegno 3D per cambiare la distanza, oppure fai clic su di esso e gira la rotella del mouse per cambiare lo zoom. La luce che supera lo schermo ora arriva al pavimento.",
-        "**Throw:** la rotella del mouse nelle caselle Distance e Image cambia il valore a passi di 0.10, e le caselle sono allineate.",
-        "**Image vs screen:** quando l'immagine è più piccola dello schermo, la casella mostra quanto manca, e ha un pulsante di reset."
-      ],
-      "nl": [
-        "**Screen:** met één projector sleept u de projector in de 3D-tekening om de afstand te wijzigen, of klikt u erop en draait u aan het muiswiel om de zoom te wijzigen. Het licht dat voorbij het scherm valt, bereikt nu de vloer.",
-        "**Throw:** het muiswiel in de vakken Distance en Image wijzigt de waarde in stappen van 0.10, en de vakken zijn uitgelijnd.",
-        "**Image vs screen:** als het beeld kleiner is dan het scherm, toont het vak hoeveel er ontbreekt, en het heeft een resetknop."
-      ],
-      "ru": [
-        "**Screen:** с одним проектором перетащите проектор на 3D-рисунке, чтобы изменить расстояние, или щёлкните по нему и вращайте колесо мыши, чтобы изменить зум. Свет, выходящий за экран, теперь доходит до пола.",
-        "**Throw:** колесо мыши в полях Distance и Image меняет значение с шагом 0.10, и поля выровнены.",
-        "**Image vs screen:** когда изображение меньше экрана, блок показывает, сколько не хватает, и в нём появилась кнопка сброса."
-      ],
-      "tr": [
-        "**Screen:** tek projektörle, mesafeyi değiştirmek için 3D çizimde projektörü sürükleyin veya zoom'u değiştirmek için ona tıklayıp fare tekerleğini çevirin. Perdeyi aşan ışık artık zemine ulaşıyor.",
-        "**Throw:** Distance ve Image kutularında fare tekerleği değeri 0.10'luk adımlarla değiştirir ve kutular hizalandı.",
-        "**Image vs screen:** görüntü perdeden küçük olduğunda kutu ne kadar eksik olduğunu gösterir ve bir sıfırlama düğmesi vardır."
-      ],
-      "id": [
-        "**Screen:** dengan satu proyektor, seret proyektor di gambar 3D untuk mengubah jarak, atau klik proyektor dan putar roda mouse untuk mengubah zoom. Cahaya yang melewati layar kini sampai ke lantai.",
-        "**Throw:** roda mouse di kotak Distance dan Image mengubah nilai dalam langkah 0.10, dan kotak-kotaknya sejajar.",
-        "**Image vs screen:** saat gambar lebih kecil dari layar, kotak menunjukkan berapa kekurangannya, dan ada tombol reset."
-      ],
-      "hu": [
-        "**Screen:** egy projektorral húzza a projektort a 3D rajzon a távolság módosításához, vagy kattintson rá, és forgassa az egérgörgőt a zoom módosításához. A vásznon túlmenő fény most eléri a padlót.",
-        "**Throw:** az egérgörgő a Distance és az Image mezőben 0.10-es lépésekben módosítja az értéket, és a mezők egy vonalban vannak.",
-        "**Image vs screen:** ha a kép kisebb a vászonnál, a mező megmutatja, mennyi hiányzik, és van benne visszaállítás gomb."
-      ],
-      "zh-Hans": [
-        "**Screen:** 使用一台投影机时,在 3D 图中拖动投影机可改变距离,或点击它并滚动鼠标滚轮可改变变焦。超出幕布的光现在会落到地面上。",
-        "**Throw:** 在 Distance 和 Image 框中,鼠标滚轮以 0.10 为步长改变数值,各框已对齐。",
-        "**Image vs screen:** 当图像小于幕布时,该框显示还差多少,并带有重置按钮。"
-      ],
-      "zh-Hant": [
-        "**Screen:** 使用一台投影機時,在 3D 圖中拖曳投影機可改變距離,或點選它並滾動滑鼠滾輪可改變變焦。超出幕布的光現在會落到地面上。",
-        "**Throw:** 在 Distance 和 Image 方塊中,滑鼠滾輪以 0.10 為步長改變數值,各方塊已對齊。",
-        "**Image vs screen:** 當影像小於幕布時,該方塊顯示還差多少,並附有重設按鈕。"
-      ],
-      "ja": [
-        "**Screen:** プロジェクター 1 台のとき、3D の図でプロジェクターをドラッグすると距離が変わり、クリックしてマウスホイールを回すとズームが変わります。スクリーンからはみ出した光は床まで届くようになりました。",
-        "**Throw:** Distance と Image のボックスでマウスホイールを回すと値が 0.10 ずつ変わり、ボックスの位置がそろいました。",
-        "**Image vs screen:** 画像がスクリーンより小さいとき、ボックスに不足分が表示され、リセットボタンも付きました。"
-      ],
-      "ko": [
-        "**Screen:** 프로젝터가 한 대일 때 3D 그림에서 프로젝터를 끌어 거리를 바꾸거나, 프로젝터를 클릭하고 마우스 휠을 돌려 줌을 바꿀 수 있습니다. 스크린을 넘는 빛이 이제 바닥까지 닿습니다.",
-        "**Throw:** Distance와 Image 상자에서 마우스 휠이 값을 0.10 단위로 바꾸며, 상자들이 정렬되었습니다.",
-        "**Image vs screen:** 이미지가 스크린보다 작으면 상자에 부족한 양이 표시되고, 재설정 버튼이 생겼습니다."
-      ],
-      "ar": [
-        "**Screen:** مع جهاز عرض واحد، اسحب جهاز العرض في الرسم 3D لتغيير المسافة، أو انقر عليه وأدر عجلة الفأرة لتغيير الزوم. الضوء الذي يتجاوز الشاشة يصل الآن إلى الأرض.",
-        "**Throw:** عجلة الفأرة في خانتي Distance و Image تغيّر القيمة بخطوات 0.10، وأصبحت الخانات على محاذاة واحدة.",
-        "**Image vs screen:** عندما تكون الصورة أصغر من الشاشة، تعرض الخانة مقدار النقص، وفيها زر إعادة ضبط."
-      ],
-      "th": [
-        "**Screen:** เมื่อใช้โปรเจกเตอร์เครื่องเดียว ลากโปรเจกเตอร์ในภาพ 3D เพื่อเปลี่ยนระยะ หรือคลิกที่โปรเจกเตอร์แล้วหมุนล้อเมาส์เพื่อเปลี่ยนซูม แสงที่เกินจอตอนนี้ตกถึงพื้น",
-        "**Throw:** ล้อเมาส์ในช่อง Distance และ Image เปลี่ยนค่าทีละ 0.10 และช่องต่าง ๆ จัดแนวตรงกันแล้ว",
-        "**Image vs screen:** เมื่อภาพเล็กกว่าจอ กล่องจะแสดงว่าขาดอีกเท่าไร และมีปุ่มรีเซ็ต"
-      ],
-      "hi": [
-        "**Screen:** एक प्रोजेक्टर के साथ, दूरी बदलने के लिए 3D ड्रॉइंग में प्रोजेक्टर को खींचें, या ज़ूम बदलने के लिए उस पर क्लिक करके माउस व्हील घुमाएँ। स्क्रीन से बाहर जाने वाली रोशनी अब फ़र्श तक पहुँचती है।",
-        "**Throw:** Distance और Image बॉक्स में माउस व्हील मान को 0.10 के चरणों में बदलता है, और बॉक्स एक सीध में हैं।",
-        "**Image vs screen:** जब इमेज स्क्रीन से छोटी होती है, तो बॉक्स दिखाता है कि कितना कम है, और इसमें रीसेट बटन है।"
-      ],
-      "vi": [
-        "**Screen:** với một máy chiếu, kéo máy chiếu trong hình vẽ 3D để đổi khoảng cách, hoặc nhấp vào nó và xoay con lăn chuột để đổi zoom. Ánh sáng vượt ra ngoài màn chiếu giờ rọi xuống sàn.",
-        "**Throw:** con lăn chuột trong các ô Distance và Image đổi giá trị theo bước 0.10, và các ô đã thẳng hàng.",
-        "**Image vs screen:** khi hình ảnh nhỏ hơn màn chiếu, ô này cho biết còn thiếu bao nhiêu, và có nút đặt lại."
-      ],
-      "bn": [
-        "**Screen:** একটি প্রজেক্টরে, দূরত্ব বদলাতে 3D আঁকায় প্রজেক্টরটি টেনে নিন, অথবা জুম বদলাতে সেটিতে ক্লিক করে মাউসের চাকা ঘোরান। পর্দা ছাড়িয়ে যাওয়া আলো এখন মেঝেতে পৌঁছায়।",
-        "**Throw:** Distance ও Image বক্সে মাউসের চাকা মানটি 0.10 ধাপে বদলায়, আর বক্সগুলো এক সারিতে সাজানো।",
-        "**Image vs screen:** ছবি পর্দার চেয়ে ছোট হলে বক্সটি দেখায় কতটা কম আছে, আর এতে একটি রিসেট বোতাম আছে।"
-      ],
-      "ms": [
-        "**Screen:** dengan satu projektor, seret projektor dalam lukisan 3D untuk menukar jarak, atau klik padanya dan putar roda tetikus untuk menukar zum. Cahaya yang melepasi skrin kini sampai ke lantai.",
-        "**Throw:** roda tetikus dalam kotak Distance dan Image menukar nilai dalam langkah 0.10, dan kotak-kotak itu sejajar.",
-        "**Image vs screen:** apabila imej lebih kecil daripada skrin, kotak menunjukkan berapa yang kurang, dan ia mempunyai butang set semula."
-      ],
-      "sv": [
-        "**Screen:** med en projektor drar du projektorn i 3D-ritningen för att ändra avståndet, eller klickar på den och rullar mushjulet för att ändra zoomen. Ljuset som går förbi duken når nu golvet.",
-        "**Throw:** mushjulet i rutorna Distance och Image ändrar värdet i steg om 0.10, och rutorna är justerade i linje.",
-        "**Image vs screen:** när bilden är mindre än duken visar rutan hur mycket som saknas, och den har en återställningsknapp."
-      ],
-      "ur": [
-        "**Screen:** ایک پروجیکٹر کے ساتھ، فاصلہ بدلنے کے لیے 3D ڈرائنگ میں پروجیکٹر کو گھسیٹیں، یا زوم بدلنے کے لیے اس پر کلک کر کے ماؤس کا پہیہ گھمائیں۔ اسکرین سے باہر جانے والی روشنی اب فرش تک پہنچتی ہے۔",
-        "**Throw:** Distance اور Image خانوں میں ماؤس کا پہیہ قدر کو 0.10 کے قدموں میں بدلتا ہے، اور خانے ایک سیدھ میں ہیں۔",
-        "**Image vs screen:** جب تصویر اسکرین سے چھوٹی ہو تو خانہ دکھاتا ہے کہ کتنی کمی ہے، اور اس میں ری سیٹ بٹن ہے۔"
-      ],
-      "sw": [
-        "**Screen:** kwa projekta moja, buruta projekta katika mchoro wa 3D ili kubadilisha umbali, au ibofye na uzungushe gurudumu la kipanya ili kubadilisha zoom. Mwanga unaopita skrini sasa unafika sakafuni.",
-        "**Throw:** gurudumu la kipanya katika visanduku vya Distance na Image hubadilisha thamani kwa hatua za 0.10, na visanduku vimepangwa sawa.",
-        "**Image vs screen:** picha ikiwa ndogo kuliko skrini, kisanduku huonyesha kiasi kinachokosekana, na kina kitufe cha kuweka upya."
-      ],
-      "gn": [
-        "**Screen:** peteĩ proyector ndive, embotyryry proyector ta'anga 3D-pe emoambue hag̃ua pe mombyrykue, térã eñemboja hese ha emboguata mouse rueda emoambue hag̃ua zoom. Tesape ohasáva pantalla-gui ko'ág̃a og̃uahẽ yvýpe.",
-        "**Throw:** mouse rueda umi káha Distance ha Image-pe omoambue pe valor 0.10 ha 0.10-pe, ha umi káha oĩ peteĩ líneape.",
-        "**Image vs screen:** ta'anga michĩvérõ pantalla-gui, pe káha ohechauka mboýpa ofalta, ha oreko peteĩ votõ reset rehegua."
-      ],
-      "he": [
-        "**Screen:** עם מקרן אחד, גררו את המקרן בשרטוט ה־3D כדי לשנות את המרחק, או לחצו עליו וסובבו את גלגל העכבר כדי לשנות את הזום. האור שחורג מהמסך מגיע עכשיו לרצפה.",
-        "**Throw:** גלגל העכבר בתיבות Distance ו־Image משנה את הערך בצעדים של 0.10, והתיבות מיושרות.",
-        "**Image vs screen:** כשהתמונה קטנה מהמסך, התיבה מציגה כמה חסר, ויש בה לחצן איפוס."
-      ],
-      "lv": [
-        "**Screen:** ar vienu projektoru velciet projektoru 3D zīmējumā, lai mainītu attālumu, vai noklikšķiniet uz tā un grieziet peles ritenīti, lai mainītu tālummaiņu. Gaisma, kas pārsniedz ekrānu, tagad sasniedz grīdu.",
-        "**Throw:** peles ritenītis lodziņos Distance un Image maina vērtību ar soli 0.10, un lodziņi ir izlīdzināti.",
-        "**Image vs screen:** kad attēls ir mazāks par ekrānu, lodziņš rāda, cik pietrūkst, un tajā ir atiestatīšanas poga."
-      ],
-      "fa": [
-        "**Screen:** با یک پروژکتور، برای تغییر فاصله پروژکتور را در نقشهٔ 3D بکشید، یا روی آن کلیک کنید و چرخ ماوس را بچرخانید تا زوم تغییر کند. نوری که از پرده بیرون می‌زند اکنون به کف می‌رسد.",
-        "**Throw:** چرخ ماوس در کادرهای Distance و Image مقدار را با گام‌های 0.10 تغییر می‌دهد و کادرها هم‌تراز شده‌اند.",
-        "**Image vs screen:** وقتی تصویر کوچک‌تر از پرده است، کادر نشان می‌دهد چقدر کم است، و یک دکمهٔ بازنشانی دارد."
-      ],
-      "pl": [
-        "**Screen:** przy jednym projektorze przeciągnij projektor na rysunku 3D, aby zmienić odległość, albo kliknij go i obróć kółkiem myszy, aby zmienić zoom. Światło wychodzące poza ekran sięga teraz podłogi.",
-        "**Throw:** kółko myszy w polach Distance i Image zmienia wartość w krokach co 0.10, a pola są wyrównane.",
-        "**Image vs screen:** gdy obraz jest mniejszy niż ekran, pole pokazuje, ile brakuje, i ma przycisk resetowania."
-      ],
-      "uk": [
-        "**Screen:** з одним проєктором перетягніть проєктор на 3D-малюнку, щоб змінити відстань, або клацніть його й покрутіть коліщатко миші, щоб змінити зум. Світло, що виходить за екран, тепер сягає підлоги.",
-        "**Throw:** коліщатко миші в полях Distance та Image змінює значення з кроком 0.10, а поля вирівняно.",
-        "**Image vs screen:** коли зображення менше за екран, блок показує, скільки бракує, і має кнопку скидання."
-      ],
-      "ca": [
-        "**Screen:** amb un projector, arrossega el projector al dibuix 3D per canviar la distància, o fes-hi clic i gira la roda del ratolí per canviar el zoom. La llum que sobrepassa la pantalla ara arriba a terra.",
-        "**Throw:** la roda del ratolí a les caselles Distance i Image canvia el valor en passos de 0.10, i les caselles estan alineades.",
-        "**Image vs screen:** quan la imatge és més petita que la pantalla, la casella mostra quant falta, i té un botó de reinici."
-      ],
-      "cs": [
-        "**Screen:** s jedním projektorem přetáhněte projektor ve 3D kresbě a změňte vzdálenost, nebo na něj klikněte a otáčejte kolečkem myši pro změnu zoomu. Světlo, které přesahuje plátno, nyní dopadá na podlahu.",
-        "**Throw:** kolečko myši v polích Distance a Image mění hodnotu po krocích 0.10 a pole jsou zarovnaná.",
-        "**Image vs screen:** když je obraz menší než plátno, pole ukazuje, kolik chybí, a má tlačítko pro reset."
-      ],
-      "fi": [
-        "**Screen:** yhdellä projektorilla vedä projektoria 3D-piirroksessa muuttaaksesi etäisyyttä, tai napsauta sitä ja pyöritä hiiren rullaa muuttaaksesi zoomia. Kankaan yli menevä valo ulottuu nyt lattiaan.",
-        "**Throw:** hiiren rulla Distance- ja Image-kentissä muuttaa arvoa 0.10:n askelin, ja kentät on tasattu.",
-        "**Image vs screen:** kun kuva on kangasta pienempi, ruutu näyttää, kuinka paljon puuttuu, ja siinä on nollauspainike."
-      ],
-      "el": [
-        "**Screen:** με έναν προβολέα, σύρετε τον προβολέα στο σχέδιο 3D για να αλλάξετε την απόσταση, ή κάντε κλικ επάνω του και γυρίστε τη ροδέλα του ποντικιού για να αλλάξετε το ζουμ. Το φως που ξεπερνά την οθόνη φτάνει τώρα στο δάπεδο.",
-        "**Throw:** η ροδέλα του ποντικιού στα πεδία Distance και Image αλλάζει την τιμή με βήματα 0.10, και τα πεδία είναι ευθυγραμμισμένα.",
-        "**Image vs screen:** όταν η εικόνα είναι μικρότερη από την οθόνη, το πλαίσιο δείχνει πόσο λείπει, και έχει κουμπί επαναφοράς."
-      ],
-      "ha": [
-        "**Screen:** da na'urar majigi ɗaya, ja na'urar a cikin zanen 3D don canza nisa, ko danna ta ka juya ƙafar linzamin kwamfuta don canza zoom. Hasken da ya wuce allo yanzu yana kaiwa ƙasa.",
-        "**Throw:** ƙafar linzamin kwamfuta a cikin akwatunan Distance da Image tana canza ƙimar da matakan 0.10, kuma an jera akwatunan daidai.",
-        "**Image vs screen:** idan hoton ya fi allo ƙanƙanta, akwatin yana nuna abin da ya rage, kuma yana da maɓallin sake saitawa."
-      ],
-      "ro": [
-        "**Screen:** cu un singur proiector, trageți proiectorul în desenul 3D pentru a schimba distanța, sau faceți clic pe el și rotiți rotița mouse-ului pentru a schimba zoomul. Lumina care depășește ecranul ajunge acum pe podea.",
-        "**Throw:** rotița mouse-ului în casetele Distance și Image schimbă valoarea în pași de 0.10, iar casetele sunt aliniate.",
-        "**Image vs screen:** când imaginea este mai mică decât ecranul, caseta arată cât lipsește și are un buton de resetare."
-      ],
-      "yo": [
-        "**Screen:** pẹ̀lú pirojẹ́kítọ̀ kan, fa pirojẹ́kítọ̀ náà nínú àwòrán 3D láti yí ìjìnnà padà, tàbí tẹ̀ ẹ́ kí o sì yí kẹ̀kẹ́ asin láti yí zoom padà. Ìmọ́lẹ̀ tí ó kọjá ìbòjú ń dé ilẹ̀ báyìí.",
-        "**Throw:** kẹ̀kẹ́ asin nínú àwọn àpótí Distance àti Image ń yí iye padà ní ìgbésẹ̀ 0.10, a sì ti to àwọn àpótí náà.",
-        "**Image vs screen:** nígbà tí àwòrán bá kéré ju ìbòjú lọ, àpótí náà ń fi iye tí ó kù hàn, ó sì ní bọ́tìnì àtúntò."
-      ],
-      "zu": [
-        "**Screen:** ngeprojektha eyodwa, hudula iprojektha emdwebeni we-3D ukuze ushintshe ibanga, noma uyichofoze bese uphendula isondo legundane ukuze ushintshe i-zoom. Ukukhanya okudlula isikrini manje kufika phansi.",
-        "**Throw:** isondo legundane emabhokisini e-Distance ne-Image lishintsha inani ngezinyathelo zika-0.10, futhi amabhokisi aqondanisiwe.",
-        "**Image vs screen:** uma isithombe sisincane kunesikrini, ibhokisi libonisa ukuthi kusele kangakanani, futhi linenkinobho yokusetha kabusha."
-      ],
-      "fil": [
-        "**Screen:** kapag isang projector, i-drag ang projector sa 3D drawing para baguhin ang distansya, o i-click ito at iikot ang gulong ng mouse para baguhin ang zoom. Ang liwanag na lumalampas sa screen ay umaabot na ngayon sa sahig.",
-        "**Throw:** binabago ng gulong ng mouse sa mga kahong Distance at Image ang halaga nang tig-0.10, at nakahanay na ang mga kahon.",
-        "**Image vs screen:** kapag mas maliit ang larawan kaysa screen, ipinapakita ng kahon kung gaano ang kulang, at may reset button ito."
-      ],
-      "ta": [
-        "**Screen:** ஒரு புரொஜெக்டருடன், தூரத்தை மாற்ற 3D வரைபடத்தில் புரொஜெக்டரை இழுக்கவும், அல்லது ஜூமை மாற்ற அதைக் கிளிக் செய்து மவுஸ் சக்கரத்தைச் சுழற்றவும். திரையைத் தாண்டும் ஒளி இப்போது தரையை அடைகிறது.",
-        "**Throw:** Distance மற்றும் Image பெட்டிகளில் மவுஸ் சக்கரம் மதிப்பை 0.10 படிகளில் மாற்றுகிறது, பெட்டிகள் ஒரே வரிசையில் உள்ளன.",
-        "**Image vs screen:** படம் திரையை விட சிறியதாக இருக்கும்போது, எவ்வளவு குறைவு என்பதைப் பெட்டி காட்டுகிறது, மீட்டமை பொத்தானும் உள்ளது."
-      ],
-      "te": [
-        "**Screen:** ఒక ప్రొజెక్టర్‌తో, దూరాన్ని మార్చడానికి 3D చిత్రంలో ప్రొజెక్టర్‌ను లాగండి, లేదా జూమ్ మార్చడానికి దానిపై క్లిక్ చేసి మౌస్ చక్రాన్ని తిప్పండి. తెరను దాటే కాంతి ఇప్పుడు నేలను చేరుతుంది.",
-        "**Throw:** Distance మరియు Image పెట్టెల్లో మౌస్ చక్రం విలువను 0.10 అడుగుల్లో మారుస్తుంది, పెట్టెలు ఒకే వరుసలో ఉన్నాయి.",
-        "**Image vs screen:** చిత్రం తెర కంటే చిన్నదైనప్పుడు, ఎంత తక్కువ ఉందో పెట్టె చూపిస్తుంది, రీసెట్ బటన్ కూడా ఉంది."
-      ],
-      "mr": [
-        "**Screen:** एका प्रोजेक्टरसह, अंतर बदलण्यासाठी 3D चित्रात प्रोजेक्टर ओढा, किंवा झूम बदलण्यासाठी त्यावर क्लिक करून माउसचे चाक फिरवा. पडद्याबाहेर जाणारा प्रकाश आता जमिनीपर्यंत पोहोचतो.",
-        "**Throw:** Distance आणि Image चौकटींमध्ये माउसचे चाक मूल्य 0.10 च्या टप्प्यांनी बदलते, आणि चौकटी एका ओळीत आहेत.",
-        "**Image vs screen:** प्रतिमा पडद्यापेक्षा लहान असते तेव्हा चौकट किती कमी आहे ते दाखवते, आणि त्यात रीसेट बटण आहे."
-      ],
-      "da": [
-        "**Screen:** med én projektor trækker du projektoren i 3D-tegningen for at ændre afstanden, eller klikker på den og drejer musehjulet for at ændre zoomen. Lyset, der går ud over lærredet, når nu gulvet.",
-        "**Throw:** musehjulet i felterne Distance og Image ændrer værdien i trin på 0.10, og felterne er justeret på linje.",
-        "**Image vs screen:** når billedet er mindre end lærredet, viser feltet, hvor meget der mangler, og det har en nulstillingsknap."
-      ],
-      "nb": [
-        "**Screen:** med én projektor drar du projektoren i 3D-tegningen for å endre avstanden, eller klikker på den og ruller musehjulet for å endre zoomen. Lyset som går utenfor lerretet, når nå gulvet.",
-        "**Throw:** musehjulet i feltene Distance og Image endrer verdien i trinn på 0.10, og feltene er justert på linje.",
-        "**Image vs screen:** når bildet er mindre enn lerretet, viser feltet hvor mye som mangler, og det har en tilbakestillingsknapp."
-      ],
-      "lt": [
-        "**Screen:** su vienu projektoriumi vilkite projektorių 3D brėžinyje, kad pakeistumėte atstumą, arba spustelėkite jį ir sukite pelės ratuką, kad pakeistumėte mastelį. Už ekrano išeinanti šviesa dabar pasiekia grindis.",
-        "**Throw:** pelės ratukas laukuose Distance ir Image keičia reikšmę 0.10 žingsniais, o laukai sulygiuoti.",
-        "**Image vs screen:** kai vaizdas mažesnis už ekraną, langelis rodo, kiek trūksta, ir turi atkūrimo mygtuką."
-      ],
-      "et": [
-        "**Screen:** ühe projektoriga lohistage projektorit 3D-joonisel, et muuta kaugust, või klõpsake sellel ja kerige hiireratast, et muuta suumi. Ekraanist üle ulatuv valgus jõuab nüüd põrandale.",
-        "**Throw:** hiireratas väljadel Distance ja Image muudab väärtust 0.10 sammuga ning väljad on joondatud.",
-        "**Image vs screen:** kui pilt on ekraanist väiksem, näitab kast, kui palju puudu on, ja sellel on lähtestamisnupp."
-      ],
-      "sk": [
-        "**Screen:** s jedným projektorom potiahnite projektor v 3D kresbe a zmeňte vzdialenosť, alebo naň kliknite a otáčajte kolieskom myši na zmenu zoomu. Svetlo, ktoré presahuje plátno, teraz dopadá na podlahu.",
-        "**Throw:** koliesko myši v poliach Distance a Image mení hodnotu po krokoch 0.10 a polia sú zarovnané.",
-        "**Image vs screen:** keď je obraz menší než plátno, pole ukazuje, koľko chýba, a má tlačidlo na reset."
-      ],
-      "bg": [
-        "**Screen:** с един проектор плъзнете проектора в 3D чертежа, за да промените разстоянието, или щракнете върху него и завъртете колелцето на мишката, за да промените зума. Светлината, която излиза извън екрана, вече стига до пода.",
-        "**Throw:** колелцето на мишката в полетата Distance и Image променя стойността на стъпки от 0.10, а полетата са подравнени.",
-        "**Image vs screen:** когато изображението е по-малко от екрана, полето показва колко не достига и има бутон за нулиране."
-      ],
-      "sr": [
-        "**Screen:** са једним пројектором превуците пројектор на 3D цртежу да промените растојање, или кликните на њега и окрећите точкић миша да промените зум. Светло које прелази платно сада стиже до пода.",
-        "**Throw:** точкић миша у пољима Distance и Image мења вредност у корацима од 0.10, а поља су поравната.",
-        "**Image vs screen:** када је слика мања од платна, поље показује колико недостаје и има дугме за ресетовање."
-      ],
-      "hr": [
-        "**Screen:** s jednim projektorom povucite projektor na 3D crtežu da promijenite udaljenost, ili kliknite na njega i okrećite kotačić miša da promijenite zum. Svjetlo koje prelazi platno sada dopire do poda.",
-        "**Throw:** kotačić miša u poljima Distance i Image mijenja vrijednost u koracima od 0.10, a polja su poravnata.",
-        "**Image vs screen:** kada je slika manja od platna, polje pokazuje koliko nedostaje i ima gumb za resetiranje."
-      ],
-      "gu": [
-        "**Screen:** એક પ્રોજેક્ટર સાથે, અંતર બદલવા 3D ચિત્રમાં પ્રોજેક્ટરને ખેંચો, અથવા ઝૂમ બદલવા તેના પર ક્લિક કરીને માઉસનું ચક્ર ફેરવો. પડદાની બહાર જતો પ્રકાશ હવે ભોંય સુધી પહોંચે છે.",
-        "**Throw:** Distance અને Image ખાનાંમાં માઉસનું ચક્ર મૂલ્યને 0.10 નાં પગલાંમાં બદલે છે, અને ખાનાં એક હારમાં છે.",
-        "**Image vs screen:** જ્યારે છબી પડદા કરતાં નાની હોય, ત્યારે ખાનું બતાવે છે કે કેટલું ઓછું છે, અને તેમાં રીસેટ બટન છે."
-      ],
-      "pa": [
-        "**Screen:** ਇੱਕ ਪ੍ਰੋਜੈਕਟਰ ਨਾਲ, ਦੂਰੀ ਬਦਲਣ ਲਈ 3D ਡਰਾਇੰਗ ਵਿੱਚ ਪ੍ਰੋਜੈਕਟਰ ਨੂੰ ਖਿੱਚੋ, ਜਾਂ ਜ਼ੂਮ ਬਦਲਣ ਲਈ ਉਸ 'ਤੇ ਕਲਿੱਕ ਕਰਕੇ ਮਾਊਸ ਦਾ ਪਹੀਆ ਘੁਮਾਓ। ਸਕ੍ਰੀਨ ਤੋਂ ਬਾਹਰ ਜਾਣ ਵਾਲੀ ਰੌਸ਼ਨੀ ਹੁਣ ਫ਼ਰਸ਼ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।",
-        "**Throw:** Distance ਅਤੇ Image ਖਾਨਿਆਂ ਵਿੱਚ ਮਾਊਸ ਦਾ ਪਹੀਆ ਮੁੱਲ ਨੂੰ 0.10 ਦੇ ਕਦਮਾਂ ਵਿੱਚ ਬਦਲਦਾ ਹੈ, ਅਤੇ ਖਾਨੇ ਇੱਕ ਸੇਧ ਵਿੱਚ ਹਨ।",
-        "**Image vs screen:** ਜਦੋਂ ਤਸਵੀਰ ਸਕ੍ਰੀਨ ਤੋਂ ਛੋਟੀ ਹੁੰਦੀ ਹੈ, ਖਾਨਾ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਕਿੰਨੀ ਘੱਟ ਹੈ, ਅਤੇ ਇਸ ਵਿੱਚ ਰੀਸੈੱਟ ਬਟਨ ਹੈ।"
-      ],
-      "kn": [
-        "**Screen:** ಒಂದು ಪ್ರೊಜೆಕ್ಟರ್‌ನೊಂದಿಗೆ, ದೂರವನ್ನು ಬದಲಿಸಲು 3D ಚಿತ್ರದಲ್ಲಿ ಪ್ರೊಜೆಕ್ಟರ್ ಅನ್ನು ಎಳೆಯಿರಿ, ಅಥವಾ ಜೂಮ್ ಬದಲಿಸಲು ಅದರ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ಮೌಸ್ ಚಕ್ರವನ್ನು ತಿರುಗಿಸಿ. ಪರದೆಯನ್ನು ದಾಟುವ ಬೆಳಕು ಈಗ ನೆಲವನ್ನು ತಲುಪುತ್ತದೆ.",
-        "**Throw:** Distance ಮತ್ತು Image ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ಮೌಸ್ ಚಕ್ರವು ಮೌಲ್ಯವನ್ನು 0.10 ಹಂತಗಳಲ್ಲಿ ಬದಲಿಸುತ್ತದೆ, ಮತ್ತು ಪೆಟ್ಟಿಗೆಗಳು ಒಂದೇ ಸಾಲಿನಲ್ಲಿವೆ.",
-        "**Image vs screen:** ಚಿತ್ರವು ಪರದೆಗಿಂತ ಚಿಕ್ಕದಾಗಿದ್ದಾಗ, ಎಷ್ಟು ಕಡಿಮೆ ಇದೆ ಎಂದು ಪೆಟ್ಟಿಗೆ ತೋರಿಸುತ್ತದೆ, ಮತ್ತು ಅದರಲ್ಲಿ ರೀಸೆಟ್ ಬಟನ್ ಇದೆ."
-      ],
-      "ne": [
-        "**Screen:** एउटा प्रोजेक्टरसँग, दूरी बदल्न 3D चित्रमा प्रोजेक्टरलाई तान्नुहोस्, वा जुम बदल्न त्यसमा क्लिक गरेर माउसको पाङ्ग्रा घुमाउनुहोस्। पर्दाबाहिर जाने प्रकाश अब भुइँसम्म पुग्छ।",
-        "**Throw:** Distance र Image बाकसमा माउसको पाङ्ग्राले मानलाई 0.10 को चरणमा बदल्छ, र बाकसहरू एउटै लहरमा छन्।",
-        "**Image vs screen:** छवि पर्दाभन्दा सानो हुँदा बाकसले कति कम छ भनेर देखाउँछ, र यसमा रिसेट बटन छ।"
-      ],
-      "km": [
-        "**Screen:** ជាមួយម៉ាស៊ីនបញ្ចាំងមួយ សូមអូសម៉ាស៊ីនបញ្ចាំងក្នុងគំនូរ 3D ដើម្បីប្ដូរចម្ងាយ ឬចុចលើវាហើយបង្វិលកង់កណ្ដុរដើម្បីប្ដូរ zoom។ ពន្លឺដែលហួសអេក្រង់ឥឡូវទៅដល់កម្រាលឥដ្ឋ។",
-        "**Throw:** កង់កណ្ដុរក្នុងប្រអប់ Distance និង Image ប្ដូរតម្លៃម្ដង 0.10 ហើយប្រអប់ទាំងនោះត្រូវបានតម្រឹមជួរ។",
-        "**Image vs screen:** ពេលរូបភាពតូចជាងអេក្រង់ ប្រអប់បង្ហាញថាខ្វះប៉ុន្មាន ហើយមានប៊ូតុងកំណត់ឡើងវិញ។"
-      ],
-      "kk": [
-        "**Screen:** бір проекторда қашықтықты өзгерту үшін 3D сызбада проекторды сүйреңіз, немесе зумды өзгерту үшін оны басып, тінтуір дөңгелегін айналдырыңыз. Экраннан асқан жарық енді еденге жетеді.",
-        "**Throw:** Distance және Image өрістерінде тінтуір дөңгелегі мәнді 0.10 қадаммен өзгертеді, ал өрістер тураланған.",
-        "**Image vs screen:** кескін экраннан кіші болғанда, өріс қанша жетпейтінін көрсетеді және онда қалпына келтіру түймесі бар."
-      ],
-      "uz": [
-        "**Screen:** bitta proyektor bilan masofani o‘zgartirish uchun 3D chizmada proyektorni suring, yoki zumni o‘zgartirish uchun uni bosib, sichqoncha g‘ildiragini aylantiring. Ekrandan chiqqan yorug‘lik endi polga yetadi.",
-        "**Throw:** Distance va Image maydonlarida sichqoncha g‘ildiragi qiymatni 0.10 qadam bilan o‘zgartiradi, maydonlar esa tekislangan.",
-        "**Image vs screen:** tasvir ekrandan kichik bo‘lganda, maydon qancha yetishmasligini ko‘rsatadi va unda tiklash tugmasi bor."
-      ],
-      "am": [
-        "**Screen:** በአንድ ፕሮጀክተር፣ ርቀቱን ለመቀየር በ3D ስዕሉ ላይ ፕሮጀክተሩን ይጎትቱ፣ ወይም ዙሙን ለመቀየር ጠቅ አድርገው የመዳፊቱን ጎማ ያሽከርክሩ። ከስክሪኑ የሚያልፈው ብርሃን አሁን ወለሉ ላይ ይደርሳል።",
-        "**Throw:** በDistance እና Image ሳጥኖች ውስጥ የመዳፊቱ ጎማ እሴቱን በ0.10 ደረጃ ይቀይራል፣ ሳጥኖቹም ተሰልፈዋል።",
-        "**Image vs screen:** ምስሉ ከስክሪኑ ሲያንስ ሳጥኑ ምን ያህል እንደጎደለ ያሳያል፣ የዳግም ማስጀመሪያ አዝራርም አለው።"
-      ],
-      "sl": [
-        "**Screen:** z enim projektorjem povlecite projektor v 3D risbi, da spremenite razdaljo, ali kliknite nanj in zavrtite kolesce miške, da spremenite zum. Svetloba, ki sega čez platno, zdaj doseže tla.",
-        "**Throw:** kolesce miške v poljih Distance in Image spreminja vrednost v korakih po 0.10, polja pa so poravnana.",
-        "**Image vs screen:** ko je slika manjša od platna, polje pokaže, koliko manjka, in ima gumb za ponastavitev."
-      ],
-      "kab": [
-        "**Screen:** s yiwen n uprojektur, zuɣer aprojektur deg wunuɣ 3D akken ad tbeddleḍ ameccaq, neɣ sit fell-as u zzi tarudect n umumed akken ad tbeddleḍ zoom. Tafat i iɛeddan agdil tura tettaweḍ ɣer wakal.",
-        "**Throw:** tarudect n umumed deg tebwaḍin Distance d Image tettbeddil azal s yisurifen n 0.10, yerna tibwaḍin ttwarewsent.",
-        "**Image vs screen:** mi ara tili tugna meẓẓiyet ɣef ugdil, tabwaṭ tesskan acḥal i ixuṣṣen, yerna tesɛa taqeffalt n reset."
       ]
     }
   }
