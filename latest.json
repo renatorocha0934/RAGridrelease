@@ -1,9 +1,65 @@
 {
-  "version": "4.0.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.0.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.0.0/RAGrid-Mac.dmg",
+  "version": "4.1.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.1.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.1.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.1.0": {
+      "en": [
+        "**Dome:** Domemaster images now map correctly on domes. The new Dome box (right-click on the dome > Dome, in the left bar) adjusts everything in one place: preset, aperture, resolution from 1024 to 8192, azimuth, tilt and roll, offset, scale, aspect, flip, corner pin, opacity and the circle mask.",
+        "**Test pattern:** R-A Grid dome test patterns from 1024 to 8192, applied to the dome as soon as you pick one (Off keeps your own image).",
+        "**3D Stage:** much smoother (from about 23 to 50–60 FPS), Combine and Uncombine (the truss carries its projectors), the frame bar stays still while the projector rotates, Layers icons like the Library's, and with a dome in the scene the floor shows only its lines.",
+        "**Fixes:** the blend on the extended screen, Signal opening on the first click, the Video and Tools boxes fixed in place, Shortcuts on top, no more flickering pop-ups, and the installer now includes FFmpeg for video formats such as HAP, DXV and ProRes."
+      ],
+      "pt": [
+        "**Domo:** as imagens Domemaster agora ficam certas nos domos. A nova caixa Dome (botão direito no domo > Dome, na barra da esquerda) ajusta tudo num lugar só: preset, abertura, resolução de 1024 a 8192, azimute, tilt e roll, deslocamento, escala, aspecto, espelho, corner pin, opacidade e a máscara do círculo.",
+        "**Test pattern:** os test patterns de domo do R-A Grid, de 1024 a 8192, aplicados no domo assim que você escolhe um (o Off mantém a sua própria imagem).",
+        "**3D Stage:** muito mais fluido (de cerca de 23 para 50 a 60 FPS), Combine e Uncombine (a treliça leva os projetores), a barra do frame fica parada enquanto o projetor gira, os ícones do Layers iguais aos do Library e, com um domo na cena, o chão fica só com as linhas.",
+        "**Correções:** o blend na tela estendida, o Signal abrindo no primeiro clique, as caixas Video e Tools fixas, os Shortcuts por cima, sem as janelinhas piscando, e o instalador agora traz o FFmpeg para formatos de vídeo como HAP, DXV e ProRes."
+      ],
+      "es": [
+        "**Domo:** las imágenes Domemaster ahora se ven correctas en los domos. La nueva caja Dome (clic derecho en el domo > Dome, en la barra izquierda) ajusta todo en un solo lugar: preset, apertura, resolución de 1024 a 8192, azimut, tilt y roll, desplazamiento, escala, aspecto, espejo, corner pin, opacidad y la máscara del círculo.",
+        "**Test pattern:** los test patterns de domo de R-A Grid, de 1024 a 8192, aplicados al domo en cuanto eliges uno (Off mantiene tu propia imagen).",
+        "**3D Stage:** mucho más fluido (de unos 23 a 50–60 FPS), Combine y Uncombine (la estructura lleva sus proyectores), la barra del frame queda fija mientras el proyector gira, los iconos de Layers como los de Library y, con un domo en la escena, el suelo muestra solo sus líneas.",
+        "**Correcciones:** el blend en la pantalla extendida, Signal que se abre al primer clic, las cajas Video y Tools fijas, Shortcuts encima, sin ventanitas parpadeando, y el instalador ahora incluye FFmpeg para formatos de vídeo como HAP, DXV y ProRes."
+      ],
+      "fr": [
+        "**Dôme :** les images Domemaster s'affichent désormais correctement sur les dômes. La nouvelle boîte Dome (clic droit sur le dôme > Dome, dans la barre de gauche) règle tout au même endroit : preset, ouverture, résolution de 1024 à 8192, azimut, tilt et roll, décalage, échelle, aspect, miroir, corner pin, opacité et masque du cercle.",
+        "**Test pattern :** les test patterns de dôme R-A Grid, de 1024 à 8192, appliqués au dôme dès que vous en choisissez un (Off garde votre propre image).",
+        "**3D Stage :** beaucoup plus fluide (d'environ 23 à 50–60 FPS), Combine et Uncombine (la structure emporte ses projecteurs), la barre du frame reste fixe pendant que le projecteur tourne, les icônes de Layers comme celles de Library et, avec un dôme dans la scène, le sol n'affiche que ses lignes.",
+        "**Corrections :** le blend sur l'écran étendu, Signal qui s'ouvre au premier clic, les boîtes Video et Tools fixes, Shortcuts au premier plan, plus de petites fenêtres qui clignotent, et l'installateur inclut désormais FFmpeg pour les formats vidéo comme HAP, DXV et ProRes."
+      ],
+      "de": [
+        "**Kuppel:** Domemaster-Bilder werden jetzt korrekt auf Kuppeln abgebildet. Die neue Dome-Box (Rechtsklick auf die Kuppel > Dome, in der linken Leiste) stellt alles an einer Stelle ein: Preset, Öffnungswinkel, Auflösung von 1024 bis 8192, Azimut, Tilt und Roll, Versatz, Skalierung, Seitenverhältnis, Spiegelung, Corner Pin, Deckkraft und Kreismaske.",
+        "**Test pattern:** R-A Grid-Testbilder für Kuppeln von 1024 bis 8192, sofort auf die Kuppel angewendet, sobald Sie eines wählen (Off behält Ihr eigenes Bild).",
+        "**3D Stage:** viel flüssiger (von etwa 23 auf 50–60 FPS), Combine und Uncombine (die Traverse nimmt ihre Projektoren mit), die Frame-Leiste bleibt beim Drehen des Projektors fest, Layers-Symbole wie in der Library, und mit einer Kuppel in der Szene zeigt der Boden nur seine Linien.",
+        "**Korrekturen:** das Blending auf dem erweiterten Bildschirm, Signal öffnet sich beim ersten Klick, die Boxen Video und Tools sind fest, Shortcuts im Vordergrund, keine flackernden Fensterchen mehr, und der Installer enthält jetzt FFmpeg für Videoformate wie HAP, DXV und ProRes."
+      ],
+      "it": [
+        "**Cupola:** le immagini Domemaster ora si vedono correttamente sulle cupole. Il nuovo riquadro Dome (clic destro sulla cupola > Dome, nella barra a sinistra) regola tutto in un unico posto: preset, apertura, risoluzione da 1024 a 8192, azimut, tilt e roll, spostamento, scala, proporzioni, specchio, corner pin, opacità e maschera del cerchio.",
+        "**Test pattern:** i test pattern per cupole di R-A Grid, da 1024 a 8192, applicati alla cupola appena ne scegli uno (Off mantiene la tua immagine).",
+        "**3D Stage:** molto più fluido (da circa 23 a 50–60 FPS), Combine e Uncombine (la struttura porta con sé i proiettori), la barra del frame resta ferma mentre il proiettore ruota, icone di Layers come quelle di Library e, con una cupola nella scena, il pavimento mostra solo le sue linee.",
+        "**Correzioni:** il blend sullo schermo esteso, Signal che si apre al primo clic, i riquadri Video e Tools fissi, Shortcuts in primo piano, niente più finestrelle che lampeggiano, e l'installer ora include FFmpeg per formati video come HAP, DXV e ProRes."
+      ],
+      "ja": [
+        "**ドーム:** Domemaster 画像がドームに正しく表示されるようになりました。新しい Dome ボックス(ドームを右クリック > Dome、左のバー)で、プリセット、画角、1024〜8192 の解像度、方位角、Tilt と Roll、オフセット、スケール、アスペクト、反転、コーナーピン、不透明度、円マスクをまとめて調整できます。",
+        "**Test pattern:** R-A Grid のドーム用テストパターン(1024〜8192)を選ぶとすぐにドームに適用されます(Off で自分の画像のまま)。",
+        "**3D Stage:** 大幅になめらかに(約 23 から 50〜60 FPS へ)。Combine と Uncombine(トラスがプロジェクターごと動く)、プロジェクターを回してもフレームのバーは固定、Layers のアイコンを Library と同じに、ドームのあるシーンでは床を線だけで表示。",
+        "**修正:** 拡張画面のブレンド、Signal が最初のクリックで開く、Video と Tools のボックスを固定、Shortcuts を最前面に、点滅する小さなウィンドウを解消。インストーラーに FFmpeg を同梱し、HAP、DXV、ProRes などの動画形式に対応。"
+      ],
+      "zh-Hans": [
+        "**穹顶:** Domemaster 图像现在可以正确映射到穹顶上。新的 Dome 面板(在穹顶上右键 > Dome,位于左侧栏)集中调整所有参数:预设、视场角、1024 至 8192 的分辨率、方位角、Tilt 和 Roll、偏移、缩放、宽高比、翻转、四角定位、不透明度和圆形遮罩。",
+        "**Test pattern:** R-A Grid 穹顶测试图(1024 至 8192),选中即应用到穹顶(Off 保留您自己的图像)。",
+        "**3D Stage:** 更加流畅(从约 23 提升到 50–60 FPS),Combine 和 Uncombine(桁架带着投影机一起移动),投影机旋转时帧栏保持固定,Layers 图标与 Library 一致,场景中有穹顶时地面只显示网格线。",
+        "**修复:** 扩展屏幕上的融合、Signal 首次点击即可打开、Video 和 Tools 面板固定、Shortcuts 置顶、不再有闪烁的小窗口,安装程序现已包含 FFmpeg,支持 HAP、DXV 和 ProRes 等视频格式。"
+      ],
+      "ru": [
+        "**Купол:** изображения Domemaster теперь правильно ложатся на купол. Новая панель Dome (правый клик по куполу > Dome, в левой панели) настраивает всё в одном месте: пресет, угол обзора, разрешение от 1024 до 8192, азимут, Tilt и Roll, смещение, масштаб, соотношение сторон, отражение, corner pin, непрозрачность и круговую маску.",
+        "**Test pattern:** тестовые изображения R-A Grid для купола от 1024 до 8192 применяются к куполу сразу после выбора (Off оставляет ваше собственное изображение).",
+        "**3D Stage:** гораздо плавнее (примерно с 23 до 50–60 FPS), Combine и Uncombine (ферма переносит свои проекторы), панель кадра остаётся на месте при повороте проектора, значки Layers как в Library, а при куполе в сцене пол показывает только линии.",
+        "**Исправления:** бленд на расширенном экране, Signal открывается с первого клика, панели Video и Tools закреплены, Shortcuts поверх окон, больше нет мигающих окошек, а установщик теперь включает FFmpeg для видеоформатов HAP, DXV и ProRes."
+      ]
+    },
     "4.0.0": {
       "en": [
         "**3D Stage:** the new Projection tool to build the whole show in 3D, with real-scale screens (flat, curved, rooms, domes, buildings), projectors with their real lenses, ready-made demo scenes, a library of structures, layers and undo.",
@@ -360,428 +416,6 @@
         "**Screen:** s yiwen n uprojektur, zuɣer aprojektur deg wunuɣ 3D akken ad tbeddleḍ ameccaq, neɣ sit fell-as u zzi tarudect n umumed akken ad tbeddleḍ zoom. Tafat i iɛeddan agdil tura tettaweḍ ɣer wakal.",
         "**Throw:** tarudect n umumed deg tebwaḍin Distance d Image tettbeddil azal s yisurifen n 0.10, yerna tibwaḍin ttwarewsent.",
         "**Image vs screen:** mi ara tili tugna meẓẓiyet ɣef ugdil, tabwaṭ tesskan acḥal i ixuṣṣen, yerna tesɛa taqeffalt n reset."
-      ]
-    },
-    "3.1.3": {
-      "en": [
-        "**R-A Grid:** the program is called R-A Grid again. The start screen now has two large cards, LED in red and Projection in blue, and the Update arrows are green again.",
-        "**Signal:** the Signal tab is now in the Projection, after the Grid.",
-        "**Screen:** with one projector, the drawing turns in 3D, with the screen on two tripods, the truss, the floor and the back wall. The new Image vs screen box shows how the image fits the screen.",
-        "**Throw:** arrows on both sides of the image bar and of the zoom, and the image starts on Width. The Blend can be typed in Properties, in % or px.",
-        "**Languages:** shorter texts in 31 languages, so the Electrical block and the other labels fit in every language."
-      ],
-      "pt": [
-        "**R-A Grid:** o programa volta a se chamar R-A Grid. A tela inicial agora tem dois cartões grandes, o LED em vermelho e a Projection em azul, e as setas do Update voltaram a ser verdes.",
-        "**Signal:** a aba Signal agora fica na Projection, depois da Grid.",
-        "**Screen:** com um projetor, o desenho gira em 3D, com a tela em dois tripés, a treliça, o chão e a parede do fundo. A nova caixa Image vs screen mostra como a imagem cabe na tela.",
-        "**Throw:** setas dos dois lados da barra da imagem e do zoom, e a imagem começa em Width. O Blend pode ser digitado no Properties, em % ou px.",
-        "**Idiomas:** textos mais curtos em 31 idiomas, para o bloco Electrical e os outros rótulos caberem em todos os idiomas."
-      ],
-      "es": [
-        "**R-A Grid:** el programa vuelve a llamarse R-A Grid. La pantalla de inicio ahora tiene dos tarjetas grandes, LED en rojo y Projection en azul, y las flechas de Update vuelven a ser verdes.",
-        "**Signal:** la pestaña Signal ahora está en la Projection, después de la Grid.",
-        "**Screen:** con un proyector, el dibujo gira en 3D, con la pantalla sobre dos trípodes, el truss, el suelo y la pared del fondo. La nueva casilla Image vs screen muestra cómo encaja la imagen en la pantalla.",
-        "**Throw:** flechas a ambos lados de la barra de la imagen y del zoom, y la imagen empieza en Width. El Blend se puede escribir en Properties, en % o px.",
-        "**Idiomas:** textos más cortos en 31 idiomas, para que el bloque Electrical y las demás etiquetas quepan en todos los idiomas."
-      ],
-      "fr": [
-        "**R-A Grid :** le programme s'appelle de nouveau R-A Grid. L'écran d'accueil a maintenant deux grandes cartes, LED en rouge et Projection en bleu, et les flèches d'Update sont de nouveau vertes.",
-        "**Signal :** l'onglet Signal est maintenant dans la Projection, après la Grid.",
-        "**Screen :** avec un projecteur, le dessin tourne en 3D, avec l'écran sur deux trépieds, la structure (truss), le sol et le mur du fond. La nouvelle case Image vs screen montre comment l'image tient dans l'écran.",
-        "**Throw :** des flèches des deux côtés de la barre de l'image et du zoom, et l'image commence sur Width. Le Blend peut être saisi dans Properties, en % ou en px.",
-        "**Langues :** des textes plus courts dans 31 langues, pour que le bloc Electrical et les autres libellés tiennent dans toutes les langues."
-      ],
-      "de": [
-        "**R-A Grid:** das Programm heißt wieder R-A Grid. Der Startbildschirm hat jetzt zwei große Karten, LED in Rot und Projection in Blau, und die Pfeile von Update sind wieder grün.",
-        "**Signal:** der Reiter Signal ist jetzt in der Projection, nach der Grid.",
-        "**Screen:** mit einem Projektor dreht sich die Zeichnung in 3D, mit der Leinwand auf zwei Stativen, der Traverse, dem Boden und der Rückwand. Das neue Feld Image vs screen zeigt, wie das Bild auf die Leinwand passt.",
-        "**Throw:** Pfeile auf beiden Seiten der Bildleiste und des Zooms, und das Bild beginnt bei Width. Der Blend kann in Properties eingegeben werden, in % oder px.",
-        "**Sprachen:** kürzere Texte in 31 Sprachen, damit der Block Electrical und die anderen Beschriftungen in jede Sprache passen."
-      ],
-      "it": [
-        "**R-A Grid:** il programma si chiama di nuovo R-A Grid. La schermata iniziale ora ha due grandi schede, LED in rosso e Projection in blu, e le frecce di Update sono di nuovo verdi.",
-        "**Signal:** la scheda Signal ora è nella Projection, dopo la Grid.",
-        "**Screen:** con un proiettore, il disegno ruota in 3D, con lo schermo su due treppiedi, l'americana, il pavimento e la parete di fondo. La nuova casella Image vs screen mostra come l'immagine sta nello schermo.",
-        "**Throw:** frecce ai due lati della barra dell'immagine e dello zoom, e l'immagine parte da Width. Il Blend si può digitare in Properties, in % o px.",
-        "**Lingue:** testi più corti in 31 lingue, perché il blocco Electrical e le altre etichette stiano in ogni lingua."
-      ],
-      "nl": [
-        "**R-A Grid:** het programma heet weer R-A Grid. Het startscherm heeft nu twee grote kaarten, LED in rood en Projection in blauw, en de pijlen van Update zijn weer groen.",
-        "**Signal:** het tabblad Signal staat nu in de Projection, na de Grid.",
-        "**Screen:** met één projector draait de tekening in 3D, met het scherm op twee statieven, de truss, de vloer en de achterwand. Het nieuwe vak Image vs screen toont hoe het beeld op het scherm past.",
-        "**Throw:** pijlen aan beide kanten van de beeldbalk en van de zoom, en het beeld begint op Width. De Blend kan in Properties worden ingevoerd, in % of px.",
-        "**Talen:** kortere teksten in 31 talen, zodat het blok Electrical en de andere labels in elke taal passen."
-      ],
-      "ru": [
-        "**R-A Grid:** программа снова называется R-A Grid. На стартовом экране теперь две большие карточки: LED красным и Projection синим, а стрелки Update снова зелёные.",
-        "**Signal:** вкладка Signal теперь находится в Projection, после Grid.",
-        "**Screen:** с одним проектором рисунок поворачивается в 3D: экран на двух штативах, ферма, пол и задняя стена. Новое поле Image vs screen показывает, как изображение помещается на экране.",
-        "**Throw:** стрелки с обеих сторон полосы изображения и зума, а изображение начинается с Width. Blend можно ввести в Properties, в % или px.",
-        "**Языки:** более короткие тексты на 31 языке, чтобы блок Electrical и другие подписи помещались на любом языке."
-      ],
-      "tr": [
-        "**R-A Grid:** programın adı yeniden R-A Grid. Başlangıç ekranında artık iki büyük kart var: kırmızı LED ve mavi Projection; Update okları da yeniden yeşil.",
-        "**Signal:** Signal sekmesi artık Projection içinde, Grid'den sonra.",
-        "**Screen:** tek projektörle çizim 3D olarak döner; perde iki tripod üzerinde, truss, zemin ve arka duvarla birlikte görünür. Yeni Image vs screen kutusu görüntünün perdeye nasıl oturduğunu gösterir.",
-        "**Throw:** görüntü çubuğunun ve zoom'un iki yanında oklar var ve görüntü Width ile başlar. Blend, Properties'te % veya px olarak yazılabilir.",
-        "**Diller:** 31 dilde daha kısa metinler; böylece Electrical bloğu ve diğer etiketler her dilde sığar."
-      ],
-      "id": [
-        "**R-A Grid:** program kembali bernama R-A Grid. Layar awal kini memiliki dua kartu besar, LED berwarna merah dan Projection berwarna biru, dan panah Update kembali hijau.",
-        "**Signal:** tab Signal kini ada di Projection, setelah Grid.",
-        "**Screen:** dengan satu proyektor, gambar berputar dalam 3D, dengan layar di atas dua tripod, truss, lantai, dan dinding belakang. Kotak baru Image vs screen menunjukkan bagaimana gambar pas di layar.",
-        "**Throw:** panah di kedua sisi bilah gambar dan zoom, dan gambar dimulai di Width. Blend dapat diketik di Properties, dalam % atau px.",
-        "**Bahasa:** teks lebih pendek dalam 31 bahasa, agar blok Electrical dan label lainnya muat di setiap bahasa."
-      ],
-      "hu": [
-        "**R-A Grid:** a program neve ismét R-A Grid. A kezdőképernyőn most két nagy kártya van, a LED pirosan és a Projection kéken, az Update nyilai pedig újra zöldek.",
-        "**Signal:** a Signal fül most a Projectionben van, a Grid után.",
-        "**Screen:** egy projektorral a rajz 3D-ben fordul el: a vászon két állványon, a tartószerkezet (truss), a padló és a hátsó fal. Az új Image vs screen mező megmutatja, hogyan fér el a kép a vásznon.",
-        "**Throw:** nyilak a képsáv és a zoom két oldalán, és a kép a Width értékkel indul. A Blend a Properties részben is beírható, %-ban vagy px-ben.",
-        "**Nyelvek:** rövidebb szövegek 31 nyelven, hogy az Electrical blokk és a többi felirat minden nyelven elférjen."
-      ],
-      "zh-Hans": [
-        "**R-A Grid:** 程序重新命名为 R-A Grid。启动画面现在有两张大卡片:红色的 LED 和蓝色的 Projection,Update 的箭头也重新变为绿色。",
-        "**Signal:** Signal 标签页现在位于 Projection 中,在 Grid 之后。",
-        "**Screen:** 使用一台投影机时,图形以 3D 旋转,显示两个三脚架上的幕布、桁架、地面和后墙。新的 Image vs screen 框显示图像如何适配幕布。",
-        "**Throw:** 图像条和变焦两侧都有箭头,图像从 Width 开始。Blend 可以在 Properties 中输入,单位为 % 或 px。",
-        "**语言:** 31 种语言的文字更短,让 Electrical 区块和其他标签在每种语言中都能完整显示。"
-      ],
-      "zh-Hant": [
-        "**R-A Grid:** 程式重新命名為 R-A Grid。開始畫面現在有兩張大卡片:紅色的 LED 和藍色的 Projection,Update 的箭頭也重新變回綠色。",
-        "**Signal:** Signal 分頁現在位於 Projection 中,在 Grid 之後。",
-        "**Screen:** 使用一台投影機時,圖形以 3D 旋轉,顯示兩個三腳架上的幕布、桁架、地面和後牆。新的 Image vs screen 方塊顯示影像如何符合幕布。",
-        "**Throw:** 影像列和變焦兩側都有箭頭,影像從 Width 開始。Blend 可以在 Properties 中輸入,單位為 % 或 px。",
-        "**語言:** 31 種語言的文字更短,讓 Electrical 區塊和其他標籤在每種語言中都能完整顯示。"
-      ],
-      "ja": [
-        "**R-A Grid:** プログラム名が再び R-A Grid になりました。スタート画面は大きな 2 枚のカードになり、LED は赤、Projection は青で、Update の矢印は再び緑になりました。",
-        "**Signal:** Signal タブは Projection の中、Grid の後ろに移りました。",
-        "**Screen:** プロジェクター 1 台のとき、図が 3D で回転し、2 本の三脚に載ったスクリーン、トラス、床、奥の壁が表示されます。新しい Image vs screen ボックスで、映像がスクリーンにどう収まるかがわかります。",
-        "**Throw:** 映像バーとズームの両側に矢印が付き、映像は Width から始まります。Blend は Properties で % または px で入力できます。",
-        "**言語:** 31 の言語で表示を短くし、Electrical ブロックやほかのラベルがどの言語でも収まるようにしました。"
-      ],
-      "ko": [
-        "**R-A Grid:** 프로그램 이름이 다시 R-A Grid가 되었습니다. 시작 화면에는 이제 큰 카드 두 개가 있으며, LED는 빨간색, Projection은 파란색이고 Update 화살표는 다시 초록색입니다.",
-        "**Signal:** Signal 탭은 이제 Projection 안, Grid 다음에 있습니다.",
-        "**Screen:** 프로젝터가 한 대일 때 그림이 3D로 회전하며, 삼각대 두 개 위의 스크린, 트러스, 바닥, 뒷벽이 보입니다. 새 Image vs screen 상자는 영상이 스크린에 어떻게 맞는지 보여 줍니다.",
-        "**Throw:** 영상 막대와 줌 양쪽에 화살표가 생겼고, 영상은 Width로 시작합니다. Blend는 Properties에서 % 또는 px로 입력할 수 있습니다.",
-        "**언어:** 31개 언어의 문구를 짧게 줄여 Electrical 블록과 다른 라벨이 모든 언어에서 들어맞습니다."
-      ],
-      "ar": [
-        "**R-A Grid:** عاد اسم البرنامج إلى R-A Grid. تحتوي شاشة البداية الآن على بطاقتين كبيرتين، LED باللون الأحمر وProjection باللون الأزرق، وعادت أسهم Update خضراء.",
-        "**Signal:** أصبح تبويب Signal الآن داخل Projection، بعد Grid.",
-        "**Screen:** مع جهاز عرض واحد، يدور الرسم بشكل ثلاثي الأبعاد 3D، مع الشاشة على حاملين ثلاثيين والهيكل المعدني (truss) والأرضية والجدار الخلفي. ويُظهر المربع الجديد Image vs screen كيف تتناسب الصورة مع الشاشة.",
-        "**Throw:** أسهم على جانبي شريط الصورة والتكبير، وتبدأ الصورة على Width. ويمكن كتابة Blend في Properties، بالنسبة % أو بالبكسل px.",
-        "**اللغات:** نصوص أقصر في 31 لغة، لكي تتسع كتلة Electrical والتسميات الأخرى في كل اللغات."
-      ],
-      "th": [
-        "**R-A Grid:** โปรแกรมกลับมาใช้ชื่อ R-A Grid อีกครั้ง หน้าจอเริ่มต้นตอนนี้มีการ์ดใหญ่สองใบ LED สีแดงและ Projection สีน้ำเงิน และลูกศรของ Update กลับมาเป็นสีเขียว",
-        "**Signal:** แท็บ Signal ตอนนี้อยู่ใน Projection ต่อจาก Grid",
-        "**Screen:** เมื่อใช้โปรเจกเตอร์เครื่องเดียว ภาพวาดจะหมุนเป็น 3D พร้อมจอบนขาตั้งสามขาสองตัว ทรัส พื้น และผนังด้านหลัง ช่องใหม่ Image vs screen แสดงว่าภาพพอดีกับจออย่างไร",
-        "**Throw:** มีลูกศรทั้งสองข้างของแถบภาพและซูม และภาพเริ่มที่ Width ส่วน Blend พิมพ์ได้ใน Properties เป็น % หรือ px",
-        "**ภาษา:** ข้อความสั้นลงใน 31 ภาษา เพื่อให้บล็อก Electrical และป้ายอื่นๆ พอดีในทุกภาษา"
-      ],
-      "hi": [
-        "**R-A Grid:** प्रोग्राम का नाम फिर से R-A Grid है। स्टार्ट स्क्रीन पर अब दो बड़े कार्ड हैं, लाल रंग में LED और नीले रंग में Projection, और Update के तीर फिर से हरे हैं।",
-        "**Signal:** Signal टैब अब Projection में, Grid के बाद है।",
-        "**Screen:** एक प्रोजेक्टर के साथ ड्रॉइंग 3D में घूमती है, जिसमें दो तिपाइयों पर स्क्रीन, ट्रस, फ़र्श और पीछे की दीवार दिखती है। नया Image vs screen बॉक्स दिखाता है कि छवि स्क्रीन में कैसे बैठती है।",
-        "**Throw:** छवि पट्टी और ज़ूम के दोनों ओर तीर हैं, और छवि Width से शुरू होती है। Blend को Properties में % या px में लिखा जा सकता है।",
-        "**भाषाएँ:** 31 भाषाओं में छोटे टेक्स्ट, ताकि Electrical ब्लॉक और बाकी लेबल हर भाषा में समा जाएँ।"
-      ],
-      "vi": [
-        "**R-A Grid:** chương trình lại có tên R-A Grid. Màn hình bắt đầu nay có hai thẻ lớn, LED màu đỏ và Projection màu xanh dương, và các mũi tên Update lại có màu xanh lá.",
-        "**Signal:** thẻ Signal nay nằm trong Projection, sau Grid.",
-        "**Screen:** với một máy chiếu, hình vẽ xoay trong 3D, với màn chiếu trên hai chân máy, khung truss, sàn và bức tường phía sau. Ô mới Image vs screen cho thấy hình ảnh vừa với màn chiếu như thế nào.",
-        "**Throw:** có mũi tên ở hai bên thanh hình ảnh và thanh zoom, và hình ảnh bắt đầu ở Width. Có thể nhập Blend trong Properties, theo % hoặc px.",
-        "**Ngôn ngữ:** văn bản ngắn hơn trong 31 ngôn ngữ, để khối Electrical và các nhãn khác vừa trong mọi ngôn ngữ."
-      ],
-      "bn": [
-        "**R-A Grid:** প্রোগ্রামটির নাম আবার R-A Grid। শুরুর পর্দায় এখন দুটি বড় কার্ড আছে, লাল রঙে LED ও নীল রঙে Projection, আর Update-এর তীরগুলো আবার সবুজ।",
-        "**Signal:** Signal ট্যাব এখন Projection-এ, Grid-এর পরে।",
-        "**Screen:** একটি প্রজেক্টরে আঁকাটি 3D-তে ঘোরে, দুটি তেপায়ার ওপর পর্দা, ট্রাস, মেঝে আর পেছনের দেয়ালসহ। নতুন Image vs screen বাক্স দেখায় ছবি পর্দায় কীভাবে মানায়।",
-        "**Throw:** ছবির বার ও জুমের দুই পাশে তীর, আর ছবি Width থেকে শুরু হয়। Blend এখন Properties-এ % বা px-এ লেখা যায়।",
-        "**ভাষা:** 31টি ভাষায় ছোট লেখা, যাতে Electrical ব্লক ও অন্য লেবেলগুলো প্রতিটি ভাষায় এঁটে যায়।"
-      ],
-      "ms": [
-        "**R-A Grid:** program kembali dinamakan R-A Grid. Skrin mula kini mempunyai dua kad besar, LED berwarna merah dan Projection berwarna biru, dan anak panah Update kembali hijau.",
-        "**Signal:** tab Signal kini berada dalam Projection, selepas Grid.",
-        "**Screen:** dengan satu projektor, lukisan berputar dalam 3D, dengan skrin di atas dua tripod, truss, lantai dan dinding belakang. Kotak baharu Image vs screen menunjukkan cara imej muat pada skrin.",
-        "**Throw:** anak panah di kedua-dua sisi bar imej dan zoom, dan imej bermula pada Width. Blend boleh ditaip dalam Properties, dalam % atau px.",
-        "**Bahasa:** teks lebih pendek dalam 31 bahasa, supaya blok Electrical dan label lain muat dalam setiap bahasa."
-      ],
-      "sv": [
-        "**R-A Grid:** programmet heter R-A Grid igen. Startskärmen har nu två stora kort, LED i rött och Projection i blått, och pilarna på Update är gröna igen.",
-        "**Signal:** fliken Signal finns nu i Projection, efter Grid.",
-        "**Screen:** med en projektor vrids ritningen i 3D, med duken på två stativ, traversen, golvet och bakväggen. Den nya rutan Image vs screen visar hur bilden passar på duken.",
-        "**Throw:** pilar på båda sidor om bildlisten och zoomen, och bilden börjar på Width. Blend kan skrivas in i Properties, i % eller px.",
-        "**Språk:** kortare texter på 31 språk, så att blocket Electrical och de andra etiketterna får plats på alla språk."
-      ],
-      "ur": [
-        "**R-A Grid:** پروگرام کا نام پھر سے R-A Grid ہے۔ اسٹارٹ اسکرین پر اب دو بڑے کارڈ ہیں، سرخ رنگ میں LED اور نیلے رنگ میں Projection، اور Update کے تیر پھر سے سبز ہیں۔",
-        "**Signal:** Signal ٹیب اب Projection میں، Grid کے بعد ہے۔",
-        "**Screen:** ایک پروجیکٹر کے ساتھ ڈرائنگ 3D میں گھومتی ہے، جس میں دو تپائیوں پر اسکرین، ٹرس، فرش اور پچھلی دیوار نظر آتی ہے۔ نیا Image vs screen خانہ دکھاتا ہے کہ تصویر اسکرین میں کیسے سماتی ہے۔",
-        "**Throw:** تصویر کی پٹی اور زوم کے دونوں طرف تیر ہیں، اور تصویر Width سے شروع ہوتی ہے۔ Blend کو Properties میں % یا px میں لکھا جا سکتا ہے۔",
-        "**زبانیں:** 31 زبانوں میں مختصر متن، تاکہ Electrical بلاک اور دوسرے لیبل ہر زبان میں سما جائیں۔"
-      ],
-      "sw": [
-        "**R-A Grid:** programu inaitwa tena R-A Grid. Skrini ya mwanzo sasa ina kadi mbili kubwa, LED kwa rangi nyekundu na Projection kwa rangi ya bluu, na mishale ya Update ni ya kijani tena.",
-        "**Signal:** kichupo cha Signal sasa kiko ndani ya Projection, baada ya Grid.",
-        "**Screen:** kwa projekta moja, mchoro huzunguka katika 3D, pamoja na skrini juu ya tripodi mbili, truss, sakafu na ukuta wa nyuma. Kisanduku kipya cha Image vs screen kinaonyesha jinsi picha inavyotoshea kwenye skrini.",
-        "**Throw:** mishale pande zote mbili za upau wa picha na wa zoom, na picha huanza kwenye Width. Blend inaweza kuandikwa katika Properties, kwa % au px.",
-        "**Lugha:** maandishi mafupi zaidi katika lugha 31, ili kizuizi cha Electrical na lebo nyingine zitoshee katika kila lugha."
-      ],
-      "gn": [
-        "**R-A Grid:** programa oñembohéra jey R-A Grid. Pantalla ñepyrũhápe oĩ ko'ágã mokõi tarjeta tuicháva, LED pytãme ha Projection hovýpe, ha Update flecha-kuéra hovyũ jey.",
-        "**Signal:** pestaña Signal oĩ ko'ágã Projection-pe, Grid rire.",
-        "**Screen:** peteĩ proyector ndive, ta'anga ojere 3D-pe, pantalla mokõi trípode ári, truss, yvy ha pared tapykuegua ndive. Caja pyahu Image vs screen ohechauka mba'éichapa ta'anga oike pantallápe.",
-        "**Throw:** flecha ta'anga barra ha zoom mokõive ykére, ha ta'anga oñepyrũ Width-pe. Blend ikatu ojehai Properties-pe, %-pe térã px-pe.",
-        "**Ñe'ẽnguéra:** moñe'ẽrã mbykyve 31 ñe'ẽme, Electrical bloque ha ambue etiqueta-kuéra oike hag̃ua opa ñe'ẽme."
-      ],
-      "he": [
-        "**R-A Grid:** שם התוכנה הוא שוב R-A Grid. במסך הפתיחה יש עכשיו שני כרטיסים גדולים, LED באדום ו-Projection בכחול, והחצים של Update שוב ירוקים.",
-        "**Signal:** הלשונית Signal נמצאת עכשיו ב-Projection, אחרי Grid.",
-        "**Screen:** עם מקרן אחד, השרטוט מסתובב בתלת־ממד (3D), עם המסך על שתי חצובות, הטראס, הרצפה והקיר האחורי. התיבה החדשה Image vs screen מראה איך התמונה מתאימה למסך.",
-        "**Throw:** חצים משני צידי סרגל התמונה והזום, והתמונה מתחילה ב-Width. אפשר להקליד את Blend ב-Properties, ב-% או ב-px.",
-        "**שפות:** טקסטים קצרים יותר ב-31 שפות, כדי שבלוק Electrical ושאר התוויות ייכנסו בכל שפה."
-      ],
-      "lv": [
-        "**R-A Grid:** programma atkal saucas R-A Grid. Sākuma ekrānā tagad ir divas lielas kartītes, LED sarkanā un Projection zilā krāsā, un Update bultiņas atkal ir zaļas.",
-        "**Signal:** cilne Signal tagad ir Projection, aiz Grid.",
-        "**Screen:** ar vienu projektoru zīmējums griežas 3D, ar ekrānu uz diviem statīviem, fermu, grīdu un aizmugurējo sienu. Jaunais lodziņš Image vs screen parāda, kā attēls ietilpst ekrānā.",
-        "**Throw:** bultiņas abās pusēs attēla joslai un tālummaiņai, un attēls sākas ar Width. Blend var ierakstīt Properties, % vai px.",
-        "**Valodas:** īsāki teksti 31 valodā, lai bloks Electrical un pārējās etiķetes ietilptu katrā valodā."
-      ],
-      "fa": [
-        "**R-A Grid:** نام برنامه دوباره R-A Grid است. صفحهٔ آغاز اکنون دو کارت بزرگ دارد، LED به رنگ قرمز و Projection به رنگ آبی، و فلش‌های Update دوباره سبز شده‌اند.",
-        "**Signal:** زبانهٔ Signal اکنون در Projection و پس از Grid است.",
-        "**Screen:** با یک پروژکتور، نقشه به صورت 3D می‌چرخد و پرده روی دو سه‌پایه، خرپا (truss)، کف و دیوار پشتی دیده می‌شود. کادر تازهٔ Image vs screen نشان می‌دهد تصویر چگونه در پرده جا می‌گیرد.",
-        "**Throw:** فلش‌هایی در دو سوی نوار تصویر و زوم، و تصویر با Width آغاز می‌شود. Blend را می‌توان در Properties به صورت % یا px وارد کرد.",
-        "**زبان‌ها:** متن‌های کوتاه‌تر در 31 زبان، تا بلوک Electrical و برچسب‌های دیگر در همهٔ زبان‌ها جا شوند."
-      ],
-      "pl": [
-        "**R-A Grid:** program znowu nazywa się R-A Grid. Ekran startowy ma teraz dwie duże karty, LED na czerwono i Projection na niebiesko, a strzałki Update są znowu zielone.",
-        "**Signal:** zakładka Signal jest teraz w Projection, po Grid.",
-        "**Screen:** przy jednym projektorze rysunek obraca się w 3D, z ekranem na dwóch statywach, kratownicą, podłogą i tylną ścianą. Nowe pole Image vs screen pokazuje, jak obraz mieści się na ekranie.",
-        "**Throw:** strzałki po obu stronach paska obrazu i zoomu, a obraz zaczyna się od Width. Blend można wpisać w Properties, w % lub px.",
-        "**Języki:** krótsze teksty w 31 językach, aby blok Electrical i inne etykiety mieściły się w każdym języku."
-      ],
-      "uk": [
-        "**R-A Grid:** програма знову називається R-A Grid. На стартовому екрані тепер дві великі картки: LED червоним і Projection синім, а стрілки Update знову зелені.",
-        "**Signal:** вкладка Signal тепер у Projection, після Grid.",
-        "**Screen:** з одним проєктором малюнок обертається в 3D: екран на двох штативах, ферма, підлога і задня стіна. Нове поле Image vs screen показує, як зображення вміщується на екрані.",
-        "**Throw:** стрілки з обох боків смуги зображення і зуму, а зображення починається з Width. Blend можна ввести в Properties, у % або px.",
-        "**Мови:** коротші тексти 31 мовою, щоб блок Electrical та інші підписи вміщалися будь-якою мовою."
-      ],
-      "ca": [
-        "**R-A Grid:** el programa torna a dir-se R-A Grid. La pantalla d'inici ara té dues targetes grans, LED en vermell i Projection en blau, i les fletxes d'Update tornen a ser verdes.",
-        "**Signal:** la pestanya Signal ara és a la Projection, després de la Grid.",
-        "**Screen:** amb un projector, el dibuix gira en 3D, amb la pantalla sobre dos trípodes, el truss, el terra i la paret del fons. La nova casella Image vs screen mostra com encaixa la imatge a la pantalla.",
-        "**Throw:** fletxes als dos costats de la barra de la imatge i del zoom, i la imatge comença a Width. El Blend es pot escriure a Properties, en % o px.",
-        "**Idiomes:** textos més curts en 31 idiomes, perquè el bloc Electrical i les altres etiquetes hi càpiguen en tots els idiomes."
-      ],
-      "cs": [
-        "**R-A Grid:** program se znovu jmenuje R-A Grid. Úvodní obrazovka má teď dvě velké karty, LED červeně a Projection modře, a šipky Update jsou opět zelené.",
-        "**Signal:** karta Signal je nyní v Projection, za Grid.",
-        "**Screen:** s jedním projektorem se kresba otáčí ve 3D, s plátnem na dvou stativech, příhradovou konstrukcí, podlahou a zadní stěnou. Nové pole Image vs screen ukazuje, jak se obraz vejde na plátno.",
-        "**Throw:** šipky na obou stranách pruhu obrazu a zoomu, a obraz začíná na Width. Blend lze zadat v Properties, v % nebo px.",
-        "**Jazyky:** kratší texty v 31 jazycích, aby se blok Electrical a ostatní popisky vešly v každém jazyce."
-      ],
-      "fi": [
-        "**R-A Grid:** ohjelman nimi on taas R-A Grid. Aloitusnäytössä on nyt kaksi suurta korttia, LED punaisena ja Projection sinisenä, ja Updaten nuolet ovat taas vihreät.",
-        "**Signal:** Signal-välilehti on nyt Projectionissa, Gridin jälkeen.",
-        "**Screen:** yhdellä projektorilla piirros kääntyy 3D:nä, ja näkyvissä ovat kangas kahdella jalustalla, ristikko (truss), lattia ja takaseinä. Uusi Image vs screen -ruutu näyttää, miten kuva mahtuu kankaalle.",
-        "**Throw:** nuolet kuvapalkin ja zoomin molemmilla puolilla, ja kuva alkaa Width-arvosta. Blendin voi kirjoittaa Propertiesissa, prosentteina (%) tai pikseleinä (px).",
-        "**Kielet:** lyhyemmät tekstit 31 kielellä, jotta Electrical-lohko ja muut otsikot mahtuvat jokaisella kielellä."
-      ],
-      "el": [
-        "**R-A Grid:** το πρόγραμμα λέγεται ξανά R-A Grid. Η αρχική οθόνη έχει τώρα δύο μεγάλες κάρτες, το LED σε κόκκινο και την Projection σε μπλε, και τα βέλη του Update είναι ξανά πράσινα.",
-        "**Signal:** η καρτέλα Signal βρίσκεται τώρα στην Projection, μετά τη Grid.",
-        "**Screen:** με έναν προβολέα, το σχέδιο περιστρέφεται σε 3D, με την οθόνη σε δύο τρίποδα, την τράσα (truss), το δάπεδο και τον πίσω τοίχο. Το νέο πλαίσιο Image vs screen δείχνει πώς χωράει η εικόνα στην οθόνη.",
-        "**Throw:** βέλη και στις δύο πλευρές της μπάρας της εικόνας και του zoom, και η εικόνα ξεκινά από το Width. Το Blend μπορεί να πληκτρολογηθεί στο Properties, σε % ή px.",
-        "**Γλώσσες:** συντομότερα κείμενα σε 31 γλώσσες, ώστε το μπλοκ Electrical και οι άλλες ετικέτες να χωρούν σε κάθε γλώσσα."
-      ],
-      "ha": [
-        "**R-A Grid:** shirin ya sake samun sunan R-A Grid. Allon farko yanzu yana da manyan katuna biyu, LED da ja da Projection da shuɗi, kuma kibiyoyin Update sun sake zama kore.",
-        "**Signal:** shafin Signal yanzu yana cikin Projection, bayan Grid.",
-        "**Screen:** da na'urar majigi ɗaya, zanen yana juyawa a 3D, tare da allon a kan tripod biyu, truss, ƙasa da bangon baya. Sabon akwatin Image vs screen yana nuna yadda hoton ya dace da allon.",
-        "**Throw:** kibiyoyi a gefe biyu na sandar hoto da na zoom, kuma hoton yana farawa a Width. Ana iya rubuta Blend a Properties, a % ko px.",
-        "**Harsuna:** gajerun rubutu a harsuna 31, don toshen Electrical da sauran alamomi su dace a kowane harshe."
-      ],
-      "ro": [
-        "**R-A Grid:** programul se numește din nou R-A Grid. Ecranul de pornire are acum două carduri mari, LED în roșu și Projection în albastru, iar săgețile Update sunt din nou verzi.",
-        "**Signal:** fila Signal este acum în Projection, după Grid.",
-        "**Screen:** cu un singur proiector, desenul se rotește în 3D, cu ecranul pe două trepiede, truss-ul, podeaua și peretele din spate. Noua casetă Image vs screen arată cum se încadrează imaginea pe ecran.",
-        "**Throw:** săgeți pe ambele părți ale barei imaginii și ale zoomului, iar imaginea pornește de la Width. Blend poate fi tastat în Properties, în % sau px.",
-        "**Limbi:** texte mai scurte în 31 de limbi, ca blocul Electrical și celelalte etichete să încapă în fiecare limbă."
-      ],
-      "yo": [
-        "**R-A Grid:** orúkọ ètò náà ti di R-A Grid padà. Ojú-ìbẹ̀rẹ̀ ní káàdì ńlá méjì báyìí, LED ní pupa àti Projection ní búlúù, àwọn ọfà Update sì ti di àwọ̀ ewé padà.",
-        "**Signal:** táàbù Signal wà nínú Projection báyìí, lẹ́yìn Grid.",
-        "**Screen:** pẹ̀lú pirojẹ́kítọ̀ kan, àwòrán náà ń yí ní 3D, pẹ̀lú ìbòjú lórí ìdúró ẹlẹ́sẹ̀ mẹ́ta méjì, truss, ilẹ̀ àti ògiri ẹ̀yìn. Àpótí tuntun Image vs screen ń fi hàn bí àwòrán ṣe bá ìbòjú mu.",
-        "**Throw:** àwọn ọfà ní ẹ̀gbẹ́ méjèèjì ọ̀pá àwòrán àti ti zoom, àwòrán sì ń bẹ̀rẹ̀ ní Width. A lè tẹ Blend nínú Properties, ní % tàbí px.",
-        "**Àwọn èdè:** ọ̀rọ̀ kúkúrú síi ní èdè 31, kí búlọ́ọ̀kù Electrical àti àwọn àkọlé mìíràn lè bá gbogbo èdè mu."
-      ],
-      "zu": [
-        "**R-A Grid:** uhlelo lubizwa ngokuthi R-A Grid futhi. Isikrini sokuqala manje sinamakhadi amabili amakhulu, i-LED ngokubomvu ne-Projection ngokuluhlaza okwesibhakabhaka, futhi imicibisholo ye-Update isiluhlaza okotshani futhi.",
-        "**Signal:** ithebhu ye-Signal manje ikwi-Projection, ngemuva kwe-Grid.",
-        "**Screen:** ngeprojektha eyodwa, umdwebo uzungeza ku-3D, nesikrini phezu kwezitendi ezimbili ezinemilenze emithathu, i-truss, iphansi nodonga lwangemuva. Ibhokisi elisha le-Image vs screen libonisa ukuthi isithombe singena kanjani esikrinini.",
-        "**Throw:** imicibisholo ezinhlangothini zombili zebha yesithombe ne-zoom, futhi isithombe siqala ku-Width. I-Blend ingathayiphwa ku-Properties, ngo-% noma ngo-px.",
-        "**Izilimi:** imibhalo emifushane ezilimini ezingu-31, ukuze ibhulokhi ye-Electrical namanye amalebula angene kuzo zonke izilimi."
-      ],
-      "fil": [
-        "**R-A Grid:** R-A Grid na ulit ang pangalan ng programa. May dalawang malalaking card na ngayon ang start screen, LED na pula at Projection na asul, at berde na ulit ang mga arrow ng Update.",
-        "**Signal:** nasa Projection na ngayon ang tab na Signal, pagkatapos ng Grid.",
-        "**Screen:** kapag isang projector, umiikot ang drawing sa 3D, kasama ang screen sa dalawang tripod, ang truss, ang sahig at ang pader sa likod. Ipinapakita ng bagong kahon na Image vs screen kung paano nagkakasya ang imahe sa screen.",
-        "**Throw:** may mga arrow sa magkabilang gilid ng bar ng imahe at ng zoom, at nagsisimula ang imahe sa Width. Maaaring i-type ang Blend sa Properties, sa % o px.",
-        "**Mga wika:** mas maiikling teksto sa 31 wika, para magkasya ang Electrical block at ang iba pang label sa bawat wika."
-      ],
-      "ta": [
-        "**R-A Grid:** நிரலின் பெயர் மீண்டும் R-A Grid. தொடக்கத் திரையில் இப்போது இரண்டு பெரிய அட்டைகள் உள்ளன: சிவப்பில் LED, நீலத்தில் Projection; Update அம்புகள் மீண்டும் பச்சையாக உள்ளன.",
-        "**Signal:** Signal தாவல் இப்போது Projection-இல், Grid-க்குப் பிறகு உள்ளது.",
-        "**Screen:** ஒரு புரொஜெக்டருடன் வரைபடம் 3D-யில் சுழல்கிறது; இரண்டு முக்காலிகள் மீது திரை, டிரஸ், தரை, பின்சுவர் தெரியும். புதிய Image vs screen பெட்டி படம் திரையில் எப்படிப் பொருந்துகிறது என்பதைக் காட்டுகிறது.",
-        "**Throw:** படப் பட்டை மற்றும் ஜூமின் இரு பக்கங்களிலும் அம்புகள்; படம் Width-இல் தொடங்குகிறது. Blend-ஐ Properties-இல் % அல்லது px-இல் தட்டச்சு செய்யலாம்.",
-        "**மொழிகள்:** 31 மொழிகளில் சுருக்கமான உரைகள், Electrical தொகுதியும் மற்ற லேபிள்களும் ஒவ்வொரு மொழியிலும் பொருந்த."
-      ],
-      "te": [
-        "**R-A Grid:** ప్రోగ్రామ్ పేరు మళ్లీ R-A Grid. ప్రారంభ తెరపై ఇప్పుడు రెండు పెద్ద కార్డులు ఉన్నాయి, ఎరుపులో LED, నీలంలో Projection, Update బాణాలు మళ్లీ ఆకుపచ్చగా ఉన్నాయి.",
-        "**Signal:** Signal ట్యాబ్ ఇప్పుడు Projection లో, Grid తర్వాత ఉంది.",
-        "**Screen:** ఒక ప్రొజెక్టర్‌తో చిత్రం 3D లో తిరుగుతుంది; రెండు ట్రైపాడ్‌లపై తెర, ట్రస్, నేల, వెనుక గోడ కనిపిస్తాయి. కొత్త Image vs screen పెట్టె చిత్రం తెరలో ఎలా సరిపోతుందో చూపిస్తుంది.",
-        "**Throw:** చిత్ర పట్టీ, జూమ్ రెండు వైపులా బాణాలు ఉన్నాయి, చిత్రం Width నుండి మొదలవుతుంది. Blend ను Properties లో % లేదా px లో టైప్ చేయవచ్చు.",
-        "**భాషలు:** 31 భాషల్లో చిన్న పాఠాలు, Electrical బ్లాక్, ఇతర లేబుల్స్ ప్రతి భాషలో సరిపోయేలా."
-      ],
-      "mr": [
-        "**R-A Grid:** प्रोग्रामचे नाव पुन्हा R-A Grid आहे. सुरुवातीच्या स्क्रीनवर आता दोन मोठी कार्डे आहेत, लाल रंगात LED आणि निळ्या रंगात Projection, आणि Update चे बाण पुन्हा हिरवे आहेत.",
-        "**Signal:** Signal टॅब आता Projection मध्ये, Grid नंतर आहे.",
-        "**Screen:** एका प्रोजेक्टरसह चित्र 3D मध्ये फिरते, दोन तिपायांवरील पडदा, ट्रस, जमीन आणि मागची भिंत यांसह. नवीन Image vs screen चौकट दाखवते की प्रतिमा पडद्यात कशी बसते.",
-        "**Throw:** प्रतिमा पट्टी आणि झूमच्या दोन्ही बाजूंना बाण आहेत, आणि प्रतिमा Width पासून सुरू होते. Blend Properties मध्ये % किंवा px मध्ये टाइप करता येतो.",
-        "**भाषा:** 31 भाषांमध्ये लहान मजकूर, जेणेकरून Electrical ब्लॉक आणि इतर लेबले प्रत्येक भाषेत बसतील."
-      ],
-      "da": [
-        "**R-A Grid:** programmet hedder igen R-A Grid. Startskærmen har nu to store kort, LED i rødt og Projection i blåt, og pilene på Update er grønne igen.",
-        "**Signal:** fanen Signal ligger nu i Projection, efter Grid.",
-        "**Screen:** med én projektor drejer tegningen i 3D, med lærredet på to stativer, trussen, gulvet og bagvæggen. Den nye boks Image vs screen viser, hvordan billedet passer på lærredet.",
-        "**Throw:** pile på begge sider af billedbjælken og zoomen, og billedet starter på Width. Blend kan skrives i Properties, i % eller px.",
-        "**Sprog:** kortere tekster på 31 sprog, så blokken Electrical og de andre etiketter passer på alle sprog."
-      ],
-      "nb": [
-        "**R-A Grid:** programmet heter igjen R-A Grid. Startskjermen har nå to store kort, LED i rødt og Projection i blått, og pilene på Update er grønne igjen.",
-        "**Signal:** fanen Signal ligger nå i Projection, etter Grid.",
-        "**Screen:** med én projektor dreier tegningen seg i 3D, med lerretet på to stativer, trussen, gulvet og bakveggen. Den nye boksen Image vs screen viser hvordan bildet passer på lerretet.",
-        "**Throw:** piler på begge sider av bildelinjen og zoomen, og bildet starter på Width. Blend kan skrives inn i Properties, i % eller px.",
-        "**Språk:** kortere tekster på 31 språk, slik at blokken Electrical og de andre etikettene får plass på alle språk."
-      ],
-      "lt": [
-        "**R-A Grid:** programa vėl vadinasi R-A Grid. Pradžios ekrane dabar yra dvi didelės kortelės: LED raudonai ir Projection mėlynai, o Update rodyklės vėl žalios.",
-        "**Signal:** skirtukas Signal dabar yra Projection, po Grid.",
-        "**Screen:** su vienu projektoriumi brėžinys sukasi 3D, su ekranu ant dviejų stovų, santvara (truss), grindimis ir galine siena. Naujas laukelis Image vs screen rodo, kaip vaizdas telpa ekrane.",
-        "**Throw:** rodyklės abiejose vaizdo juostos ir priartinimo pusėse, o vaizdas prasideda nuo Width. Blend galima įvesti Properties, % arba px.",
-        "**Kalbos:** trumpesni tekstai 31 kalba, kad blokas Electrical ir kitos etiketės tilptų kiekviena kalba."
-      ],
-      "et": [
-        "**R-A Grid:** programmi nimi on taas R-A Grid. Avaekraanil on nüüd kaks suurt kaarti, LED punasena ja Projection sinisena, ning Update'i nooled on taas rohelised.",
-        "**Signal:** Signal-vahekaart on nüüd Projectionis, Gridi järel.",
-        "**Screen:** ühe projektoriga pöördub joonis 3D-s, ekraaniga kahel statiivil, sõrestiku (truss), põranda ja tagaseinaga. Uus Image vs screen kast näitab, kuidas pilt ekraanile mahub.",
-        "**Throw:** nooled pildiriba ja suumi mõlemal küljel ning pilt algab Width-ist. Blendi saab sisestada Propertieses, %-des või px-des.",
-        "**Keeled:** lühemad tekstid 31 keeles, et Electrical-plokk ja teised sildid mahuksid igas keeles."
-      ],
-      "sk": [
-        "**R-A Grid:** program sa opäť volá R-A Grid. Úvodná obrazovka má teraz dve veľké karty, LED červenou a Projection modrou, a šípky Update sú znova zelené.",
-        "**Signal:** karta Signal je teraz v Projection, za Grid.",
-        "**Screen:** s jedným projektorom sa kresba otáča v 3D, s plátnom na dvoch statívoch, priehradovou konštrukciou, podlahou a zadnou stenou. Nové pole Image vs screen ukazuje, ako sa obraz zmestí na plátno.",
-        "**Throw:** šípky na oboch stranách pruhu obrazu a zoomu, a obraz začína na Width. Blend sa dá zadať v Properties, v % alebo px.",
-        "**Jazyky:** kratšie texty v 31 jazykoch, aby sa blok Electrical a ostatné popisy zmestili v každom jazyku."
-      ],
-      "bg": [
-        "**R-A Grid:** програмата отново се казва R-A Grid. Началният екран вече има две големи карти, LED в червено и Projection в синьо, а стрелките на Update отново са зелени.",
-        "**Signal:** разделът Signal вече е в Projection, след Grid.",
-        "**Screen:** с един проектор чертежът се завърта в 3D, с екрана на два статива, фермата, пода и задната стена. Новото поле Image vs screen показва как изображението се побира в екрана.",
-        "**Throw:** стрелки от двете страни на лентата на изображението и на зума, а изображението започва от Width. Blend може да се въвежда в Properties, в % или px.",
-        "**Езици:** по-кратки текстове на 31 езика, за да се побират блокът Electrical и другите етикети на всеки език."
-      ],
-      "sr": [
-        "**R-A Grid:** програм се поново зове R-A Grid. Почетни екран сада има две велике картице, LED у црвеној и Projection у плавој боји, а стрелице Update су поново зелене.",
-        "**Signal:** картица Signal је сада у Projection, после Grid.",
-        "**Screen:** са једним пројектором цртеж се окреће у 3D, са платном на два статива, решетком (truss), подом и задњим зидом. Ново поље Image vs screen показује како слика стаје на платно.",
-        "**Throw:** стрелице са обе стране траке слике и зума, а слика почиње од Width. Blend може да се унесе у Properties, у % или px.",
-        "**Језици:** краћи текстови на 31 језику, да би блок Electrical и остале ознаке стали на сваком језику."
-      ],
-      "hr": [
-        "**R-A Grid:** program se opet zove R-A Grid. Početni zaslon sada ima dvije velike kartice, LED u crvenoj i Projection u plavoj boji, a strelice Update ponovno su zelene.",
-        "**Signal:** kartica Signal sada je u Projection, nakon Grid.",
-        "**Screen:** s jednim projektorom crtež se okreće u 3D, s platnom na dva stativa, rešetkom (truss), podom i stražnjim zidom. Novi okvir Image vs screen pokazuje kako slika stane na platno.",
-        "**Throw:** strelice s obje strane trake slike i zooma, a slika počinje od Width. Blend se može upisati u Properties, u % ili px.",
-        "**Jezici:** kraći tekstovi na 31 jeziku, kako bi blok Electrical i ostale oznake stali na svakom jeziku."
-      ],
-      "gu": [
-        "**R-A Grid:** પ્રોગ્રામનું નામ ફરીથી R-A Grid છે. શરૂઆતની સ્ક્રીન પર હવે બે મોટાં કાર્ડ છે, લાલ રંગમાં LED અને વાદળી રંગમાં Projection, અને Update ના તીર ફરી લીલા છે.",
-        "**Signal:** Signal ટૅબ હવે Projection માં, Grid પછી છે.",
-        "**Screen:** એક પ્રોજેક્ટર સાથે ચિત્ર 3D માં ફરે છે, બે ત્રિપાઈ પરનો પડદો, ટ્રસ, ભોંય અને પાછળની દીવાલ સાથે. નવું Image vs screen બૉક્સ બતાવે છે કે છબી પડદામાં કેવી રીતે બેસે છે.",
-        "**Throw:** છબીની પટ્ટી અને ઝૂમની બંને બાજુ તીર છે, અને છબી Width થી શરૂ થાય છે. Blend ને Properties માં % અથવા px માં લખી શકાય છે.",
-        "**ભાષાઓ:** 31 ભાષાઓમાં ટૂંકા લખાણ, જેથી Electrical બ્લોક અને બીજાં લેબલ દરેક ભાષામાં સમાઈ જાય."
-      ],
-      "pa": [
-        "**R-A Grid:** ਪ੍ਰੋਗਰਾਮ ਦਾ ਨਾਂ ਫਿਰ ਤੋਂ R-A Grid ਹੈ। ਸ਼ੁਰੂਆਤੀ ਸਕ੍ਰੀਨ 'ਤੇ ਹੁਣ ਦੋ ਵੱਡੇ ਕਾਰਡ ਹਨ, ਲਾਲ ਰੰਗ ਵਿੱਚ LED ਅਤੇ ਨੀਲੇ ਰੰਗ ਵਿੱਚ Projection, ਅਤੇ Update ਦੇ ਤੀਰ ਫਿਰ ਤੋਂ ਹਰੇ ਹਨ।",
-        "**Signal:** Signal ਟੈਬ ਹੁਣ Projection ਵਿੱਚ, Grid ਤੋਂ ਬਾਅਦ ਹੈ।",
-        "**Screen:** ਇੱਕ ਪ੍ਰੋਜੈਕਟਰ ਨਾਲ ਡਰਾਇੰਗ 3D ਵਿੱਚ ਘੁੰਮਦੀ ਹੈ, ਦੋ ਤਿਪਾਈਆਂ 'ਤੇ ਸਕ੍ਰੀਨ, ਟਰੱਸ, ਫ਼ਰਸ਼ ਅਤੇ ਪਿਛਲੀ ਕੰਧ ਸਮੇਤ। ਨਵਾਂ Image vs screen ਬਕਸਾ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਤਸਵੀਰ ਸਕ੍ਰੀਨ ਵਿੱਚ ਕਿਵੇਂ ਫਿੱਟ ਹੁੰਦੀ ਹੈ।",
-        "**Throw:** ਤਸਵੀਰ ਦੀ ਪੱਟੀ ਅਤੇ ਜ਼ੂਮ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਤੀਰ ਹਨ, ਅਤੇ ਤਸਵੀਰ Width ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। Blend ਨੂੰ Properties ਵਿੱਚ % ਜਾਂ px ਵਿੱਚ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
-        "**ਭਾਸ਼ਾਵਾਂ:** 31 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਛੋਟੇ ਟੈਕਸਟ, ਤਾਂ ਜੋ Electrical ਬਲਾਕ ਅਤੇ ਹੋਰ ਲੇਬਲ ਹਰ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਾ ਜਾਣ।"
-      ],
-      "kn": [
-        "**R-A Grid:** ಪ್ರೋಗ್ರಾಂನ ಹೆಸರು ಮತ್ತೆ R-A Grid. ಆರಂಭಿಕ ಪರದೆಯಲ್ಲಿ ಈಗ ಎರಡು ದೊಡ್ಡ ಕಾರ್ಡ್‌ಗಳಿವೆ, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ LED ಮತ್ತು ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ Projection, ಮತ್ತು Update ಬಾಣಗಳು ಮತ್ತೆ ಹಸಿರಾಗಿವೆ.",
-        "**Signal:** Signal ಟ್ಯಾಬ್ ಈಗ Projection ನಲ್ಲಿ, Grid ನಂತರ ಇದೆ.",
-        "**Screen:** ಒಂದು ಪ್ರೊಜೆಕ್ಟರ್‌ನೊಂದಿಗೆ ಚಿತ್ರ 3D ಯಲ್ಲಿ ತಿರುಗುತ್ತದೆ, ಎರಡು ಟ್ರೈಪಾಡ್‌ಗಳ ಮೇಲಿನ ಪರದೆ, ಟ್ರಸ್, ನೆಲ ಮತ್ತು ಹಿಂದಿನ ಗೋಡೆಯೊಂದಿಗೆ. ಹೊಸ Image vs screen ಪೆಟ್ಟಿಗೆ ಚಿತ್ರವು ಪರದೆಯಲ್ಲಿ ಹೇಗೆ ಹೊಂದುತ್ತದೆ ಎಂದು ತೋರಿಸುತ್ತದೆ.",
-        "**Throw:** ಚಿತ್ರ ಪಟ್ಟಿ ಮತ್ತು ಜೂಮ್‌ನ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಬಾಣಗಳಿವೆ, ಮತ್ತು ಚಿತ್ರ Width ನಿಂದ ಆರಂಭವಾಗುತ್ತದೆ. Blend ಅನ್ನು Properties ನಲ್ಲಿ % ಅಥವಾ px ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಬಹುದು.",
-        "**ಭಾಷೆಗಳು:** 31 ಭಾಷೆಗಳಲ್ಲಿ ಚಿಕ್ಕ ಪಠ್ಯಗಳು, Electrical ಬ್ಲಾಕ್ ಮತ್ತು ಇತರ ಲೇಬಲ್‌ಗಳು ಪ್ರತಿಯೊಂದು ಭಾಷೆಯಲ್ಲೂ ಹಿಡಿಸುವಂತೆ."
-      ],
-      "ne": [
-        "**R-A Grid:** प्रोग्रामको नाम फेरि R-A Grid हो। सुरुको स्क्रिनमा अब दुई ठूला कार्ड छन्, रातो रङमा LED र नीलो रङमा Projection, अनि Update का तीरहरू फेरि हरिया छन्।",
-        "**Signal:** Signal ट्याब अब Projection भित्र, Grid पछि छ।",
-        "**Screen:** एउटा प्रोजेक्टरसँग चित्र 3D मा घुम्छ, दुई तिपाइमाथिको पर्दा, ट्रस, भुइँ र पछाडिको भित्तासहित। नयाँ Image vs screen बाकसले छवि पर्दामा कसरी अटाउँछ भनेर देखाउँछ।",
-        "**Throw:** छवि पट्टी र जुमका दुवैतिर तीरहरू छन्, र छवि Width बाट सुरु हुन्छ। Blend लाई Properties मा % वा px मा टाइप गर्न सकिन्छ।",
-        "**भाषाहरू:** 31 भाषामा छोटा पाठहरू, ताकि Electrical ब्लक र अन्य लेबलहरू हरेक भाषामा अटाऊन्।"
-      ],
-      "km": [
-        "**R-A Grid:** កម្មវិធីត្រូវបានហៅថា R-A Grid ម្តងទៀត។ អេក្រង់ចាប់ផ្តើមឥឡូវមានកាតធំពីរ គឺ LED ពណ៌ក្រហម និង Projection ពណ៌ខៀវ ហើយព្រួញរបស់ Update ត្រឡប់មកពណ៌បៃតងវិញ។",
-        "**Signal:** ផ្ទាំង Signal ឥឡូវនៅក្នុង Projection បន្ទាប់ពី Grid។",
-        "**Screen:** ជាមួយម៉ាស៊ីនបញ្ចាំងមួយ គំនូរបង្វិលជា 3D ជាមួយអេក្រង់លើជើងទម្រពីរ truss កម្រាលឥដ្ឋ និងជញ្ជាំងខាងក្រោយ។ ប្រអប់ថ្មី Image vs screen បង្ហាញពីរបៀបដែលរូបភាពសមនឹងអេក្រង់។",
-        "**Throw:** មានព្រួញនៅសងខាងរបាររូបភាព និង zoom ហើយរូបភាពចាប់ផ្តើមនៅ Width។ Blend អាចវាយបញ្ចូលក្នុង Properties ជា % ឬ px។",
-        "**ភាសា:** អត្ថបទខ្លីជាងមុនក្នុង 31 ភាសា ដើម្បីឱ្យប្លុក Electrical និងស្លាកផ្សេងទៀតសមនៅគ្រប់ភាសា។"
-      ],
-      "kk": [
-        "**R-A Grid:** бағдарлама қайтадан R-A Grid деп аталады. Бастапқы экранда енді екі үлкен карточка бар: қызыл LED және көк Projection, ал Update көрсеткілері қайтадан жасыл.",
-        "**Signal:** Signal қойындысы енді Projection ішінде, Grid-тен кейін.",
-        "**Screen:** бір проекторда сызба 3D түрінде айналады: екі штативтегі экран, ферма, еден және артқы қабырға. Жаңа Image vs screen терезесі суреттің экранға қалай сыятынын көрсетеді.",
-        "**Throw:** сурет жолағы мен зумның екі жағында көрсеткілер бар, ал сурет Width мәнінен басталады. Blend мәнін Properties бөлімінде % немесе px түрінде енгізуге болады.",
-        "**Тілдер:** 31 тілде қысқарақ мәтіндер, Electrical блогы мен басқа жазулар әр тілде сыйып тұруы үшін."
-      ],
-      "uz": [
-        "**R-A Grid:** dastur yana R-A Grid deb ataladi. Boshlang‘ich ekranda endi ikkita katta karta bor: qizil rangdagi LED va ko‘k rangdagi Projection, Update strelkalari esa yana yashil.",
-        "**Signal:** Signal yorlig‘i endi Projection ichida, Grid’dan keyin.",
-        "**Screen:** bitta proyektor bilan chizma 3D’da aylanadi: ikkita shtativdagi ekran, ferma, pol va orqa devor bilan. Yangi Image vs screen oynasi tasvir ekranga qanday sig‘ishini ko‘rsatadi.",
-        "**Throw:** tasvir paneli va zoom’ning ikki tomonida strelkalar bor, tasvir esa Width’dan boshlanadi. Blend’ni Properties’da % yoki px’da kiritish mumkin.",
-        "**Tillar:** 31 tilda qisqaroq matnlar, Electrical bloki va boshqa yozuvlar har bir tilda sig‘ishi uchun."
-      ],
-      "am": [
-        "**R-A Grid:** ፕሮግራሙ እንደገና R-A Grid ተብሎ ይጠራል። የመጀመሪያው ማያ ገጽ አሁን ሁለት ትላልቅ ካርዶች አሉት፤ LED በቀይ እና Projection በሰማያዊ፣ የUpdate ቀስቶችም እንደገና አረንጓዴ ሆነዋል።",
-        "**Signal:** የSignal ትር አሁን በProjection ውስጥ፣ ከGrid በኋላ ነው።",
-        "**Screen:** በአንድ ፕሮጀክተር ስዕሉ በ3D ይሽከረከራል፤ በሁለት ባለሶስት እግር መቆሚያዎች ላይ ያለው ስክሪን፣ truss፣ ወለሉ እና የኋላው ግድግዳ ይታያሉ። አዲሱ የImage vs screen ሳጥን ምስሉ በስክሪኑ ላይ እንዴት እንደሚገጥም ያሳያል።",
-        "**Throw:** በምስል አሞሌው እና በzoom በሁለቱም በኩል ቀስቶች አሉ፣ ምስሉም ከWidth ይጀምራል። Blend በProperties ውስጥ በ% ወይም በpx ሊተየብ ይችላል።",
-        "**ቋንቋዎች:** በ31 ቋንቋዎች አጠር ያሉ ጽሑፎች፣ የElectrical ብሎክ እና ሌሎች መለያዎች በሁሉም ቋንቋዎች እንዲገጥሙ።"
-      ],
-      "sl": [
-        "**R-A Grid:** program se spet imenuje R-A Grid. Začetni zaslon ima zdaj dve veliki kartici, LED v rdeči in Projection v modri barvi, puščice Update pa so spet zelene.",
-        "**Signal:** zavihek Signal je zdaj v Projection, za Grid.",
-        "**Screen:** z enim projektorjem se risba vrti v 3D, s platnom na dveh stojalih, paličjem (truss), tlemi in zadnjo steno. Novo polje Image vs screen pokaže, kako se slika prilega platnu.",
-        "**Throw:** puščice na obeh straneh traku slike in zooma, slika pa se začne pri Width. Blend lahko vpišete v Properties, v % ali px.",
-        "**Jeziki:** krajša besedila v 31 jezikih, da se blok Electrical in druge oznake prilegajo v vsakem jeziku."
-      ],
-      "kab": [
-        "**R-A Grid:** ahil yuɣal yettusemma R-A Grid. Agdil n tazwara yesɛa tura snat n tkarḍiwin timeqqranin, LED s uzeggaɣ d Projection s unili, u ineccaben n Update uɣalen d izegzawen.",
-        "**Signal:** iccer Signal yella tura deg Projection, deffir Grid.",
-        "**Screen:** s yiwen n uprojektur, unuɣ yettezzi s 3D, s ugdil ɣef sin n tripod, truss, akal d uɣrab n deffir. Tankult tamaynutt Image vs screen tesskanay amek tettemṣada tugna d ugdil.",
-        "**Throw:** ineccaben ɣef yidisan i sin n ufeggag n tugna d zoom, u tugna tebda s Width. Blend yezmer ad yettwaru deg Properties, s % neɣ px.",
-        "**Tutlayin:** iḍrisen imeẓyanen deg 31 n tutlayin, i wakken aḥric Electrical d tibzimin-nniḍen ad mmṣadan deg yal tutlayt."
       ]
     }
   }
