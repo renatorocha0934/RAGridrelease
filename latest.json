@@ -1,9 +1,65 @@
 {
-  "version": "4.2.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.0/RAGrid-Mac.dmg",
+  "version": "4.2.6",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.6/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.6/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.2.6": {
+      "en": [
+        "**Complete dome export:** Export > MPCDI (dome) gives the warp and blend of each projector for media servers that read MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), and the PDF now has a full dome technical report with a brightness map in lux, the views, content creation, projectionists, power and media servers.",
+        "**Built-in dome video:** Milky Way (loop) under Test pattern plays a fulldome video of the Milky Way (ESO, CC BY 4.0) with an ambient soundtrack, fitted to any dome size and looping without a jump.",
+        "**Much faster on the Mac:** the 3D Stage now runs on the graphics card on macOS too (it was drawing on the processor), and on Windows the test pattern and the dome scene run up to 60% faster.",
+        "**3D Stage:** projector stands and a light tower in the Projection Library, stands when you add a projector to a full dome, the dome views in the order Diagonal, Inside, Above, Below, and R-A Grid opens maximized the first time."
+      ],
+      "pt": [
+        "**Export completo do domo:** o Export > MPCDI (dome) gera o warp e o blend de cada projetor para os media servers que leem MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), e o PDF agora traz o relatório técnico do domo completo, com o mapa de brilho em lux, as vistas, a criação do conteúdo, os projecionistas, a energia e os media servers.",
+        "**Vídeo do domo embutido:** o Milky Way (loop), embaixo do Test pattern, toca um vídeo fulldome da Via Láctea (ESO, CC BY 4.0) com trilha ambiente, encaixado em qualquer tamanho de domo e em loop sem pulo.",
+        "**Muito mais rápido no Mac:** o 3D Stage agora roda na placa de vídeo também no macOS (antes desenhava pelo processador), e no Windows o test pattern e a cena do domo ficaram até 60% mais rápidos.",
+        "**3D Stage:** suportes de projetor e uma torre de luz no Projection Library, suportes ao adicionar projetor no Full dome, as vistas do domo na ordem Diagonal, Inside, Above, Below, e o R-A Grid abre maximizado na primeira vez."
+      ],
+      "es": [
+        "**Exportación completa del domo:** Export > MPCDI (dome) genera el warp y el blend de cada proyector para los media servers que leen MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), y el PDF ahora trae el informe técnico completo del domo, con el mapa de brillo en lux, las vistas, la creación del contenido, los proyeccionistas, la energía y los media servers.",
+        "**Video de domo incorporado:** Milky Way (loop), debajo de Test pattern, reproduce un video fulldome de la Vía Láctea (ESO, CC BY 4.0) con música ambiental, ajustado a cualquier tamaño de domo y en bucle sin saltos.",
+        "**Mucho más rápido en Mac:** el 3D Stage ahora funciona con la tarjeta gráfica también en macOS (antes dibujaba con el procesador), y en Windows el test pattern y la escena del domo son hasta un 60% más rápidos.",
+        "**3D Stage:** soportes de proyector y una torre de luz en Projection Library, soportes al agregar un proyector al Full dome, las vistas del domo en el orden Diagonal, Inside, Above, Below, y R-A Grid se abre maximizado la primera vez."
+      ],
+      "fr": [
+        "**Export complet du dôme :** Export > MPCDI (dome) produit le warp et le blend de chaque projecteur pour les media servers qui lisent le MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), et le PDF contient désormais le rapport technique complet du dôme, avec la carte de luminosité en lux, les vues, la création du contenu, les projectionnistes, l'énergie et les media servers.",
+        "**Vidéo de dôme intégrée :** Milky Way (loop), sous Test pattern, lit une vidéo fulldome de la Voie lactée (ESO, CC BY 4.0) avec une musique d'ambiance, ajustée à toute taille de dôme et en boucle sans saut.",
+        "**Beaucoup plus rapide sur Mac :** le 3D Stage utilise maintenant la carte graphique aussi sous macOS (il dessinait avec le processeur), et sous Windows le test pattern et la scène du dôme sont jusqu'à 60 % plus rapides.",
+        "**3D Stage :** supports de projecteur et une tour d'éclairage dans Projection Library, des supports à l'ajout d'un projecteur dans le Full dome, les vues du dôme dans l'ordre Diagonal, Inside, Above, Below, et R-A Grid s'ouvre en plein écran la première fois."
+      ],
+      "de": [
+        "**Vollständiger Kuppel-Export:** Export > MPCDI (dome) erzeugt Warp und Blend jedes Projektors für Medienserver, die MPCDI lesen (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), und das PDF enthält jetzt den vollständigen technischen Kuppelbericht mit einer Helligkeitskarte in Lux, den Ansichten, der Inhaltserstellung, den Projektionisten, der Leistung und den Medienservern.",
+        "**Integriertes Kuppelvideo:** Milky Way (loop) unter Test pattern spielt ein Fulldome-Video der Milchstraße (ESO, CC BY 4.0) mit Ambient-Musik, passend für jede Kuppelgröße und als Schleife ohne Sprung.",
+        "**Viel schneller auf dem Mac:** Die 3D Stage läuft jetzt auch unter macOS auf der Grafikkarte (vorher zeichnete der Prozessor), und unter Windows sind das Testbild und die Kuppelszene bis zu 60 % schneller.",
+        "**3D Stage:** Projektorständer und ein Lichtturm in der Projection Library, Ständer beim Hinzufügen eines Projektors zum Full dome, die Kuppelansichten in der Reihenfolge Diagonal, Inside, Above, Below, und R-A Grid öffnet beim ersten Start maximiert."
+      ],
+      "it": [
+        "**Esportazione completa della cupola:** Export > MPCDI (dome) genera il warp e il blend di ogni proiettore per i media server che leggono MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), e il PDF ora contiene il rapporto tecnico completo della cupola, con la mappa di luminosità in lux, le viste, la creazione dei contenuti, i proiezionisti, l'energia e i media server.",
+        "**Video della cupola integrato:** Milky Way (loop), sotto Test pattern, riproduce un video fulldome della Via Lattea (ESO, CC BY 4.0) con musica d'ambiente, adattato a qualsiasi dimensione di cupola e in loop senza salti.",
+        "**Molto più veloce su Mac:** il 3D Stage ora usa la scheda grafica anche su macOS (prima disegnava con il processore), e su Windows il test pattern e la scena della cupola sono fino al 60% più veloci.",
+        "**3D Stage:** supporti per proiettori e una torre luci nella Projection Library, supporti quando aggiungi un proiettore al Full dome, le viste della cupola nell'ordine Diagonal, Inside, Above, Below, e R-A Grid si apre ingrandito la prima volta."
+      ],
+      "ja": [
+        "**ドームの完全エクスポート:** Export > MPCDI (dome) で、MPCDI に対応したメディアサーバー(WATCHOUT、Pixera、disguise、TouchDesigner、7thSense)向けに各プロジェクターのワープとブレンドを出力します。PDF には、ルクス単位の明るさマップ、ビュー、コンテンツ制作、プロジェクショニスト、電力、メディアサーバーを含むドームの技術レポートが入ります。",
+        "**ドーム用動画を内蔵:** Test pattern の下の Milky Way (loop) で、天の川のフルドーム動画(ESO、CC BY 4.0)をアンビエント音楽付きで再生します。どのドームサイズにも合わせ、継ぎ目なくループします。",
+        "**Mac で大幅に高速化:** 3D Stage は macOS でもグラフィックカードで動作するようになりました(以前はプロセッサーで描画)。Windows でもテストパターンとドームのシーンが最大 60% 速くなりました。",
+        "**3D Stage:** Projection Library にプロジェクタースタンドとライトタワー、Full dome にプロジェクターを追加するときのスタンド、ドームのビューの順序を Diagonal、Inside、Above、Below に変更、初回起動時は最大化で開きます。"
+      ],
+      "zh-Hans": [
+        "**完整的穹顶导出:** Export > MPCDI (dome) 为支持 MPCDI 的媒体服务器(WATCHOUT、Pixera、disguise、TouchDesigner、7thSense)导出每台投影机的变形和融合;PDF 现在包含完整的穹顶技术报告,含以勒克斯表示的亮度图、视图、内容制作、放映人员、电力和媒体服务器。",
+        "**内置穹顶视频:** Test pattern 下方的 Milky Way (loop) 播放银河的全穹顶视频(ESO,CC BY 4.0),配有环境音乐,适配任何尺寸的穹顶,循环播放无跳帧。",
+        "**Mac 上大幅提速:** 3D Stage 现在在 macOS 上也使用显卡运行(之前用处理器绘制),Windows 上的测试图和穹顶场景也快了最多 60%。",
+        "**3D Stage:** Projection Library 中新增投影机支架和灯光塔,向 Full dome 添加投影机时自带支架,穹顶视图顺序改为 Diagonal、Inside、Above、Below,R-A Grid 首次打开时最大化。"
+      ],
+      "ru": [
+        "**Полный экспорт купола:** Export > MPCDI (dome) создаёт warp и blend каждого проектора для медиасерверов, которые читают MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), а в PDF теперь есть полный технический отчёт по куполу с картой освещённости в люксах, видами, созданием контента, данными для проекционистов, питанием и медиасерверами.",
+        "**Встроенное видео для купола:** Milky Way (loop) под Test pattern воспроизводит fulldome-видео Млечного Пути (ESO, CC BY 4.0) с эмбиент-музыкой, подогнанное под любой размер купола и зацикленное без скачка.",
+        "**Намного быстрее на Mac:** 3D Stage теперь работает на видеокарте и в macOS (раньше рисовал процессор), а в Windows тестовое изображение и сцена купола стали быстрее до 60%.",
+        "**3D Stage:** стойки для проекторов и световая башня в Projection Library, стойки при добавлении проектора в Full dome, виды купола в порядке Diagonal, Inside, Above, Below, и R-A Grid при первом запуске открывается развёрнутым."
+      ]
+    },
     "4.2.0": {
       "en": [
         "**Dome projection:** images and videos on a dome are now carried by the projectors inside it: each one gets its own piece of the domemaster with the blend, computed on the graphics card. Videos on the dome play in every format, with no more green image, and images go up to 8K.",
@@ -114,62 +170,6 @@
         "**Test pattern:** тестовые изображения R-A Grid для купола от 1024 до 8192 применяются к куполу сразу после выбора (Off оставляет ваше собственное изображение).",
         "**3D Stage:** гораздо плавнее (примерно с 23 до 50–60 FPS), Combine и Uncombine (ферма переносит свои проекторы), панель кадра остаётся на месте при повороте проектора, значки Layers как в Library, а при куполе в сцене пол показывает только линии.",
         "**Исправления:** бленд на расширенном экране, Signal открывается с первого клика, панели Video и Tools закреплены, Shortcuts поверх окон, больше нет мигающих окошек, а установщик теперь включает FFmpeg для видеоформатов HAP, DXV и ProRes."
-      ]
-    },
-    "4.0.0": {
-      "en": [
-        "**3D Stage:** the new Projection tool to build the whole show in 3D, with real-scale screens (flat, curved, rooms, domes, buildings), projectors with their real lenses, ready-made demo scenes, a library of structures, layers and undo.",
-        "**Video:** the 3D Stage plays the content on the screens, including HAP and DXV, for a quick preview.",
-        "**Remote control:** control R-A Grid from Bitfocus Companion and OSC.",
-        "**LED:** compatible LED controllers and floor plans imported from DWG files."
-      ],
-      "pt": [
-        "**3D Stage:** a nova ferramenta da Projection para montar o show inteiro em 3D, com telas em escala real (plana, curva, salas, domos, prédios), projetores com as lentes reais, cenas de demonstração prontas, biblioteca de estruturas, camadas e desfazer.",
-        "**Vídeo:** o 3D Stage toca o conteúdo nas telas, incluindo HAP e DXV, para uma prévia rápida.",
-        "**Controle remoto:** controle o R-A Grid pelo Bitfocus Companion e por OSC.",
-        "**LED:** controladoras de LED compatíveis e plantas importadas de arquivos DWG."
-      ],
-      "es": [
-        "**3D Stage:** la nueva herramienta de Projection para montar todo el show en 3D, con pantallas a escala real (plana, curva, salas, domos, edificios), proyectores con sus lentes reales, escenas de demostración listas, biblioteca de estructuras, capas y deshacer.",
-        "**Vídeo:** el 3D Stage reproduce el contenido en las pantallas, incluidos HAP y DXV, para una vista previa rápida.",
-        "**Control remoto:** controla R-A Grid desde Bitfocus Companion y por OSC.",
-        "**LED:** controladoras LED compatibles y planos importados desde archivos DWG."
-      ],
-      "fr": [
-        "**3D Stage :** le nouvel outil de Projection pour monter tout le show en 3D, avec des écrans à l'échelle réelle (plat, courbe, salles, dômes, bâtiments), des projecteurs avec leurs vraies optiques, des scènes de démonstration prêtes, une bibliothèque de structures, des calques et l'annulation.",
-        "**Vidéo :** le 3D Stage lit le contenu sur les écrans, y compris HAP et DXV, pour un aperçu rapide.",
-        "**Télécommande :** pilotez R-A Grid depuis Bitfocus Companion et par OSC.",
-        "**LED :** contrôleurs LED compatibles et plans importés depuis des fichiers DWG."
-      ],
-      "de": [
-        "**3D Stage:** das neue Projection-Werkzeug, um die ganze Show in 3D aufzubauen, mit Leinwänden im Originalmaßstab (flach, gebogen, Räume, Kuppeln, Gebäude), Projektoren mit ihren echten Objektiven, fertigen Demo-Szenen, einer Bibliothek von Strukturen, Ebenen und Rückgängig.",
-        "**Video:** das 3D Stage spielt den Inhalt auf den Leinwänden ab, auch HAP und DXV, für eine schnelle Vorschau.",
-        "**Fernsteuerung:** steuern Sie R-A Grid über Bitfocus Companion und per OSC.",
-        "**LED:** kompatible LED-Controller und aus DWG-Dateien importierte Grundrisse."
-      ],
-      "it": [
-        "**3D Stage:** il nuovo strumento di Projection per montare tutto lo show in 3D, con schermi in scala reale (piano, curvo, sale, cupole, edifici), proiettori con le loro ottiche reali, scene dimostrative pronte, libreria di strutture, livelli e annulla.",
-        "**Video:** il 3D Stage riproduce il contenuto sugli schermi, inclusi HAP e DXV, per un'anteprima rapida.",
-        "**Controllo remoto:** controlla R-A Grid da Bitfocus Companion e tramite OSC.",
-        "**LED:** controller LED compatibili e planimetrie importate da file DWG."
-      ],
-      "ja": [
-        "**3D Stage:** ショー全体を3Dで組み立てる Projection の新ツール。実寸のスクリーン(平面、曲面、ホール、ドーム、建物)、実際のレンズを持つプロジェクター、すぐ使えるデモシーン、構造物ライブラリ、レイヤー、元に戻す機能に対応。",
-        "**ビデオ:** 3D Stage はスクリーン上にコンテンツを再生します(HAP と DXV を含む)。素早いプレビューに便利です。",
-        "**リモートコントロール:** Bitfocus Companion と OSC から R-A Grid を操作できます。",
-        "**LED:** 対応する LED コントローラーと、DWG ファイルから読み込んだ平面図。"
-      ],
-      "zh-Hans": [
-        "**3D Stage:** Projection 的新工具,可在 3D 中搭建整场演出,支持实际比例的屏幕(平面、弧形、房间、穹顶、建筑)、带真实镜头的投影机、现成的演示场景、结构库、图层和撤销。",
-        "**视频:** 3D Stage 可在屏幕上播放内容,包括 HAP 和 DXV,方便快速预览。",
-        "**远程控制:** 可通过 Bitfocus Companion 和 OSC 控制 R-A Grid。",
-        "**LED:** 兼容的 LED 控制器,以及从 DWG 文件导入的平面图。"
-      ],
-      "ru": [
-        "**3D Stage:** новый инструмент Projection для сборки всего шоу в 3D: экраны в реальном масштабе (плоские, изогнутые, залы, купола, здания), проекторы с настоящими объективами, готовые демо-сцены, библиотека конструкций, слои и отмена.",
-        "**Видео:** 3D Stage воспроизводит контент на экранах, включая HAP и DXV, для быстрого просмотра.",
-        "**Дистанционное управление:** управляйте R-A Grid через Bitfocus Companion и по OSC.",
-        "**LED:** совместимые LED-контроллеры и планы, импортированные из файлов DWG."
       ]
     }
   }
