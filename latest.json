@@ -1,9 +1,65 @@
 {
-  "version": "4.2.6",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.6/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.6/RAGrid-Mac.dmg",
+  "version": "4.2.7",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.7/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.7/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.2.7": {
+      "en": [
+        "**Fisheye camera inside the dome:** inside a full dome, the 3D Stage now sees like a person standing there. Looking ahead, to the sides or down, the floor stays straight and flat; looking up, the view opens smoothly to 180 degrees and shows the whole dome, all on the graphics card.",
+        "**Walk:** walk through the 3D Stage like in a game. The footsteps button (or V) puts the eye at a person's height; W A S D or the arrow keys walk, dragging looks around, Shift runs and Esc leaves.",
+        "**Smoother dome:** with the test pattern on a dome of many projectors, the 3D Stage reaches up to 60 frames per second (only the part of each projector image in use is refreshed on the graphics card), and the frame rate chosen in Settings is now exact: 30 stays at 30.",
+        "**Also:** Grid hides only the grid of the dome (the floor grid stays), the Export window with the dome report no longer cuts the texts, a new ambient soundtrack for the built-in dome video, and the new texts translated into every language."
+      ],
+      "pt": [
+        "**Câmera olho de peixe dentro do domo:** dentro de um full dome, o 3D Stage agora vê como uma pessoa lá dentro. Olhando para a frente, para os lados ou para baixo, o chão fica reto e plano; olhando para cima, a vista abre suave até 180 graus e mostra o domo inteiro, tudo pela placa de vídeo.",
+        "**Walk:** ande pelo 3D Stage como num jogo. O botão dos pezinhos (ou o V) põe o olho na altura de uma pessoa; W A S D ou as setas andam, arrastar olha em volta, o Shift corre e o Esc sai.",
+        "**Domo mais fluido:** com o test pattern num domo de muitos projetores, o 3D Stage chega a 60 quadros por segundo (só a parte usada de cada imagem de projetor é refeita na placa de vídeo), e o FPS escolhido no Settings agora é exato: 30 fica em 30.",
+        "**E mais:** o Grid esconde só a grade do domo (a do chão fica), a janela Export com o relatório do domo não corta mais os textos, uma nova trilha ambiente para o vídeo do domo embutido e os textos novos traduzidos em todos os idiomas."
+      ],
+      "es": [
+        "**Cámara ojo de pez dentro del domo:** dentro de un full dome, el 3D Stage ahora ve como una persona allí dentro. Mirando al frente, a los lados o hacia abajo, el suelo queda recto y plano; mirando hacia arriba, la vista se abre suavemente hasta 180 grados y muestra el domo entero, todo con la tarjeta gráfica.",
+        "**Walk:** camina por el 3D Stage como en un videojuego. El botón de los pasos (o la V) pone el ojo a la altura de una persona; W A S D o las flechas para caminar, arrastrar para mirar alrededor, Shift para correr y Esc para salir.",
+        "**Domo más fluido:** con el test pattern en un domo de muchos proyectores, el 3D Stage llega a 60 cuadros por segundo (solo se rehace en la tarjeta gráfica la parte usada de cada imagen de proyector), y los FPS elegidos en Settings ahora son exactos: 30 se quedan en 30.",
+        "**Además:** Grid oculta solo la cuadrícula del domo (la del suelo se mantiene), la ventana Export con el informe del domo ya no corta los textos, una nueva música ambiental para el video de domo incorporado y los textos nuevos traducidos a todos los idiomas."
+      ],
+      "fr": [
+        "**Caméra fisheye dans le dôme :** dans un full dome, le 3D Stage voit maintenant comme une personne à l'intérieur. En regardant devant, sur les côtés ou vers le bas, le sol reste droit et plat ; en regardant vers le haut, la vue s'ouvre en douceur jusqu'à 180 degrés et montre tout le dôme, le tout sur la carte graphique.",
+        "**Walk :** promenez-vous dans le 3D Stage comme dans un jeu. Le bouton des pas (ou V) place l'œil à hauteur d'une personne ; W A S D ou les flèches pour marcher, glisser pour regarder autour, Shift pour courir et Esc pour sortir.",
+        "**Dôme plus fluide :** avec le test pattern sur un dôme de nombreux projecteurs, le 3D Stage atteint jusqu'à 60 images par seconde (seule la partie utilisée de chaque image de projecteur est refaite sur la carte graphique), et les FPS choisis dans Settings sont désormais exacts : 30 reste à 30.",
+        "**Et aussi :** Grid masque seulement la grille du dôme (celle du sol reste), la fenêtre Export avec le rapport du dôme ne coupe plus les textes, une nouvelle musique d'ambiance pour la vidéo de dôme intégrée, et les nouveaux textes traduits dans toutes les langues."
+      ],
+      "de": [
+        "**Fisheye-Kamera in der Kuppel:** In einem Full dome sieht die 3D Stage jetzt wie eine Person darin. Beim Blick nach vorn, zur Seite oder nach unten bleibt der Boden gerade und eben; beim Blick nach oben öffnet sich die Ansicht sanft bis 180 Grad und zeigt die ganze Kuppel, alles auf der Grafikkarte.",
+        "**Walk:** Gehen Sie durch die 3D Stage wie in einem Spiel. Die Schritte-Schaltfläche (oder V) setzt das Auge auf Personenhöhe; W A S D oder die Pfeiltasten zum Gehen, Ziehen zum Umsehen, Shift zum Laufen und Esc zum Beenden.",
+        "**Flüssigere Kuppel:** Mit dem Testbild auf einer Kuppel mit vielen Projektoren erreicht die 3D Stage bis zu 60 Bilder pro Sekunde (nur der genutzte Teil jedes Projektorbilds wird auf der Grafikkarte neu berechnet), und die in Settings gewählten FPS sind jetzt exakt: 30 bleibt bei 30.",
+        "**Außerdem:** Grid blendet nur das Raster der Kuppel aus (das Bodenraster bleibt), das Export-Fenster mit dem Kuppelbericht schneidet keine Texte mehr ab, neue Ambient-Musik für das integrierte Kuppelvideo und die neuen Texte in allen Sprachen übersetzt."
+      ],
+      "it": [
+        "**Camera fisheye dentro la cupola:** dentro un full dome, il 3D Stage ora vede come una persona lì dentro. Guardando avanti, ai lati o in basso, il pavimento resta dritto e piano; guardando in alto, la vista si apre dolcemente fino a 180 gradi e mostra l'intera cupola, tutto sulla scheda grafica.",
+        "**Walk:** cammina nel 3D Stage come in un videogioco. Il pulsante dei passi (o V) porta l'occhio all'altezza di una persona; W A S D o le frecce per camminare, trascina per guardarti intorno, Shift per correre ed Esc per uscire.",
+        "**Cupola più fluida:** con il test pattern su una cupola con molti proiettori, il 3D Stage arriva fino a 60 fotogrammi al secondo (sulla scheda grafica viene rifatta solo la parte usata di ogni immagine del proiettore), e gli FPS scelti in Settings ora sono esatti: 30 resta a 30.",
+        "**Inoltre:** Grid nasconde solo la griglia della cupola (quella del pavimento resta), la finestra Export con il rapporto della cupola non taglia più i testi, una nuova musica d'ambiente per il video della cupola integrato e i nuovi testi tradotti in tutte le lingue."
+      ],
+      "ja": [
+        "**ドーム内の魚眼カメラ:** Full dome の中で、3D Stage は中に立つ人と同じように見えるようになりました。前・横・下を見ると床はまっすぐで平らなまま、上を見るとビューがなめらかに 180 度まで広がり、ドーム全体が見えます。すべてグラフィックカードで描画します。",
+        "**Walk:** ゲームのように 3D Stage の中を歩けます。足あとのボタン(または V)で目の高さが人の高さになり、W A S D または矢印キーで歩き、ドラッグで見回し、Shift で走り、Esc で終了します。",
+        "**ドームがよりなめらかに:** 多数のプロジェクターのドームでテストパターンを使っても、3D Stage は最大 60 フレーム/秒で動きます(各プロジェクター画像の使われている部分だけをグラフィックカードで更新)。Settings で選んだ FPS も正確になり、30 は 30 のままです。",
+        "**その他:** Grid はドームのグリッドだけを隠すようになり(床のグリッドは残ります)、ドームレポート付きの Export ウィンドウで文字が切れなくなりました。内蔵ドーム動画の新しいアンビエント音楽、新しいテキストの全言語への翻訳も含まれます。"
+      ],
+      "zh-Hans": [
+        "**穹顶内的鱼眼相机:** 在 Full dome 内,3D Stage 现在像站在里面的人一样观看。向前、向两侧或向下看时,地面保持笔直平整;向上看时,视野平滑展开至 180 度,显示整个穹顶,全部由显卡绘制。",
+        "**Walk:** 像玩游戏一样在 3D Stage 中行走。脚印按钮(或 V)将视点放到人的高度;W A S D 或方向键行走,拖动环顾四周,Shift 奔跑,Esc 退出。",
+        "**穹顶更流畅:** 在多投影机穹顶上使用测试图时,3D Stage 可达每秒 60 帧(显卡只重新生成每张投影机图像中用到的部分);Settings 中选择的 FPS 现在是精确的:30 就保持 30。",
+        "**此外:** Grid 只隐藏穹顶的网格(地面网格保留),带穹顶报告的 Export 窗口不再截断文字,内置穹顶视频换上新的环境音乐,新文字已翻译成所有语言。"
+      ],
+      "ru": [
+        "**Камера «рыбий глаз» внутри купола:** внутри Full dome 3D Stage теперь видит как человек, стоящий там. Если смотреть вперёд, в стороны или вниз, пол остаётся прямым и ровным; если смотреть вверх, обзор плавно раскрывается до 180 градусов и показывает весь купол, всё на видеокарте.",
+        "**Walk:** ходите по 3D Stage как в игре. Кнопка со следами (или V) ставит глаз на высоту человека; W A S D или стрелки — ходьба, перетаскивание — осмотреться, Shift — бег, Esc — выход.",
+        "**Купол плавнее:** с тестовым изображением на куполе с множеством проекторов 3D Stage выдаёт до 60 кадров в секунду (на видеокарте обновляется только используемая часть каждого изображения проектора), а FPS, выбранный в Settings, теперь точный: 30 остаётся 30.",
+        "**А также:** Grid скрывает только сетку купола (сетка пола остаётся), окно Export с отчётом по куполу больше не обрезает тексты, новая эмбиент-музыка для встроенного видео купола и новые тексты переведены на все языки."
+      ]
+    },
     "4.2.6": {
       "en": [
         "**Complete dome export:** Export > MPCDI (dome) gives the warp and blend of each projector for media servers that read MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), and the PDF now has a full dome technical report with a brightness map in lux, the views, content creation, projectionists, power and media servers.",
@@ -114,62 +170,6 @@
         "**Окно подгонки для купола:** Fit, Fill, Stretch, Auto (изображение в зоне, которую покрывают проекторы, с поиском круга fisheye), масштаб и Play/Pause при добавлении изображения или видео; Fit, Fill и Stretch из правого клика тоже работают на куполе.",
         "**Сцены с куполом:** демо Full dome с 5 проекторами по краю (они и их фермы двигаются вместе с куполом), Add projector по краю, полупрозрачный купол (See-through, непрозрачность шагами по 10%), четыре вида (Below, Above, Diagonal, Inside) и объектив человеческого глаза внутри купола. Новое классическое здание с крыльями.",
         "**3D Stage:** переключатели Grid и Beams, чтобы видеть только проекцию, тестовое изображение, совпадающее на стыках изогнутых экранов и на расширенном экране, и новые значки Layers для купола, квадратного зала, Laser level и Laser meter."
-      ]
-    },
-    "4.1.0": {
-      "en": [
-        "**Dome:** Domemaster images now map correctly on domes. The new Dome box (right-click on the dome > Dome, in the left bar) adjusts everything in one place: preset, aperture, resolution from 1024 to 8192, azimuth, tilt and roll, offset, scale, aspect, flip, corner pin, opacity and the circle mask.",
-        "**Test pattern:** R-A Grid dome test patterns from 1024 to 8192, applied to the dome as soon as you pick one (Off keeps your own image).",
-        "**3D Stage:** much smoother (from about 23 to 50–60 FPS), Combine and Uncombine (the truss carries its projectors), the frame bar stays still while the projector rotates, Layers icons like the Library's, and with a dome in the scene the floor shows only its lines.",
-        "**Fixes:** the blend on the extended screen, Signal opening on the first click, the Video and Tools boxes fixed in place, Shortcuts on top, no more flickering pop-ups, and the installer now includes FFmpeg for video formats such as HAP, DXV and ProRes."
-      ],
-      "pt": [
-        "**Domo:** as imagens Domemaster agora ficam certas nos domos. A nova caixa Dome (botão direito no domo > Dome, na barra da esquerda) ajusta tudo num lugar só: preset, abertura, resolução de 1024 a 8192, azimute, tilt e roll, deslocamento, escala, aspecto, espelho, corner pin, opacidade e a máscara do círculo.",
-        "**Test pattern:** os test patterns de domo do R-A Grid, de 1024 a 8192, aplicados no domo assim que você escolhe um (o Off mantém a sua própria imagem).",
-        "**3D Stage:** muito mais fluido (de cerca de 23 para 50 a 60 FPS), Combine e Uncombine (a treliça leva os projetores), a barra do frame fica parada enquanto o projetor gira, os ícones do Layers iguais aos do Library e, com um domo na cena, o chão fica só com as linhas.",
-        "**Correções:** o blend na tela estendida, o Signal abrindo no primeiro clique, as caixas Video e Tools fixas, os Shortcuts por cima, sem as janelinhas piscando, e o instalador agora traz o FFmpeg para formatos de vídeo como HAP, DXV e ProRes."
-      ],
-      "es": [
-        "**Domo:** las imágenes Domemaster ahora se ven correctas en los domos. La nueva caja Dome (clic derecho en el domo > Dome, en la barra izquierda) ajusta todo en un solo lugar: preset, apertura, resolución de 1024 a 8192, azimut, tilt y roll, desplazamiento, escala, aspecto, espejo, corner pin, opacidad y la máscara del círculo.",
-        "**Test pattern:** los test patterns de domo de R-A Grid, de 1024 a 8192, aplicados al domo en cuanto eliges uno (Off mantiene tu propia imagen).",
-        "**3D Stage:** mucho más fluido (de unos 23 a 50–60 FPS), Combine y Uncombine (la estructura lleva sus proyectores), la barra del frame queda fija mientras el proyector gira, los iconos de Layers como los de Library y, con un domo en la escena, el suelo muestra solo sus líneas.",
-        "**Correcciones:** el blend en la pantalla extendida, Signal que se abre al primer clic, las cajas Video y Tools fijas, Shortcuts encima, sin ventanitas parpadeando, y el instalador ahora incluye FFmpeg para formatos de vídeo como HAP, DXV y ProRes."
-      ],
-      "fr": [
-        "**Dôme :** les images Domemaster s'affichent désormais correctement sur les dômes. La nouvelle boîte Dome (clic droit sur le dôme > Dome, dans la barre de gauche) règle tout au même endroit : preset, ouverture, résolution de 1024 à 8192, azimut, tilt et roll, décalage, échelle, aspect, miroir, corner pin, opacité et masque du cercle.",
-        "**Test pattern :** les test patterns de dôme R-A Grid, de 1024 à 8192, appliqués au dôme dès que vous en choisissez un (Off garde votre propre image).",
-        "**3D Stage :** beaucoup plus fluide (d'environ 23 à 50–60 FPS), Combine et Uncombine (la structure emporte ses projecteurs), la barre du frame reste fixe pendant que le projecteur tourne, les icônes de Layers comme celles de Library et, avec un dôme dans la scène, le sol n'affiche que ses lignes.",
-        "**Corrections :** le blend sur l'écran étendu, Signal qui s'ouvre au premier clic, les boîtes Video et Tools fixes, Shortcuts au premier plan, plus de petites fenêtres qui clignotent, et l'installateur inclut désormais FFmpeg pour les formats vidéo comme HAP, DXV et ProRes."
-      ],
-      "de": [
-        "**Kuppel:** Domemaster-Bilder werden jetzt korrekt auf Kuppeln abgebildet. Die neue Dome-Box (Rechtsklick auf die Kuppel > Dome, in der linken Leiste) stellt alles an einer Stelle ein: Preset, Öffnungswinkel, Auflösung von 1024 bis 8192, Azimut, Tilt und Roll, Versatz, Skalierung, Seitenverhältnis, Spiegelung, Corner Pin, Deckkraft und Kreismaske.",
-        "**Test pattern:** R-A Grid-Testbilder für Kuppeln von 1024 bis 8192, sofort auf die Kuppel angewendet, sobald Sie eines wählen (Off behält Ihr eigenes Bild).",
-        "**3D Stage:** viel flüssiger (von etwa 23 auf 50–60 FPS), Combine und Uncombine (die Traverse nimmt ihre Projektoren mit), die Frame-Leiste bleibt beim Drehen des Projektors fest, Layers-Symbole wie in der Library, und mit einer Kuppel in der Szene zeigt der Boden nur seine Linien.",
-        "**Korrekturen:** das Blending auf dem erweiterten Bildschirm, Signal öffnet sich beim ersten Klick, die Boxen Video und Tools sind fest, Shortcuts im Vordergrund, keine flackernden Fensterchen mehr, und der Installer enthält jetzt FFmpeg für Videoformate wie HAP, DXV und ProRes."
-      ],
-      "it": [
-        "**Cupola:** le immagini Domemaster ora si vedono correttamente sulle cupole. Il nuovo riquadro Dome (clic destro sulla cupola > Dome, nella barra a sinistra) regola tutto in un unico posto: preset, apertura, risoluzione da 1024 a 8192, azimut, tilt e roll, spostamento, scala, proporzioni, specchio, corner pin, opacità e maschera del cerchio.",
-        "**Test pattern:** i test pattern per cupole di R-A Grid, da 1024 a 8192, applicati alla cupola appena ne scegli uno (Off mantiene la tua immagine).",
-        "**3D Stage:** molto più fluido (da circa 23 a 50–60 FPS), Combine e Uncombine (la struttura porta con sé i proiettori), la barra del frame resta ferma mentre il proiettore ruota, icone di Layers come quelle di Library e, con una cupola nella scena, il pavimento mostra solo le sue linee.",
-        "**Correzioni:** il blend sullo schermo esteso, Signal che si apre al primo clic, i riquadri Video e Tools fissi, Shortcuts in primo piano, niente più finestrelle che lampeggiano, e l'installer ora include FFmpeg per formati video come HAP, DXV e ProRes."
-      ],
-      "ja": [
-        "**ドーム:** Domemaster 画像がドームに正しく表示されるようになりました。新しい Dome ボックス(ドームを右クリック > Dome、左のバー)で、プリセット、画角、1024〜8192 の解像度、方位角、Tilt と Roll、オフセット、スケール、アスペクト、反転、コーナーピン、不透明度、円マスクをまとめて調整できます。",
-        "**Test pattern:** R-A Grid のドーム用テストパターン(1024〜8192)を選ぶとすぐにドームに適用されます(Off で自分の画像のまま)。",
-        "**3D Stage:** 大幅になめらかに(約 23 から 50〜60 FPS へ)。Combine と Uncombine(トラスがプロジェクターごと動く)、プロジェクターを回してもフレームのバーは固定、Layers のアイコンを Library と同じに、ドームのあるシーンでは床を線だけで表示。",
-        "**修正:** 拡張画面のブレンド、Signal が最初のクリックで開く、Video と Tools のボックスを固定、Shortcuts を最前面に、点滅する小さなウィンドウを解消。インストーラーに FFmpeg を同梱し、HAP、DXV、ProRes などの動画形式に対応。"
-      ],
-      "zh-Hans": [
-        "**穹顶:** Domemaster 图像现在可以正确映射到穹顶上。新的 Dome 面板(在穹顶上右键 > Dome,位于左侧栏)集中调整所有参数:预设、视场角、1024 至 8192 的分辨率、方位角、Tilt 和 Roll、偏移、缩放、宽高比、翻转、四角定位、不透明度和圆形遮罩。",
-        "**Test pattern:** R-A Grid 穹顶测试图(1024 至 8192),选中即应用到穹顶(Off 保留您自己的图像)。",
-        "**3D Stage:** 更加流畅(从约 23 提升到 50–60 FPS),Combine 和 Uncombine(桁架带着投影机一起移动),投影机旋转时帧栏保持固定,Layers 图标与 Library 一致,场景中有穹顶时地面只显示网格线。",
-        "**修复:** 扩展屏幕上的融合、Signal 首次点击即可打开、Video 和 Tools 面板固定、Shortcuts 置顶、不再有闪烁的小窗口,安装程序现已包含 FFmpeg,支持 HAP、DXV 和 ProRes 等视频格式。"
-      ],
-      "ru": [
-        "**Купол:** изображения Domemaster теперь правильно ложатся на купол. Новая панель Dome (правый клик по куполу > Dome, в левой панели) настраивает всё в одном месте: пресет, угол обзора, разрешение от 1024 до 8192, азимут, Tilt и Roll, смещение, масштаб, соотношение сторон, отражение, corner pin, непрозрачность и круговую маску.",
-        "**Test pattern:** тестовые изображения R-A Grid для купола от 1024 до 8192 применяются к куполу сразу после выбора (Off оставляет ваше собственное изображение).",
-        "**3D Stage:** гораздо плавнее (примерно с 23 до 50–60 FPS), Combine и Uncombine (ферма переносит свои проекторы), панель кадра остаётся на месте при повороте проектора, значки Layers как в Library, а при куполе в сцене пол показывает только линии.",
-        "**Исправления:** бленд на расширенном экране, Signal открывается с первого клика, панели Video и Tools закреплены, Shortcuts поверх окон, больше нет мигающих окошек, а установщик теперь включает FFmpeg для видеоформатов HAP, DXV и ProRes."
       ]
     }
   }
