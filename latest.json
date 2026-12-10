@@ -1,9 +1,65 @@
 {
-  "version": "4.2.7",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.7/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.2.7/RAGrid-Mac.dmg",
+  "version": "4.3.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.3.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.3.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.3.0": {
+      "en": [
+        "**MP4 up to 8192 pixels:** in the Grid tab and in Export > Animation, a video larger than 4096 pixels is now recorded at full size in H.265 (HEVC) by the graphics card, up to 8192 pixels per side (before, it was reduced to 4096). If the card cannot record that size, the video is saved in H.264 with a notice.",
+        "**The video box shows the codec:** in the Grid File format, the video box lights up H.264 4096 or H.265 8192 by itself, following the Grid resolution and the FPS (nothing to choose). On screens with scaling, such as 125%, the File format buttons are no longer cut.",
+        "**Faster extended screen:** when the Extended screen shows the same 3D Stage view, the scene is drawn only once on the graphics card for both screens, so the 3D Stage runs much smoother with the Extended screen on.",
+        "**Fix:** the program no longer crashes when it closes."
+      ],
+      "pt": [
+        "**MP4 até 8192 pixels:** na aba Grid e no Export > Animation, um vídeo maior que 4096 pixels agora é gravado no tamanho cheio em H.265 (HEVC) pela placa de vídeo, até 8192 pixels de lado (antes era reduzido para 4096). Se a placa não conseguir gravar esse tamanho, o vídeo sai em H.264, com um aviso.",
+        "**A caixa do vídeo mostra o codec:** no File format do Grid, a caixa do vídeo acende sozinha o H.264 4096 ou o H.265 8192, conforme a resolução do Grid e o FPS (não há nada para escolher). Em telas com escala, como 125%, os botões do File format não ficam mais cortados.",
+        "**Tela estendida mais rápida:** quando a Extended screen mostra a mesma vista do 3D Stage, a cena é desenhada uma vez só na placa de vídeo para as duas telas, e o 3D Stage fica bem mais fluido com a Extended screen ligada.",
+        "**Correção:** o programa não dá mais erro ao fechar."
+      ],
+      "es": [
+        "**MP4 de hasta 8192 píxeles:** en la pestaña Grid y en Export > Animation, un video de más de 4096 píxeles ahora se graba a tamaño completo en H.265 (HEVC) con la tarjeta gráfica, hasta 8192 píxeles por lado (antes se reducía a 4096). Si la tarjeta no puede grabar ese tamaño, el video se guarda en H.264 con un aviso.",
+        "**La caja de video muestra el códec:** en el File format del Grid, la caja de video ilumina sola H.264 4096 o H.265 8192, según la resolución del Grid y los FPS (no hay nada que elegir). En pantallas con escala, como 125%, los botones del File format ya no se cortan.",
+        "**Pantalla extendida más rápida:** cuando la Extended screen muestra la misma vista del 3D Stage, la escena se dibuja una sola vez en la tarjeta gráfica para las dos pantallas, y el 3D Stage va mucho más fluido con la Extended screen activada.",
+        "**Corrección:** el programa ya no da error al cerrarse."
+      ],
+      "fr": [
+        "**MP4 jusqu'à 8192 pixels :** dans l'onglet Grid et dans Export > Animation, une vidéo de plus de 4096 pixels est maintenant enregistrée en taille réelle en H.265 (HEVC) par la carte graphique, jusqu'à 8192 pixels de côté (avant, elle était réduite à 4096). Si la carte ne peut pas enregistrer cette taille, la vidéo est enregistrée en H.264, avec un avertissement.",
+        "**La case vidéo indique le codec :** dans le File format du Grid, la case vidéo allume d'elle-même H.264 4096 ou H.265 8192, selon la résolution du Grid et les FPS (rien à choisir). Sur les écrans avec mise à l'échelle, comme 125 %, les boutons du File format ne sont plus coupés.",
+        "**Écran étendu plus rapide :** quand l'Extended screen montre la même vue du 3D Stage, la scène n'est dessinée qu'une fois sur la carte graphique pour les deux écrans, et le 3D Stage est bien plus fluide avec l'Extended screen activé.",
+        "**Correction :** le programme ne plante plus à la fermeture."
+      ],
+      "de": [
+        "**MP4 bis 8192 Pixel:** Im Tab Grid und unter Export > Animation wird ein Video über 4096 Pixel jetzt in voller Größe in H.265 (HEVC) von der Grafikkarte aufgenommen, bis 8192 Pixel pro Seite (vorher wurde es auf 4096 verkleinert). Kann die Karte diese Größe nicht aufnehmen, wird das Video mit einem Hinweis in H.264 gespeichert.",
+        "**Das Videofeld zeigt den Codec:** Im File format des Grid leuchtet im Videofeld von selbst H.264 4096 oder H.265 8192 auf, je nach Grid-Auflösung und FPS (nichts auszuwählen). Auf skalierten Bildschirmen, etwa 125 %, werden die Schaltflächen des File format nicht mehr abgeschnitten.",
+        "**Schnellerer erweiterter Bildschirm:** Zeigt der Extended screen dieselbe Ansicht der 3D Stage, wird die Szene nur einmal auf der Grafikkarte für beide Bildschirme gezeichnet, und die 3D Stage läuft mit eingeschaltetem Extended screen deutlich flüssiger.",
+        "**Korrektur:** Das Programm stürzt beim Schließen nicht mehr ab."
+      ],
+      "it": [
+        "**MP4 fino a 8192 pixel:** nella scheda Grid e in Export > Animation, un video più grande di 4096 pixel ora viene registrato a grandezza piena in H.265 (HEVC) dalla scheda video, fino a 8192 pixel per lato (prima veniva ridotto a 4096). Se la scheda non riesce a registrare quella dimensione, il video viene salvato in H.264 con un avviso.",
+        "**Il riquadro video mostra il codec:** nel File format del Grid, il riquadro video accende da solo H.264 4096 o H.265 8192, secondo la risoluzione del Grid e gli FPS (niente da scegliere). Sugli schermi con ridimensionamento, come 125%, i pulsanti del File format non vengono più tagliati.",
+        "**Schermo esteso più veloce:** quando l'Extended screen mostra la stessa vista del 3D Stage, la scena viene disegnata una sola volta sulla scheda video per entrambi gli schermi, e il 3D Stage è molto più fluido con l'Extended screen attivo.",
+        "**Correzione:** il programma non si blocca più alla chiusura."
+      ],
+      "ja": [
+        "**最大 8192 ピクセルの MP4:** Grid タブと Export > Animation で、4096 ピクセルを超えるビデオがビデオカードにより H.265 (HEVC) でフルサイズのまま記録されるようになりました(1 辺最大 8192 ピクセル。以前は 4096 に縮小されていました)。カードがそのサイズを記録できない場合は、お知らせとともに H.264 で保存されます。",
+        "**ビデオ欄にコーデックを表示:** Grid の File format で、ビデオ欄が Grid の解像度と FPS に応じて H.264 4096 または H.265 8192 を自動で点灯します(選ぶ必要はありません)。125% などの拡大表示の画面でも、File format のボタンが切れなくなりました。",
+        "**拡張画面がより高速に:** Extended screen が 3D Stage と同じビューを表示するとき、シーンはビデオカードで両方の画面のために 1 回だけ描画されるため、Extended screen をオンにしても 3D Stage がずっと滑らかに動きます。",
+        "**修正:** 終了時にプログラムが落ちなくなりました。"
+      ],
+      "zh-Hans": [
+        "**最高 8192 像素的 MP4:** 在 Grid 选项卡和 Export > Animation 中,超过 4096 像素的视频现在由显卡以 H.265 (HEVC) 按完整尺寸录制,每边最高 8192 像素(以前会缩小到 4096)。如果显卡无法录制该尺寸,视频会以 H.264 保存,并给出提示。",
+        "**视频框显示编码:** 在 Grid 的 File format 中,视频框会根据 Grid 分辨率和 FPS 自动点亮 H.264 4096 或 H.265 8192(无需选择)。在缩放的屏幕上(例如 125%),File format 的按钮不再被截断。",
+        "**扩展屏幕更快:** 当 Extended screen 显示与 3D Stage 相同的视图时,场景只在显卡上为两个屏幕绘制一次,开启 Extended screen 时 3D Stage 运行得更加流畅。",
+        "**修复:** 程序关闭时不再崩溃。"
+      ],
+      "ru": [
+        "**MP4 до 8192 пикселей:** на вкладке Grid и в Export > Animation видео больше 4096 пикселей теперь записывается видеокартой в полном размере в H.265 (HEVC), до 8192 пикселей по стороне (раньше оно уменьшалось до 4096). Если видеокарта не может записать такой размер, видео сохраняется в H.264 с уведомлением.",
+        "**Поле видео показывает кодек:** в File format вкладки Grid поле видео само подсвечивает H.264 4096 или H.265 8192 в зависимости от разрешения Grid и FPS (выбирать ничего не нужно). На экранах с масштабированием, например 125%, кнопки File format больше не обрезаются.",
+        "**Расширенный экран быстрее:** когда Extended screen показывает тот же вид 3D Stage, сцена рисуется на видеокарте только один раз для обоих экранов, и с включённым Extended screen 3D Stage работает намного плавнее.",
+        "**Исправление:** программа больше не падает при закрытии."
+      ]
+    },
     "4.2.7": {
       "en": [
         "**Fisheye camera inside the dome:** inside a full dome, the 3D Stage now sees like a person standing there. Looking ahead, to the sides or down, the floor stays straight and flat; looking up, the view opens smoothly to 180 degrees and shows the whole dome, all on the graphics card.",
@@ -114,62 +170,6 @@
         "**Встроенное видео для купола:** Milky Way (loop) под Test pattern воспроизводит fulldome-видео Млечного Пути (ESO, CC BY 4.0) с эмбиент-музыкой, подогнанное под любой размер купола и зацикленное без скачка.",
         "**Намного быстрее на Mac:** 3D Stage теперь работает на видеокарте и в macOS (раньше рисовал процессор), а в Windows тестовое изображение и сцена купола стали быстрее до 60%.",
         "**3D Stage:** стойки для проекторов и световая башня в Projection Library, стойки при добавлении проектора в Full dome, виды купола в порядке Diagonal, Inside, Above, Below, и R-A Grid при первом запуске открывается развёрнутым."
-      ]
-    },
-    "4.2.0": {
-      "en": [
-        "**Dome projection:** images and videos on a dome are now carried by the projectors inside it: each one gets its own piece of the domemaster with the blend, computed on the graphics card. Videos on the dome play in every format, with no more green image, and images go up to 8K.",
-        "**Fit box for the dome:** Fit, Fill, Stretch, Auto (the image inside the area the projectors cover, finding the fisheye circle), scale and Play/Pause when you add an image or video; right-click Fit, Fill and Stretch also work on the dome.",
-        "**Dome scenes:** the Full dome demo with 5 projectors at the edge (they and their trusses move with the dome), Add projector around the edge, a translucent dome (See-through, opacity in 10% steps), four views (Below, Above, Diagonal, Inside) and a human-eye lens inside the dome. New Classic building with wings.",
-        "**3D Stage:** Grid and Beams switches to show only the projection, the test pattern matching at the seams of curved screens and on the extended screen, and new Layers icons for the dome, the square room, the laser level and the laser meter."
-      ],
-      "pt": [
-        "**Projeção no domo:** imagens e vídeos no domo agora vão pelos projetores de dentro dele: cada um recebe o seu pedaço do domemaster com o blend, calculado na placa de vídeo. Os vídeos no domo tocam em todos os formatos, sem a imagem verde, e as imagens vão até 8K.",
-        "**Caixa de encaixe do domo:** Fit, Fill, Stretch, Auto (a imagem dentro da área que os projetores cobrem, achando o círculo do fisheye), escala e Play/Pause ao inserir uma imagem ou vídeo; o Fit, Fill e Stretch do botão direito também valem no domo.",
-        "**Cenas de domo:** o demo do Full dome com 5 projetores na borda (eles e as treliças andam com o domo), o Add projector pela borda, o domo translúcido (See-through, opacidade de 10 em 10%), quatro vistas (Below, Above, Diagonal, Inside) e a lente do olho humano dentro do domo. Novo prédio clássico com as alas.",
-        "**3D Stage:** os interruptores Grid e Beams para ver só a projeção, o test pattern casando nas emendas das telas curvas e na tela estendida, e novos ícones no Layers para o domo, a sala quadrada, o laser level e o laser meter."
-      ],
-      "es": [
-        "**Proyección en el domo:** las imágenes y los videos en un domo ahora los llevan los proyectores de dentro: cada uno recibe su parte del domemaster con el blend, calculada en la tarjeta gráfica. Los videos en el domo se reproducen en todos los formatos, sin la imagen verde, y las imágenes llegan a 8K.",
-        "**Caja de ajuste del domo:** Fit, Fill, Stretch, Auto (la imagen dentro del área que cubren los proyectores, encontrando el círculo fisheye), escala y Play/Pause al insertar una imagen o un video; Fit, Fill y Stretch del clic derecho también funcionan en el domo.",
-        "**Escenas de domo:** la demo del Full dome con 5 proyectores en el borde (ellos y sus estructuras se mueven con el domo), Add projector por el borde, el domo translúcido (See-through, opacidad de 10 en 10%), cuatro vistas (Below, Above, Diagonal, Inside) y la lente del ojo humano dentro del domo. Nuevo edificio clásico con alas.",
-        "**3D Stage:** los interruptores Grid y Beams para ver solo la proyección, el test pattern que coincide en las uniones de las pantallas curvas y en la pantalla extendida, y nuevos iconos en Layers para el domo, la sala cuadrada, el laser level y el laser meter."
-      ],
-      "fr": [
-        "**Projection sur le dôme :** les images et vidéos sur un dôme sont désormais portées par les projecteurs placés à l'intérieur : chacun reçoit sa partie du domemaster avec le blend, calculée par la carte graphique. Les vidéos sur le dôme se lisent dans tous les formats, sans image verte, et les images vont jusqu'à 8K.",
-        "**Boîte d'ajustement du dôme :** Fit, Fill, Stretch, Auto (l'image dans la zone couverte par les projecteurs, en trouvant le cercle fisheye), échelle et Play/Pause à l'ajout d'une image ou d'une vidéo ; Fit, Fill et Stretch du clic droit fonctionnent aussi sur le dôme.",
-        "**Scènes de dôme :** la démo Full dome avec 5 projecteurs sur le bord (eux et leurs structures suivent le dôme), Add projector sur le bord, le dôme translucide (See-through, opacité par pas de 10 %), quatre vues (Below, Above, Diagonal, Inside) et l'objectif de l'œil humain à l'intérieur du dôme. Nouveau bâtiment classique avec ailes.",
-        "**3D Stage :** les interrupteurs Grid et Beams pour ne voir que la projection, le test pattern qui se raccorde aux jointures des écrans courbes et sur l'écran étendu, et de nouvelles icônes Layers pour le dôme, la salle carrée, le laser level et le laser meter."
-      ],
-      "de": [
-        "**Kuppelprojektion:** Bilder und Videos auf einer Kuppel werden jetzt von den Projektoren im Inneren getragen: Jeder erhält seinen Teil des Domemasters mit Blending, berechnet auf der Grafikkarte. Videos auf der Kuppel laufen in allen Formaten ohne grünes Bild, und Bilder gehen bis 8K.",
-        "**Einpassbox der Kuppel:** Fit, Fill, Stretch, Auto (das Bild innerhalb der von den Projektoren abgedeckten Fläche, mit Erkennung des Fisheye-Kreises), Skalierung und Play/Pause beim Einfügen eines Bildes oder Videos; Fit, Fill und Stretch per Rechtsklick wirken auch auf der Kuppel.",
-        "**Kuppelszenen:** die Full-dome-Demo mit 5 Projektoren am Rand (sie und ihre Traversen bewegen sich mit der Kuppel), Add projector am Rand, eine durchscheinende Kuppel (See-through, Deckkraft in 10-%-Schritten), vier Ansichten (Below, Above, Diagonal, Inside) und ein Objektiv wie das menschliche Auge in der Kuppel. Neues klassisches Gebäude mit Flügeln.",
-        "**3D Stage:** die Schalter Grid und Beams, um nur die Projektion zu sehen, das Testbild passend an den Nahtstellen gekrümmter Leinwände und auf dem erweiterten Bildschirm, und neue Layers-Symbole für Kuppel, quadratischen Raum, Laser level und Laser meter."
-      ],
-      "it": [
-        "**Proiezione sulla cupola:** immagini e video su una cupola ora sono portati dai proiettori al suo interno: ognuno riceve la sua parte del domemaster con il blend, calcolata dalla scheda grafica. I video sulla cupola si riproducono in tutti i formati, senza l'immagine verde, e le immagini arrivano a 8K.",
-        "**Riquadro di adattamento della cupola:** Fit, Fill, Stretch, Auto (l'immagine dentro l'area coperta dai proiettori, trovando il cerchio fisheye), scala e Play/Pause quando inserisci un'immagine o un video; Fit, Fill e Stretch del clic destro funzionano anche sulla cupola.",
-        "**Scene a cupola:** la demo Full dome con 5 proiettori sul bordo (loro e le strutture si muovono con la cupola), Add projector lungo il bordo, la cupola traslucida (See-through, opacità a passi del 10%), quattro viste (Below, Above, Diagonal, Inside) e l'obiettivo dell'occhio umano dentro la cupola. Nuovo edificio classico con le ali.",
-        "**3D Stage:** gli interruttori Grid e Beams per vedere solo la proiezione, il test pattern che combacia nelle giunzioni degli schermi curvi e sullo schermo esteso, e nuove icone di Layers per la cupola, la sala quadrata, il laser level e il laser meter."
-      ],
-      "ja": [
-        "**ドーム投影:** ドーム上の画像と動画は、内側のプロジェクターが投影するようになりました。各プロジェクターがブレンド付きでドームマスターの担当部分を受け取り、グラフィックカードで計算します。ドーム上の動画はすべての形式で再生され、緑色の画像は出なくなり、画像は 8K まで対応します。",
-        "**ドームのフィットボックス:** 画像や動画を挿入すると、Fit、Fill、Stretch、Auto(プロジェクターが照らす範囲に画像を収め、魚眼の円を自動検出)、スケール、Play/Pause が使えます。右クリックの Fit、Fill、Stretch もドームで有効です。",
-        "**ドームシーン:** 縁に 5 台のプロジェクターを置いた Full dome デモ(プロジェクターとトラスはドームと一緒に動く)、縁への Add projector、半透明ドーム(See-through、不透明度は 10% 刻み)、4 つのビュー(Below、Above、Diagonal、Inside)、ドーム内での人の目のレンズ。翼のある新しいクラシック建築。",
-        "**3D Stage:** 投影だけを見るための Grid と Beams のスイッチ、曲面スクリーンの継ぎ目と拡張画面で合うテストパターン、ドーム・正方形の部屋・Laser level・Laser meter の新しい Layers アイコン。"
-      ],
-      "zh-Hans": [
-        "**穹顶投影:** 穹顶上的图像和视频现在由穹顶内的投影机投射:每台投影机获得带融合的 domemaster 对应部分,由显卡计算。穹顶上的视频支持所有格式播放,不再出现绿色画面,图像最高支持 8K。",
-        "**穹顶适配框:** 插入图像或视频时提供 Fit、Fill、Stretch、Auto(将图像放入投影机覆盖的区域,并自动识别鱼眼圆)、缩放和 Play/Pause;右键的 Fit、Fill 和 Stretch 也适用于穹顶。",
-        "**穹顶场景:** 边缘有 5 台投影机的 Full dome 演示(投影机和桁架随穹顶一起移动)、沿边缘 Add projector、半透明穹顶(See-through,不透明度以 10% 递进)、四个视图(Below、Above、Diagonal、Inside)以及穹顶内的人眼镜头。新增带两翼的古典建筑。",
-        "**3D Stage:** 只看投影的 Grid 和 Beams 开关,曲面屏接缝处和扩展屏上对齐的测试图,以及穹顶、方形房间、Laser level 和 Laser meter 的新 Layers 图标。"
-      ],
-      "ru": [
-        "**Проекция на купол:** изображения и видео на куполе теперь передают проекторы внутри него: каждый получает свою часть domemaster с блендом, рассчитанную на видеокарте. Видео на куполе воспроизводится во всех форматах без зелёного изображения, а изображения — до 8K.",
-        "**Окно подгонки для купола:** Fit, Fill, Stretch, Auto (изображение в зоне, которую покрывают проекторы, с поиском круга fisheye), масштаб и Play/Pause при добавлении изображения или видео; Fit, Fill и Stretch из правого клика тоже работают на куполе.",
-        "**Сцены с куполом:** демо Full dome с 5 проекторами по краю (они и их фермы двигаются вместе с куполом), Add projector по краю, полупрозрачный купол (See-through, непрозрачность шагами по 10%), четыре вида (Below, Above, Diagonal, Inside) и объектив человеческого глаза внутри купола. Новое классическое здание с крыльями.",
-        "**3D Stage:** переключатели Grid и Beams, чтобы видеть только проекцию, тестовое изображение, совпадающее на стыках изогнутых экранов и на расширенном экране, и новые значки Layers для купола, квадратного зала, Laser level и Laser meter."
       ]
     }
   }
