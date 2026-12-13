@@ -1,9 +1,83 @@
 {
-  "version": "4.3.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.3.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.3.0/RAGrid-Mac.dmg",
+  "version": "4.5.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.5.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.5.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.5.0": {
+      "en": [
+        "**Projector database:** 60 projectors from 12 brands, each with its data sheet in the Screen tab; the Lumens of the Screen now come from the chosen projector.",
+        "**Screen tab:** a floating calculator; a new screen starts at 10 x 3.472 m with 20% overlap (two 1920 x 1200 projectors), the width and height go to the millimetre, and the projector view is drawn by the 3D Stage engine.",
+        "**3D Stage demo projects:** in + Screen, ready scenes with the projectors placed, aimed and blended: three for the Flat screen, the Half dome, the Box 3 faces and the Square room (20 x 20 x 6.944 m, eight projectors, free-span truss). The Add screen window opens in the middle of the view with a fixed size, works with the arrow keys and Enter, and remembers the last type.",
+        "**3D Stage Result:** the Result stays fixed under Scene, and a click on a projector, a screen or a truss shows its own report, with a button to copy it.",
+        "**Pixel Mapping:** hold Ctrl while dragging to draw diagonals; the drawing follows the mouse and nothing already drawn is erased.",
+        "**Extended screen and languages:** the Extended screen can show the Screen 3D view; texts that do not fit their place are shortened in every language."
+      ],
+      "pt": [
+        "**Banco de projetores:** 60 projetores de 12 marcas, cada um com a sua ficha na aba Screen; o Lumens do Screen agora vem do projetor escolhido.",
+        "**Aba Screen:** uma calculadora flutuante; a tela nova começa em 10 x 3,472 m com 20% de sobreposição (dois projetores de 1920 x 1200), a largura e a altura vão até o milímetro, e a vista do projetor é desenhada pelo motor do 3D Stage.",
+        "**Demos no 3D Stage:** no + Screen, cenas prontas com os projetores posicionados, mirados e com blend: três para a Flat screen, o Half dome, a Box 3 faces e o Square room (20 x 20 x 6,944 m, oito projetores, treliça em vão livre). A janela do Add screen abre no meio da vista com tamanho fixo, funciona com as setas e o Enter e lembra o último tipo.",
+        "**Result do 3D Stage:** o Result fica fixo embaixo do Scene, e um clique num projetor, numa tela ou numa treliça mostra o relatório dele, com um botão para copiar.",
+        "**Pixel Mapping:** segure o Ctrl ao arrastar para desenhar na diagonal; o desenho segue o mouse e nada do que já foi feito é apagado.",
+        "**Tela estendida e idiomas:** a Extended screen pode mostrar a vista Screen 3D; os textos que não cabem no lugar ficam abreviados em todos os idiomas."
+      ],
+      "es": [
+        "**Base de proyectores:** 60 proyectores de 12 marcas, cada uno con su ficha en la pestaña Screen; los Lumens del Screen ahora vienen del proyector elegido.",
+        "**Pestaña Screen:** una calculadora flotante; la pantalla nueva empieza en 10 x 3,472 m con 20% de superposición (dos proyectores de 1920 x 1200), el ancho y el alto llegan al milímetro, y la vista del proyector se dibuja con el motor del 3D Stage.",
+        "**Demos en el 3D Stage:** en + Screen, escenas listas con los proyectores colocados, apuntados y con blend: tres para la Flat screen, el Half dome, la Box 3 faces y el Square room (20 x 20 x 6,944 m, ocho proyectores, truss de luz libre). La ventana Add screen se abre en el centro de la vista con tamaño fijo, funciona con las flechas y Enter y recuerda el último tipo.",
+        "**Result del 3D Stage:** el Result queda fijo debajo de Scene, y un clic en un proyector, una pantalla o un truss muestra su propio informe, con un botón para copiarlo.",
+        "**Pixel Mapping:** mantenga Ctrl al arrastrar para dibujar en diagonal; el dibujo sigue al ratón y no se borra nada de lo ya dibujado.",
+        "**Pantalla extendida e idiomas:** la Extended screen puede mostrar la vista Screen 3D; los textos que no caben en su lugar se abrevian en todos los idiomas."
+      ],
+      "fr": [
+        "**Base de projecteurs :** 60 projecteurs de 12 marques, chacun avec sa fiche dans l'onglet Screen ; les Lumens du Screen viennent maintenant du projecteur choisi.",
+        "**Onglet Screen :** une calculatrice flottante ; un nouvel écran commence à 10 x 3,472 m avec 20 % de recouvrement (deux projecteurs 1920 x 1200), la largeur et la hauteur vont au millimètre, et la vue du projecteur est dessinée par le moteur du 3D Stage.",
+        "**Démos du 3D Stage :** dans + Screen, des scènes prêtes avec les projecteurs placés, orientés et en blend : trois pour le Flat screen, le Half dome, la Box 3 faces et le Square room (20 x 20 x 6,944 m, huit projecteurs, truss en portée libre). La fenêtre Add screen s'ouvre au centre de la vue avec une taille fixe, fonctionne avec les flèches et Entrée et retient le dernier type.",
+        "**Result du 3D Stage :** le Result reste fixe sous Scene, et un clic sur un projecteur, un écran ou un truss affiche son propre rapport, avec un bouton pour le copier.",
+        "**Pixel Mapping :** maintenez Ctrl en glissant pour dessiner en diagonale ; le dessin suit la souris et rien de ce qui est déjà dessiné n'est effacé.",
+        "**Écran étendu et langues :** l'Extended screen peut afficher la vue Screen 3D ; les textes qui ne tiennent pas à leur place sont abrégés dans toutes les langues."
+      ],
+      "de": [
+        "**Projektordatenbank:** 60 Projektoren von 12 Marken, jeder mit seinem Datenblatt im Tab Screen; die Lumens im Screen kommen jetzt vom gewählten Projektor.",
+        "**Tab Screen:** ein schwebender Rechner; eine neue Leinwand beginnt mit 10 x 3,472 m und 20 % Überlappung (zwei Projektoren mit 1920 x 1200), Breite und Höhe gehen auf den Millimeter, und die Projektoransicht wird von der Engine des 3D Stage gezeichnet.",
+        "**Demos im 3D Stage:** unter + Screen fertige Szenen mit platzierten, ausgerichteten und überblendeten Projektoren: drei für den Flat screen, der Half dome, die Box 3 faces und der Square room (20 x 20 x 6,944 m, acht Projektoren, freitragende Traverse). Das Fenster Add screen öffnet sich in der Mitte der Ansicht mit fester Größe, funktioniert mit den Pfeiltasten und Enter und merkt sich den letzten Typ.",
+        "**Result im 3D Stage:** das Result bleibt fest unter Scene, und ein Klick auf einen Projektor, eine Leinwand oder eine Traverse zeigt deren eigenen Bericht, mit einer Schaltfläche zum Kopieren.",
+        "**Pixel Mapping:** beim Ziehen Strg halten, um diagonal zu zeichnen; die Zeichnung folgt der Maus, und nichts bereits Gezeichnetes wird gelöscht.",
+        "**Erweiterter Bildschirm und Sprachen:** der Extended screen kann die Ansicht Screen 3D zeigen; Texte, die nicht an ihren Platz passen, werden in allen Sprachen abgekürzt."
+      ],
+      "it": [
+        "**Database dei proiettori:** 60 proiettori di 12 marche, ognuno con la sua scheda nella scheda Screen; i Lumens dello Screen ora vengono dal proiettore scelto.",
+        "**Scheda Screen:** una calcolatrice mobile; un nuovo schermo parte da 10 x 3,472 m con il 20% di sovrapposizione (due proiettori 1920 x 1200), larghezza e altezza arrivano al millimetro, e la vista del proiettore è disegnata dal motore del 3D Stage.",
+        "**Demo nel 3D Stage:** in + Screen, scene pronte con i proiettori posizionati, puntati e con blend: tre per il Flat screen, l'Half dome, la Box 3 faces e lo Square room (20 x 20 x 6,944 m, otto proiettori, truss a luce libera). La finestra Add screen si apre al centro della vista con dimensione fissa, funziona con le frecce e Invio e ricorda l'ultimo tipo.",
+        "**Result del 3D Stage:** il Result resta fisso sotto Scene, e un clic su un proiettore, uno schermo o un truss mostra il suo report, con un pulsante per copiarlo.",
+        "**Pixel Mapping:** tieni premuto Ctrl mentre trascini per disegnare in diagonale; il disegno segue il mouse e niente di quanto già disegnato viene cancellato.",
+        "**Schermo esteso e lingue:** l'Extended screen può mostrare la vista Screen 3D; i testi che non entrano nel loro spazio vengono abbreviati in tutte le lingue."
+      ],
+      "ja": [
+        "**プロジェクターデータベース:** 12 ブランドのプロジェクター 60 機種。それぞれの仕様シートを Screen タブで確認できます。Screen の Lumens は選んだプロジェクターの値になりました。",
+        "**Screen タブ:** フローティング電卓を追加。新しいスクリーンは 10 x 3.472 m、オーバーラップ 20%(1920 x 1200 のプロジェクター 2 台)から始まり、幅と高さはミリ単位で入力でき、プロジェクターのビューは 3D Stage のエンジンで描画されます。",
+        "**3D Stage のデモ:** + Screen に、プロジェクターの配置・向き・ブレンドが済んだシーンを用意しました。Flat screen 用の 3 つ、Half dome、Box 3 faces、Square room(20 x 20 x 6.944 m、プロジェクター 8 台、支柱なしのトラス)。Add screen ウィンドウはビューの中央に固定サイズで開き、矢印キーと Enter で操作でき、最後に使ったタイプを覚えています。",
+        "**3D Stage の Result:** Result は Scene の下に固定され、プロジェクター、スクリーン、トラスをクリックするとそれぞれのレポートが表示され、コピーボタンも付きました。",
+        "**Pixel Mapping:** Ctrl を押しながらドラッグすると斜めに描けます。描画はマウスに追従し、描いたものは消えません。",
+        "**拡張画面と言語:** Extended screen で Screen 3D ビューを表示できます。収まらないテキストはすべての言語で短縮表示されます。"
+      ],
+      "zh-Hans": [
+        "**投影机数据库:** 12 个品牌的 60 款投影机,每款都可在 Screen 选项卡中查看参数表;Screen 的 Lumens 现在取自所选投影机。",
+        "**Screen 选项卡:** 新增浮动计算器;新屏幕默认 10 x 3.472 米、20% 重叠(两台 1920 x 1200 投影机),宽度和高度可精确到毫米,投影机视图由 3D Stage 引擎绘制。",
+        "**3D Stage 演示项目:** 在 + Screen 中提供现成场景,投影机已摆放、对准并完成融合:Flat screen 的三个场景、Half dome、Box 3 faces 和 Square room(20 x 20 x 6.944 米,八台投影机,无中柱的跨度桁架)。Add screen 窗口以固定大小在视图中央打开,支持方向键和 Enter,并记住上次的类型。",
+        "**3D Stage 的 Result:** Result 固定在 Scene 下方,点击投影机、屏幕或桁架会显示各自的报告,并带有复制按钮。",
+        "**Pixel Mapping:** 拖动时按住 Ctrl 可沿对角线绘制;绘制会跟随鼠标,已绘制的内容不会被擦除。",
+        "**扩展屏幕与语言:** Extended screen 可以显示 Screen 3D 视图;放不下的文字在所有语言中都会缩写。"
+      ],
+      "ru": [
+        "**База проекторов:** 60 проекторов 12 брендов, у каждого — своя карточка во вкладке Screen; Lumens в Screen теперь берутся из выбранного проектора.",
+        "**Вкладка Screen:** плавающий калькулятор; новый экран начинается с 10 x 3,472 м и перекрытием 20% (два проектора 1920 x 1200), ширина и высота задаются с точностью до миллиметра, а вид проектора рисуется движком 3D Stage.",
+        "**Демо в 3D Stage:** в + Screen — готовые сцены с расставленными, наведёнными и сведёнными проекторами: три для Flat screen, Half dome, Box 3 faces и Square room (20 x 20 x 6,944 м, восемь проекторов, ферма без опор внутри). Окно Add screen открывается в центре вида с фиксированным размером, работает со стрелками и Enter и запоминает последний тип.",
+        "**Result в 3D Stage:** Result закреплён под Scene, а щелчок по проектору, экрану или ферме показывает их собственный отчёт с кнопкой копирования.",
+        "**Pixel Mapping:** удерживайте Ctrl при перетаскивании, чтобы рисовать по диагонали; рисунок следует за мышью, и ничего уже нарисованного не стирается.",
+        "**Расширенный экран и языки:** Extended screen может показывать вид Screen 3D; тексты, которые не помещаются, сокращаются на всех языках."
+      ]
+    },
     "4.3.0": {
       "en": [
         "**MP4 up to 8192 pixels:** in the Grid tab and in Export > Animation, a video larger than 4096 pixels is now recorded at full size in H.265 (HEVC) by the graphics card, up to 8192 pixels per side (before, it was reduced to 4096). If the card cannot record that size, the video is saved in H.264 with a notice.",
@@ -114,62 +188,6 @@
         "**Walk:** ходите по 3D Stage как в игре. Кнопка со следами (или V) ставит глаз на высоту человека; W A S D или стрелки — ходьба, перетаскивание — осмотреться, Shift — бег, Esc — выход.",
         "**Купол плавнее:** с тестовым изображением на куполе с множеством проекторов 3D Stage выдаёт до 60 кадров в секунду (на видеокарте обновляется только используемая часть каждого изображения проектора), а FPS, выбранный в Settings, теперь точный: 30 остаётся 30.",
         "**А также:** Grid скрывает только сетку купола (сетка пола остаётся), окно Export с отчётом по куполу больше не обрезает тексты, новая эмбиент-музыка для встроенного видео купола и новые тексты переведены на все языки."
-      ]
-    },
-    "4.2.6": {
-      "en": [
-        "**Complete dome export:** Export > MPCDI (dome) gives the warp and blend of each projector for media servers that read MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), and the PDF now has a full dome technical report with a brightness map in lux, the views, content creation, projectionists, power and media servers.",
-        "**Built-in dome video:** Milky Way (loop) under Test pattern plays a fulldome video of the Milky Way (ESO, CC BY 4.0) with an ambient soundtrack, fitted to any dome size and looping without a jump.",
-        "**Much faster on the Mac:** the 3D Stage now runs on the graphics card on macOS too (it was drawing on the processor), and on Windows the test pattern and the dome scene run up to 60% faster.",
-        "**3D Stage:** projector stands and a light tower in the Projection Library, stands when you add a projector to a full dome, the dome views in the order Diagonal, Inside, Above, Below, and R-A Grid opens maximized the first time."
-      ],
-      "pt": [
-        "**Export completo do domo:** o Export > MPCDI (dome) gera o warp e o blend de cada projetor para os media servers que leem MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), e o PDF agora traz o relatório técnico do domo completo, com o mapa de brilho em lux, as vistas, a criação do conteúdo, os projecionistas, a energia e os media servers.",
-        "**Vídeo do domo embutido:** o Milky Way (loop), embaixo do Test pattern, toca um vídeo fulldome da Via Láctea (ESO, CC BY 4.0) com trilha ambiente, encaixado em qualquer tamanho de domo e em loop sem pulo.",
-        "**Muito mais rápido no Mac:** o 3D Stage agora roda na placa de vídeo também no macOS (antes desenhava pelo processador), e no Windows o test pattern e a cena do domo ficaram até 60% mais rápidos.",
-        "**3D Stage:** suportes de projetor e uma torre de luz no Projection Library, suportes ao adicionar projetor no Full dome, as vistas do domo na ordem Diagonal, Inside, Above, Below, e o R-A Grid abre maximizado na primeira vez."
-      ],
-      "es": [
-        "**Exportación completa del domo:** Export > MPCDI (dome) genera el warp y el blend de cada proyector para los media servers que leen MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), y el PDF ahora trae el informe técnico completo del domo, con el mapa de brillo en lux, las vistas, la creación del contenido, los proyeccionistas, la energía y los media servers.",
-        "**Video de domo incorporado:** Milky Way (loop), debajo de Test pattern, reproduce un video fulldome de la Vía Láctea (ESO, CC BY 4.0) con música ambiental, ajustado a cualquier tamaño de domo y en bucle sin saltos.",
-        "**Mucho más rápido en Mac:** el 3D Stage ahora funciona con la tarjeta gráfica también en macOS (antes dibujaba con el procesador), y en Windows el test pattern y la escena del domo son hasta un 60% más rápidos.",
-        "**3D Stage:** soportes de proyector y una torre de luz en Projection Library, soportes al agregar un proyector al Full dome, las vistas del domo en el orden Diagonal, Inside, Above, Below, y R-A Grid se abre maximizado la primera vez."
-      ],
-      "fr": [
-        "**Export complet du dôme :** Export > MPCDI (dome) produit le warp et le blend de chaque projecteur pour les media servers qui lisent le MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), et le PDF contient désormais le rapport technique complet du dôme, avec la carte de luminosité en lux, les vues, la création du contenu, les projectionnistes, l'énergie et les media servers.",
-        "**Vidéo de dôme intégrée :** Milky Way (loop), sous Test pattern, lit une vidéo fulldome de la Voie lactée (ESO, CC BY 4.0) avec une musique d'ambiance, ajustée à toute taille de dôme et en boucle sans saut.",
-        "**Beaucoup plus rapide sur Mac :** le 3D Stage utilise maintenant la carte graphique aussi sous macOS (il dessinait avec le processeur), et sous Windows le test pattern et la scène du dôme sont jusqu'à 60 % plus rapides.",
-        "**3D Stage :** supports de projecteur et une tour d'éclairage dans Projection Library, des supports à l'ajout d'un projecteur dans le Full dome, les vues du dôme dans l'ordre Diagonal, Inside, Above, Below, et R-A Grid s'ouvre en plein écran la première fois."
-      ],
-      "de": [
-        "**Vollständiger Kuppel-Export:** Export > MPCDI (dome) erzeugt Warp und Blend jedes Projektors für Medienserver, die MPCDI lesen (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), und das PDF enthält jetzt den vollständigen technischen Kuppelbericht mit einer Helligkeitskarte in Lux, den Ansichten, der Inhaltserstellung, den Projektionisten, der Leistung und den Medienservern.",
-        "**Integriertes Kuppelvideo:** Milky Way (loop) unter Test pattern spielt ein Fulldome-Video der Milchstraße (ESO, CC BY 4.0) mit Ambient-Musik, passend für jede Kuppelgröße und als Schleife ohne Sprung.",
-        "**Viel schneller auf dem Mac:** Die 3D Stage läuft jetzt auch unter macOS auf der Grafikkarte (vorher zeichnete der Prozessor), und unter Windows sind das Testbild und die Kuppelszene bis zu 60 % schneller.",
-        "**3D Stage:** Projektorständer und ein Lichtturm in der Projection Library, Ständer beim Hinzufügen eines Projektors zum Full dome, die Kuppelansichten in der Reihenfolge Diagonal, Inside, Above, Below, und R-A Grid öffnet beim ersten Start maximiert."
-      ],
-      "it": [
-        "**Esportazione completa della cupola:** Export > MPCDI (dome) genera il warp e il blend di ogni proiettore per i media server che leggono MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), e il PDF ora contiene il rapporto tecnico completo della cupola, con la mappa di luminosità in lux, le viste, la creazione dei contenuti, i proiezionisti, l'energia e i media server.",
-        "**Video della cupola integrato:** Milky Way (loop), sotto Test pattern, riproduce un video fulldome della Via Lattea (ESO, CC BY 4.0) con musica d'ambiente, adattato a qualsiasi dimensione di cupola e in loop senza salti.",
-        "**Molto più veloce su Mac:** il 3D Stage ora usa la scheda grafica anche su macOS (prima disegnava con il processore), e su Windows il test pattern e la scena della cupola sono fino al 60% più veloci.",
-        "**3D Stage:** supporti per proiettori e una torre luci nella Projection Library, supporti quando aggiungi un proiettore al Full dome, le viste della cupola nell'ordine Diagonal, Inside, Above, Below, e R-A Grid si apre ingrandito la prima volta."
-      ],
-      "ja": [
-        "**ドームの完全エクスポート:** Export > MPCDI (dome) で、MPCDI に対応したメディアサーバー(WATCHOUT、Pixera、disguise、TouchDesigner、7thSense)向けに各プロジェクターのワープとブレンドを出力します。PDF には、ルクス単位の明るさマップ、ビュー、コンテンツ制作、プロジェクショニスト、電力、メディアサーバーを含むドームの技術レポートが入ります。",
-        "**ドーム用動画を内蔵:** Test pattern の下の Milky Way (loop) で、天の川のフルドーム動画(ESO、CC BY 4.0)をアンビエント音楽付きで再生します。どのドームサイズにも合わせ、継ぎ目なくループします。",
-        "**Mac で大幅に高速化:** 3D Stage は macOS でもグラフィックカードで動作するようになりました(以前はプロセッサーで描画)。Windows でもテストパターンとドームのシーンが最大 60% 速くなりました。",
-        "**3D Stage:** Projection Library にプロジェクタースタンドとライトタワー、Full dome にプロジェクターを追加するときのスタンド、ドームのビューの順序を Diagonal、Inside、Above、Below に変更、初回起動時は最大化で開きます。"
-      ],
-      "zh-Hans": [
-        "**完整的穹顶导出:** Export > MPCDI (dome) 为支持 MPCDI 的媒体服务器(WATCHOUT、Pixera、disguise、TouchDesigner、7thSense)导出每台投影机的变形和融合;PDF 现在包含完整的穹顶技术报告,含以勒克斯表示的亮度图、视图、内容制作、放映人员、电力和媒体服务器。",
-        "**内置穹顶视频:** Test pattern 下方的 Milky Way (loop) 播放银河的全穹顶视频(ESO,CC BY 4.0),配有环境音乐,适配任何尺寸的穹顶,循环播放无跳帧。",
-        "**Mac 上大幅提速:** 3D Stage 现在在 macOS 上也使用显卡运行(之前用处理器绘制),Windows 上的测试图和穹顶场景也快了最多 60%。",
-        "**3D Stage:** Projection Library 中新增投影机支架和灯光塔,向 Full dome 添加投影机时自带支架,穹顶视图顺序改为 Diagonal、Inside、Above、Below,R-A Grid 首次打开时最大化。"
-      ],
-      "ru": [
-        "**Полный экспорт купола:** Export > MPCDI (dome) создаёт warp и blend каждого проектора для медиасерверов, которые читают MPCDI (WATCHOUT, Pixera, disguise, TouchDesigner, 7thSense), а в PDF теперь есть полный технический отчёт по куполу с картой освещённости в люксах, видами, созданием контента, данными для проекционистов, питанием и медиасерверами.",
-        "**Встроенное видео для купола:** Milky Way (loop) под Test pattern воспроизводит fulldome-видео Млечного Пути (ESO, CC BY 4.0) с эмбиент-музыкой, подогнанное под любой размер купола и зацикленное без скачка.",
-        "**Намного быстрее на Mac:** 3D Stage теперь работает на видеокарте и в macOS (раньше рисовал процессор), а в Windows тестовое изображение и сцена купола стали быстрее до 60%.",
-        "**3D Stage:** стойки для проекторов и световая башня в Projection Library, стойки при добавлении проектора в Full dome, виды купола в порядке Diagonal, Inside, Above, Below, и R-A Grid при первом запуске открывается развёрнутым."
       ]
     }
   }
