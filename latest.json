@@ -1,9 +1,83 @@
 {
-  "version": "4.5.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.5.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.5.0/RAGrid-Mac.dmg",
+  "version": "4.6.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.6.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.6.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.6.0": {
+      "en": [
+        "**Guide tab (new, in Projection):** build the signal chain of an event (resolution, graphics card, processing, cable and codec) and see the bandwidth, the exact timing (CTA-861, CVT-RB and the VIC code), the minimum HDMI and DisplayPort and the right cable for the distance, from HD to 16K and up to 240 Hz.",
+        "**Cables and fiber:** HDMI, DisplayPort, USB-C, DVI (D, I and A), SDI and Cat5 to Cat8 with speeds, lengths and the RJ45 pinout (T568A, T568B, straight and crossover); fiber with LC and SC connectors, SFP and GBIC modules, adapters and the loss in dB; extenders (HDBaseT, Gefen, Extron) by cable type.",
+        "**Equipment:** graphics cards (AMD and NVIDIA, including discontinued high-end ones), LED processors (NovaStar, PixelHue, Barco Encore3 and others) with the load per port, Absen PL V10 panels, codecs and containers, and the disk space of the whole show.",
+        "**Diagram and documents:** View diagram opens a small window that follows every change (also as the Diagram view on the Extended screen); Export PDF, the material list (cables, adapters and SFP modules) and Report an error on each line. Everything works offline.",
+        "**Glossary:** 134 terms with a Certifications category (AVIXA CTS, ETCP, IPAF, OSHA, the Brazilian NRs and more), in the alphabetical order of your language, with search in your language and in English.",
+        "**Languages and home screen:** the Guide tab in 58 languages (right to left in Arabic, Hebrew, Persian and Urdu), with numbers and units in each language's format; on the home screen the tab buttons always stay on one line."
+      ],
+      "pt": [
+        "**Aba Guia (nova, na Projection):** monte a cadeia de sinal do evento (resolução, placa de vídeo, processamento, cabo e codec) e veja a banda, o timing exato (CTA-861, CVT-RB e o código VIC), o HDMI e o DisplayPort mínimos e o cabo certo para a distância, do HD ao 16K e até 240 Hz.",
+        "**Cabos e fibra:** HDMI, DisplayPort, USB-C, DVI (D, I e A), SDI e Cat5 a Cat8 com velocidades, metragens e a pinagem do RJ45 (T568A, T568B, direto e crossover); fibra com conectores LC e SC, módulos SFP e GBIC, adaptadores e a perda em dB; extensores (HDBaseT, Gefen, Extron) pelo tipo de cabo.",
+        "**Equipamentos:** placas de vídeo (AMD e NVIDIA, inclusive as topo de linha descontinuadas), processadores de LED (NovaStar, PixelHue, Barco Encore3 e outros) com a carga por porta, painéis Absen PL V10, codecs e containers, e o espaço em disco do show inteiro.",
+        "**Diagrama e documentos:** Ver o diagrama abre uma janela pequena que acompanha cada mudança (também como a visão Diagrama na Extended screen); Exportar PDF, a lista de material (cabos, adaptadores e módulos SFP) e Reportar um erro em cada linha. Tudo funciona sem internet.",
+        "**Glossário:** 134 termos, com a categoria Certificações (AVIXA CTS, ETCP, IPAF, OSHA, as NRs brasileiras e outras), na ordem alfabética do seu idioma, com busca no seu idioma e em inglês.",
+        "**Idiomas e tela inicial:** a aba Guia em 58 idiomas (da direita para a esquerda no árabe, hebraico, persa e urdu), com números e unidades no formato de cada idioma; na tela inicial, os botões das abas ficam sempre numa linha só."
+      ],
+      "es": [
+        "**Pestaña Guía (nueva, en Projection):** arme la cadena de señal del evento (resolución, tarjeta gráfica, procesamiento, cable y códec) y vea el ancho de banda, el timing exacto (CTA-861, CVT-RB y el código VIC), el HDMI y el DisplayPort mínimos y el cable correcto para la distancia, de HD a 16K y hasta 240 Hz.",
+        "**Cables y fibra:** HDMI, DisplayPort, USB-C, DVI (D, I y A), SDI y Cat5 a Cat8 con velocidades, longitudes y el pinout del RJ45 (T568A, T568B, directo y cruzado); fibra con conectores LC y SC, módulos SFP y GBIC, adaptadores y la pérdida en dB; extensores (HDBaseT, Gefen, Extron) por tipo de cable.",
+        "**Equipos:** tarjetas gráficas (AMD y NVIDIA, incluidas las de gama alta descontinuadas), procesadores LED (NovaStar, PixelHue, Barco Encore3 y otros) con la carga por puerto, paneles Absen PL V10, códecs y contenedores, y el espacio en disco de todo el show.",
+        "**Diagrama y documentos:** Ver diagrama abre una ventana pequeña que sigue cada cambio (también como la vista Diagrama en la Extended screen); Exportar PDF, la lista de material (cables, adaptadores y módulos SFP) y Reportar un error en cada línea. Todo funciona sin internet.",
+        "**Glosario:** 134 términos, con la categoría Certificaciones (AVIXA CTS, ETCP, IPAF, OSHA, las NR brasileñas y otras), en el orden alfabético de su idioma, con búsqueda en su idioma y en inglés.",
+        "**Idiomas y pantalla de inicio:** la pestaña Guía en 58 idiomas (de derecha a izquierda en árabe, hebreo, persa y urdu), con números y unidades en el formato de cada idioma; en la pantalla de inicio, los botones de las pestañas quedan siempre en una sola línea."
+      ],
+      "fr": [
+        "**Onglet Guide (nouveau, dans Projection) :** construisez la chaîne de signal de l'événement (résolution, carte graphique, traitement, câble et codec) et voyez la bande passante, le timing exact (CTA-861, CVT-RB et le code VIC), le HDMI et le DisplayPort minimums et le bon câble pour la distance, de la HD au 16K et jusqu'à 240 Hz.",
+        "**Câbles et fibre :** HDMI, DisplayPort, USB-C, DVI (D, I et A), SDI et Cat5 à Cat8 avec les débits, les longueurs et le brochage RJ45 (T568A, T568B, droit et croisé) ; fibre avec connecteurs LC et SC, modules SFP et GBIC, adaptateurs et la perte en dB ; extenders (HDBaseT, Gefen, Extron) par type de câble.",
+        "**Équipements :** cartes graphiques (AMD et NVIDIA, y compris le haut de gamme arrêté), processeurs LED (NovaStar, PixelHue, Barco Encore3 et d'autres) avec la charge par port, dalles Absen PL V10, codecs et conteneurs, et l'espace disque de tout le show.",
+        "**Diagramme et documents :** Diagramme ouvre une petite fenêtre qui suit chaque changement (aussi comme la vue Schéma sur l'Extended screen) ; Exporter en PDF, la liste du matériel (câbles, adaptateurs et modules SFP) et Signaler une erreur sur chaque ligne. Tout fonctionne hors ligne.",
+        "**Glossaire :** 134 termes, avec une catégorie Certifications (AVIXA CTS, ETCP, IPAF, OSHA, les NR brésiliennes et d'autres), dans l'ordre alphabétique de votre langue, avec la recherche dans votre langue et en anglais.",
+        "**Langues et écran d'accueil :** l'onglet Guide en 58 langues (de droite à gauche en arabe, hébreu, persan et ourdou), avec les nombres et les unités au format de chaque langue ; sur l'écran d'accueil, les boutons des onglets restent toujours sur une seule ligne."
+      ],
+      "de": [
+        "**Tab Leitfaden (neu, in Projection):** stellen Sie die Signalkette einer Veranstaltung zusammen (Auflösung, Grafikkarte, Verarbeitung, Kabel und Codec) und sehen Sie die Bandbreite, das exakte Timing (CTA-861, CVT-RB und den VIC-Code), das minimale HDMI und DisplayPort und das richtige Kabel für die Entfernung, von HD bis 16K und bis 240 Hz.",
+        "**Kabel und Glasfaser:** HDMI, DisplayPort, USB-C, DVI (D, I und A), SDI und Cat5 bis Cat8 mit Geschwindigkeiten, Längen und der RJ45-Belegung (T568A, T568B, 1:1 und gekreuzt); Glasfaser mit LC- und SC-Steckern, SFP- und GBIC-Modulen, Adaptern und der Dämpfung in dB; Extender (HDBaseT, Gefen, Extron) nach Kabeltyp.",
+        "**Geräte:** Grafikkarten (AMD und NVIDIA, auch eingestellte High-End-Modelle), LED-Prozessoren (NovaStar, PixelHue, Barco Encore3 und weitere) mit der Last pro Port, Absen-PL-V10-Panels, Codecs und Container sowie der Speicherplatz der ganzen Show.",
+        "**Diagramm und Dokumente:** Diagramm öffnet ein kleines Fenster, das jeder Änderung folgt (auch als Ansicht Schema auf dem Extended screen); PDF exportieren, die Materialliste (Kabel, Adapter und SFP-Module) und Fehler melden in jeder Zeile. Alles funktioniert offline.",
+        "**Glossar:** 134 Begriffe mit der Kategorie Zertifizierungen (AVIXA CTS, ETCP, IPAF, OSHA, die brasilianischen NRs und weitere), in der alphabetischen Reihenfolge Ihrer Sprache, mit Suche in Ihrer Sprache und auf Englisch.",
+        "**Sprachen und Startbildschirm:** der Tab Leitfaden in 58 Sprachen (von rechts nach links auf Arabisch, Hebräisch, Persisch und Urdu), mit Zahlen und Einheiten im Format jeder Sprache; auf dem Startbildschirm bleiben die Tab-Schaltflächen immer in einer Zeile."
+      ],
+      "it": [
+        "**Scheda Guida (nuova, in Projection):** componi la catena del segnale dell'evento (risoluzione, scheda video, elaborazione, cavo e codec) e vedi la banda, il timing esatto (CTA-861, CVT-RB e il codice VIC), l'HDMI e il DisplayPort minimi e il cavo giusto per la distanza, dall'HD al 16K e fino a 240 Hz.",
+        "**Cavi e fibra:** HDMI, DisplayPort, USB-C, DVI (D, I e A), SDI e da Cat5 a Cat8 con velocità, lunghezze e la piedinatura RJ45 (T568A, T568B, dritto e incrociato); fibra con connettori LC e SC, moduli SFP e GBIC, adattatori e la perdita in dB; extender (HDBaseT, Gefen, Extron) per tipo di cavo.",
+        "**Apparecchiature:** schede video (AMD e NVIDIA, anche quelle di fascia alta fuori produzione), processori LED (NovaStar, PixelHue, Barco Encore3 e altri) con il carico per porta, pannelli Absen PL V10, codec e container, e lo spazio su disco di tutto lo show.",
+        "**Diagramma e documenti:** Vedi diagramma apre una piccola finestra che segue ogni modifica (anche come vista Schema sull'Extended screen); Esporta PDF, l'elenco del materiale (cavi, adattatori e moduli SFP) e Segnala un errore su ogni riga. Tutto funziona offline.",
+        "**Glossario:** 134 termini, con la categoria Certificazioni (AVIXA CTS, ETCP, IPAF, OSHA, le NR brasiliane e altre), nell'ordine alfabetico della tua lingua, con la ricerca nella tua lingua e in inglese.",
+        "**Lingue e schermata iniziale:** la scheda Guida in 58 lingue (da destra a sinistra in arabo, ebraico, persiano e urdu), con numeri e unità nel formato di ogni lingua; nella schermata iniziale i pulsanti delle schede restano sempre su una sola riga."
+      ],
+      "ja": [
+        "**ガイド タブ (新規、Projection 内):** イベントの信号チェーン (解像度、グラフィックカード、プロセッサー、ケーブル、コーデック) を組み立てると、帯域、正確なタイミング (CTA-861、CVT-RB、VIC コード)、必要な HDMI と DisplayPort、距離に合ったケーブルが表示されます。HD から 16K、最大 240 Hz まで対応。",
+        "**ケーブルと光ファイバー:** HDMI、DisplayPort、USB-C、DVI (D、I、A)、SDI、Cat5 から Cat8 まで、速度・長さと RJ45 のピン配置 (T568A、T568B、ストレート、クロス) を掲載。光ファイバーは LC と SC コネクタ、SFP と GBIC モジュール、アダプター、dB 単位の損失。エクステンダー (HDBaseT、Gefen、Extron) はケーブルの種類別に。",
+        "**機材:** グラフィックカード (AMD と NVIDIA、生産終了したハイエンドも含む)、ポートごとの負荷付きの LED プロセッサー (NovaStar、PixelHue、Barco Encore3 など)、Absen PL V10 パネル、コーデックとコンテナ、ショー全体のディスク容量。",
+        "**図と書類:** 「図を表示」で、変更のたびに更新される小さなウィンドウが開きます (Extended screen の「構成図」ビューにも対応)。PDF 出力、材料リスト (ケーブル、アダプター、SFP モジュール)、各行の「エラーを報告」。すべてオフラインで動作します。",
+        "**用語集:** 認定資格カテゴリー (AVIXA CTS、ETCP、IPAF、OSHA、ブラジルの NR など) を含む 134 語。お使いの言語の五十音・アルファベット順で並び、お使いの言語と英語で検索できます。",
+        "**言語とホーム画面:** ガイド タブは 58 言語に対応 (アラビア語、ヘブライ語、ペルシア語、ウルドゥー語は右から左)。数値と単位は各言語の形式で表示されます。ホーム画面のタブボタンは常に 1 行に収まります。"
+      ],
+      "zh-Hans": [
+        "**指南选项卡(新增,位于 Projection):** 搭建活动的信号链(分辨率、显卡、处理器、线缆和编解码器),即可看到带宽、精确时序(CTA-861、CVT-RB 和 VIC 代码)、所需的最低 HDMI 和 DisplayPort 版本,以及适合该距离的线缆,支持从 HD 到 16K、最高 240 Hz。",
+        "**线缆与光纤:** HDMI、DisplayPort、USB-C、DVI(D、I 和 A)、SDI 以及 Cat5 到 Cat8,附带速率、长度和 RJ45 线序(T568A、T568B、直通和交叉);光纤包括 LC 和 SC 接头、SFP 和 GBIC 模块、转接头以及以 dB 计的损耗;延长器(HDBaseT、Gefen、Extron)按线缆类型说明。",
+        "**设备:** 显卡(AMD 和 NVIDIA,包括已停产的高端型号)、带每端口负载的 LED 处理器(NovaStar、PixelHue、Barco Encore3 等)、Absen PL V10 面板、编解码器和容器,以及整场演出所需的磁盘空间。",
+        "**图示与文档:** “查看图示”会打开一个随每次修改实时更新的小窗口(也可作为 Extended screen 上的“示意图”视图);导出 PDF、材料清单(线缆、转接头和 SFP 模块),以及每一行的“报告错误”。全部功能均可离线使用。",
+        "**术语表:** 134 个术语,包含“认证”类别(AVIXA CTS、ETCP、IPAF、OSHA、巴西 NR 标准等),按您所用语言的字母顺序排列,可用您的语言和英语搜索。",
+        "**语言与主页:** 指南选项卡支持 58 种语言(阿拉伯语、希伯来语、波斯语和乌尔都语从右到左显示),数字和单位采用各语言的格式;在主页上,各选项卡按钮始终保持在同一行。"
+      ],
+      "ru": [
+        "**Вкладка «Руководство» (новая, в Projection):** соберите сигнальную цепочку мероприятия (разрешение, видеокарта, обработка, кабель и кодек) и увидите полосу пропускания, точный тайминг (CTA-861, CVT-RB и код VIC), минимальные HDMI и DisplayPort и подходящий для расстояния кабель — от HD до 16K и до 240 Гц.",
+        "**Кабели и оптика:** HDMI, DisplayPort, USB-C, DVI (D, I и A), SDI и Cat5–Cat8 со скоростями, длинами и распиновкой RJ45 (T568A, T568B, прямой и перекрёстный); оптика с разъёмами LC и SC, модулями SFP и GBIC, адаптерами и затуханием в дБ; удлинители (HDBaseT, Gefen, Extron) по типу кабеля.",
+        "**Оборудование:** видеокарты (AMD и NVIDIA, включая снятые с производства топовые модели), LED-процессоры (NovaStar, PixelHue, Barco Encore3 и другие) с нагрузкой на порт, панели Absen PL V10, кодеки и контейнеры, а также место на диске для всего шоу.",
+        "**Схема и документы:** «Показать схему» открывает небольшое окно, которое обновляется при каждом изменении (также как вид «Схема» на Extended screen); «Экспорт PDF», список материалов (кабели, адаптеры и модули SFP) и «Сообщить об ошибке» в каждой строке. Всё работает без интернета.",
+        "**Глоссарий:** 134 термина с категорией «Сертификации» (AVIXA CTS, ETCP, IPAF, OSHA, бразильские нормы NR и другие), в алфавитном порядке вашего языка, с поиском на вашем языке и на английском.",
+        "**Языки и главный экран:** вкладка «Руководство» на 58 языках (справа налево для арабского, иврита, персидского и урду), числа и единицы — в формате каждого языка; на главном экране кнопки вкладок всегда остаются в одной строке."
+      ]
+    },
     "4.5.0": {
       "en": [
         "**Projector database:** 60 projectors from 12 brands, each with its data sheet in the Screen tab; the Lumens of the Screen now come from the chosen projector.",
@@ -132,62 +206,6 @@
         "**Поле видео показывает кодек:** в File format вкладки Grid поле видео само подсвечивает H.264 4096 или H.265 8192 в зависимости от разрешения Grid и FPS (выбирать ничего не нужно). На экранах с масштабированием, например 125%, кнопки File format больше не обрезаются.",
         "**Расширенный экран быстрее:** когда Extended screen показывает тот же вид 3D Stage, сцена рисуется на видеокарте только один раз для обоих экранов, и с включённым Extended screen 3D Stage работает намного плавнее.",
         "**Исправление:** программа больше не падает при закрытии."
-      ]
-    },
-    "4.2.7": {
-      "en": [
-        "**Fisheye camera inside the dome:** inside a full dome, the 3D Stage now sees like a person standing there. Looking ahead, to the sides or down, the floor stays straight and flat; looking up, the view opens smoothly to 180 degrees and shows the whole dome, all on the graphics card.",
-        "**Walk:** walk through the 3D Stage like in a game. The footsteps button (or V) puts the eye at a person's height; W A S D or the arrow keys walk, dragging looks around, Shift runs and Esc leaves.",
-        "**Smoother dome:** with the test pattern on a dome of many projectors, the 3D Stage reaches up to 60 frames per second (only the part of each projector image in use is refreshed on the graphics card), and the frame rate chosen in Settings is now exact: 30 stays at 30.",
-        "**Also:** Grid hides only the grid of the dome (the floor grid stays), the Export window with the dome report no longer cuts the texts, a new ambient soundtrack for the built-in dome video, and the new texts translated into every language."
-      ],
-      "pt": [
-        "**Câmera olho de peixe dentro do domo:** dentro de um full dome, o 3D Stage agora vê como uma pessoa lá dentro. Olhando para a frente, para os lados ou para baixo, o chão fica reto e plano; olhando para cima, a vista abre suave até 180 graus e mostra o domo inteiro, tudo pela placa de vídeo.",
-        "**Walk:** ande pelo 3D Stage como num jogo. O botão dos pezinhos (ou o V) põe o olho na altura de uma pessoa; W A S D ou as setas andam, arrastar olha em volta, o Shift corre e o Esc sai.",
-        "**Domo mais fluido:** com o test pattern num domo de muitos projetores, o 3D Stage chega a 60 quadros por segundo (só a parte usada de cada imagem de projetor é refeita na placa de vídeo), e o FPS escolhido no Settings agora é exato: 30 fica em 30.",
-        "**E mais:** o Grid esconde só a grade do domo (a do chão fica), a janela Export com o relatório do domo não corta mais os textos, uma nova trilha ambiente para o vídeo do domo embutido e os textos novos traduzidos em todos os idiomas."
-      ],
-      "es": [
-        "**Cámara ojo de pez dentro del domo:** dentro de un full dome, el 3D Stage ahora ve como una persona allí dentro. Mirando al frente, a los lados o hacia abajo, el suelo queda recto y plano; mirando hacia arriba, la vista se abre suavemente hasta 180 grados y muestra el domo entero, todo con la tarjeta gráfica.",
-        "**Walk:** camina por el 3D Stage como en un videojuego. El botón de los pasos (o la V) pone el ojo a la altura de una persona; W A S D o las flechas para caminar, arrastrar para mirar alrededor, Shift para correr y Esc para salir.",
-        "**Domo más fluido:** con el test pattern en un domo de muchos proyectores, el 3D Stage llega a 60 cuadros por segundo (solo se rehace en la tarjeta gráfica la parte usada de cada imagen de proyector), y los FPS elegidos en Settings ahora son exactos: 30 se quedan en 30.",
-        "**Además:** Grid oculta solo la cuadrícula del domo (la del suelo se mantiene), la ventana Export con el informe del domo ya no corta los textos, una nueva música ambiental para el video de domo incorporado y los textos nuevos traducidos a todos los idiomas."
-      ],
-      "fr": [
-        "**Caméra fisheye dans le dôme :** dans un full dome, le 3D Stage voit maintenant comme une personne à l'intérieur. En regardant devant, sur les côtés ou vers le bas, le sol reste droit et plat ; en regardant vers le haut, la vue s'ouvre en douceur jusqu'à 180 degrés et montre tout le dôme, le tout sur la carte graphique.",
-        "**Walk :** promenez-vous dans le 3D Stage comme dans un jeu. Le bouton des pas (ou V) place l'œil à hauteur d'une personne ; W A S D ou les flèches pour marcher, glisser pour regarder autour, Shift pour courir et Esc pour sortir.",
-        "**Dôme plus fluide :** avec le test pattern sur un dôme de nombreux projecteurs, le 3D Stage atteint jusqu'à 60 images par seconde (seule la partie utilisée de chaque image de projecteur est refaite sur la carte graphique), et les FPS choisis dans Settings sont désormais exacts : 30 reste à 30.",
-        "**Et aussi :** Grid masque seulement la grille du dôme (celle du sol reste), la fenêtre Export avec le rapport du dôme ne coupe plus les textes, une nouvelle musique d'ambiance pour la vidéo de dôme intégrée, et les nouveaux textes traduits dans toutes les langues."
-      ],
-      "de": [
-        "**Fisheye-Kamera in der Kuppel:** In einem Full dome sieht die 3D Stage jetzt wie eine Person darin. Beim Blick nach vorn, zur Seite oder nach unten bleibt der Boden gerade und eben; beim Blick nach oben öffnet sich die Ansicht sanft bis 180 Grad und zeigt die ganze Kuppel, alles auf der Grafikkarte.",
-        "**Walk:** Gehen Sie durch die 3D Stage wie in einem Spiel. Die Schritte-Schaltfläche (oder V) setzt das Auge auf Personenhöhe; W A S D oder die Pfeiltasten zum Gehen, Ziehen zum Umsehen, Shift zum Laufen und Esc zum Beenden.",
-        "**Flüssigere Kuppel:** Mit dem Testbild auf einer Kuppel mit vielen Projektoren erreicht die 3D Stage bis zu 60 Bilder pro Sekunde (nur der genutzte Teil jedes Projektorbilds wird auf der Grafikkarte neu berechnet), und die in Settings gewählten FPS sind jetzt exakt: 30 bleibt bei 30.",
-        "**Außerdem:** Grid blendet nur das Raster der Kuppel aus (das Bodenraster bleibt), das Export-Fenster mit dem Kuppelbericht schneidet keine Texte mehr ab, neue Ambient-Musik für das integrierte Kuppelvideo und die neuen Texte in allen Sprachen übersetzt."
-      ],
-      "it": [
-        "**Camera fisheye dentro la cupola:** dentro un full dome, il 3D Stage ora vede come una persona lì dentro. Guardando avanti, ai lati o in basso, il pavimento resta dritto e piano; guardando in alto, la vista si apre dolcemente fino a 180 gradi e mostra l'intera cupola, tutto sulla scheda grafica.",
-        "**Walk:** cammina nel 3D Stage come in un videogioco. Il pulsante dei passi (o V) porta l'occhio all'altezza di una persona; W A S D o le frecce per camminare, trascina per guardarti intorno, Shift per correre ed Esc per uscire.",
-        "**Cupola più fluida:** con il test pattern su una cupola con molti proiettori, il 3D Stage arriva fino a 60 fotogrammi al secondo (sulla scheda grafica viene rifatta solo la parte usata di ogni immagine del proiettore), e gli FPS scelti in Settings ora sono esatti: 30 resta a 30.",
-        "**Inoltre:** Grid nasconde solo la griglia della cupola (quella del pavimento resta), la finestra Export con il rapporto della cupola non taglia più i testi, una nuova musica d'ambiente per il video della cupola integrato e i nuovi testi tradotti in tutte le lingue."
-      ],
-      "ja": [
-        "**ドーム内の魚眼カメラ:** Full dome の中で、3D Stage は中に立つ人と同じように見えるようになりました。前・横・下を見ると床はまっすぐで平らなまま、上を見るとビューがなめらかに 180 度まで広がり、ドーム全体が見えます。すべてグラフィックカードで描画します。",
-        "**Walk:** ゲームのように 3D Stage の中を歩けます。足あとのボタン(または V)で目の高さが人の高さになり、W A S D または矢印キーで歩き、ドラッグで見回し、Shift で走り、Esc で終了します。",
-        "**ドームがよりなめらかに:** 多数のプロジェクターのドームでテストパターンを使っても、3D Stage は最大 60 フレーム/秒で動きます(各プロジェクター画像の使われている部分だけをグラフィックカードで更新)。Settings で選んだ FPS も正確になり、30 は 30 のままです。",
-        "**その他:** Grid はドームのグリッドだけを隠すようになり(床のグリッドは残ります)、ドームレポート付きの Export ウィンドウで文字が切れなくなりました。内蔵ドーム動画の新しいアンビエント音楽、新しいテキストの全言語への翻訳も含まれます。"
-      ],
-      "zh-Hans": [
-        "**穹顶内的鱼眼相机:** 在 Full dome 内,3D Stage 现在像站在里面的人一样观看。向前、向两侧或向下看时,地面保持笔直平整;向上看时,视野平滑展开至 180 度,显示整个穹顶,全部由显卡绘制。",
-        "**Walk:** 像玩游戏一样在 3D Stage 中行走。脚印按钮(或 V)将视点放到人的高度;W A S D 或方向键行走,拖动环顾四周,Shift 奔跑,Esc 退出。",
-        "**穹顶更流畅:** 在多投影机穹顶上使用测试图时,3D Stage 可达每秒 60 帧(显卡只重新生成每张投影机图像中用到的部分);Settings 中选择的 FPS 现在是精确的:30 就保持 30。",
-        "**此外:** Grid 只隐藏穹顶的网格(地面网格保留),带穹顶报告的 Export 窗口不再截断文字,内置穹顶视频换上新的环境音乐,新文字已翻译成所有语言。"
-      ],
-      "ru": [
-        "**Камера «рыбий глаз» внутри купола:** внутри Full dome 3D Stage теперь видит как человек, стоящий там. Если смотреть вперёд, в стороны или вниз, пол остаётся прямым и ровным; если смотреть вверх, обзор плавно раскрывается до 180 градусов и показывает весь купол, всё на видеокарте.",
-        "**Walk:** ходите по 3D Stage как в игре. Кнопка со следами (или V) ставит глаз на высоту человека; W A S D или стрелки — ходьба, перетаскивание — осмотреться, Shift — бег, Esc — выход.",
-        "**Купол плавнее:** с тестовым изображением на куполе с множеством проекторов 3D Stage выдаёт до 60 кадров в секунду (на видеокарте обновляется только используемая часть каждого изображения проектора), а FPS, выбранный в Settings, теперь точный: 30 остаётся 30.",
-        "**А также:** Grid скрывает только сетку купола (сетка пола остаётся), окно Export с отчётом по куполу больше не обрезает тексты, новая эмбиент-музыка для встроенного видео купола и новые тексты переведены на все языки."
       ]
     }
   }
