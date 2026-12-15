@@ -1,9 +1,83 @@
 {
-  "version": "4.6.0",
-  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.6.0/RAGrid-Windows.zip",
-  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.6.0/RAGrid-Mac.dmg",
+  "version": "4.7.0",
+  "windows": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.7.0/RAGrid-Windows.zip",
+  "mac": "https://github.com/renatorocha0934/RAGridrelease/releases/download/v4.7.0/RAGrid-Mac.dmg",
   "notes": "System and performance improvements.",
   "changes": {
+    "4.7.0": {
+      "en": [
+        "**Processing scenarios (Guide):** 30 complete systems in four levels (Basic, Intermediate, Advanced and High performance), from a laptop on a TV up to a 16K × 16K immersive screen, each one with the full diagram and why every part is there; levels 21 to 30 use real processors, switchers and media servers (Spyder, NovaStar H series, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume and more).",
+        "**Diagram window:** minimize and maximize, double-click to maximize and restore, Esc to go back; Back, Next and the arrow keys change the level. On the Extended screen, the arrows and Page Up/Page Down change the level, with Back, Next, Copy image, Save PNG, Export PDF and Close buttons.",
+        "**Equipment:** media servers and players with the System column, 21 capture cards, the NDI capacity with a traffic light, extenders and converters, the Intel and AMD processor suffixes and the latency of the whole chain.",
+        "**Hardware and power:** the hardware card and the Watts calculator, with the minimum and the recommended power supply, a UPS line for events, the peak note for the new graphics cards (ATX 3.0/3.1) and a redundant power supply reminder for media servers.",
+        "**Reset and home screen:** Reset brings the Guide back to the default setup (1080p 60, 3 m, HDMI 2.0) with Signal settings, the Glossary (on DisplayPort) and the Cable sheet open, ready for a quick lookup; on the home screen the cards stay centered on any monitor.",
+        "**Languages:** all the new Guide texts in the 58 languages of the menu."
+      ],
+      "pt": [
+        "**Cenários de processamento (Guia):** 30 sistemas completos em quatro níveis (Básico, Médio, Avançado e Alta performance), do notebook numa TV até uma tela imersiva de 16K × 16K, cada um com o diagrama completo e o porquê de cada peça; os níveis 21 a 30 usam processadores, switchers e media servers de verdade (Spyder, NovaStar série H, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume e outros).",
+        "**Janela do diagrama:** minimizar e maximizar, duplo clique para maximizar e voltar ao tamanho anterior, Esc para voltar; Voltar, Avançar e as setas do teclado mudam o nível. Na Extended screen, as setas e o Page Up/Page Down mudam o nível, com os botões Voltar, Avançar, Copiar imagem, Salvar PNG, Exportar PDF e Fechar.",
+        "**Equipamentos:** media servers e players com a coluna Sistema, 21 placas de captura, a capacidade do NDI com semáforo, extensores e conversores, os sufixos dos processadores Intel e AMD e a latência da cadeia inteira.",
+        "**Hardware e energia:** o cartão de hardware e a calculadora de Watts, com a fonte mínima e a recomendada, uma linha de nobreak para evento, a nota dos picos das placas de vídeo novas (ATX 3.0/3.1) e o lembrete de fonte redundante no media server.",
+        "**Reset e tela inicial:** o Reset volta o Guia para o setup padrão (1080p 60, 3 m, HDMI 2.0), com os Ajustes do sinal, o Glossário (no DisplayPort) e a Ficha do cabo abertos, pronto para uma consulta rápida; na tela inicial, os cartões ficam centralizados em qualquer monitor.",
+        "**Idiomas:** todos os textos novos do Guia nos 58 idiomas do menu."
+      ],
+      "es": [
+        "**Escenarios de procesamiento (Guía):** 30 sistemas completos en cuatro niveles (Básico, Intermedio, Avanzado y Alto rendimiento), desde un portátil en una TV hasta una pantalla inmersiva de 16K × 16K, cada uno con el diagrama completo y el porqué de cada pieza; los niveles 21 a 30 usan procesadores, mezcladores y media servers reales (Spyder, NovaStar serie H, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume y otros).",
+        "**Ventana del diagrama:** minimizar y maximizar, doble clic para maximizar y restaurar, Esc para volver; Atrás, Siguiente y las flechas del teclado cambian el nivel. En la Extended screen, las flechas y Page Up/Page Down cambian el nivel, con los botones Atrás, Siguiente, Copiar imagen, Guardar PNG, Exportar PDF y Cerrar.",
+        "**Equipos:** media servers y reproductores con la columna Sistema, 21 capturadoras, la capacidad de NDI con semáforo, extensores y conversores, los sufijos de los procesadores Intel y AMD y la latencia de toda la cadena.",
+        "**Hardware y energía:** la tarjeta de hardware y la calculadora de Watts, con la fuente mínima y la recomendada, una línea de UPS para eventos, la nota de los picos de las tarjetas gráficas nuevas (ATX 3.0/3.1) y el recordatorio de fuente redundante en el media server.",
+        "**Reset y pantalla de inicio:** Reset vuelve la Guía al setup por defecto (1080p 60, 3 m, HDMI 2.0), con los Ajustes de la señal, el Glosario (en DisplayPort) y la Ficha del cable abiertos, lista para una consulta rápida; en la pantalla de inicio, las tarjetas quedan centradas en cualquier monitor.",
+        "**Idiomas:** todos los textos nuevos de la Guía en los 58 idiomas del menú."
+      ],
+      "fr": [
+        "**Scénarios de traitement (Guide) :** 30 systèmes complets en quatre niveaux (Basique, Intermédiaire, Avancé et Haute performance), d'un ordinateur portable sur une TV jusqu'à un écran immersif de 16K × 16K, chacun avec le schéma complet et la raison de chaque élément ; les niveaux 21 à 30 utilisent de vrais processeurs, mélangeurs et media servers (Spyder, NovaStar série H, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume et d'autres).",
+        "**Fenêtre du schéma :** réduire et agrandir, double-clic pour agrandir et restaurer, Échap pour revenir ; Précédent, Suivant et les flèches du clavier changent le niveau. Sur l'Extended screen, les flèches et Page Up/Page Down changent le niveau, avec les boutons Précédent, Suivant, Copier l'image, Enregistrer en PNG, Exporter en PDF et Fermer.",
+        "**Équipements :** media servers et lecteurs avec la colonne Système, 21 cartes d'acquisition, la capacité NDI avec un feu tricolore, extenders et convertisseurs, les suffixes des processeurs Intel et AMD et la latence de toute la chaîne.",
+        "**Matériel et alimentation :** la carte matériel et le calculateur de Watts, avec l'alimentation minimale et recommandée, une ligne d'onduleur pour les événements, la note sur les pics des nouvelles cartes graphiques (ATX 3.0/3.1) et le rappel d'alimentation redondante pour le media server.",
+        "**Reset et écran d'accueil :** Reset ramène le Guide à la configuration par défaut (1080p 60, 3 m, HDMI 2.0), avec les Réglages du signal, le Glossaire (sur DisplayPort) et la Fiche du câble ouverts, prêt pour une consultation rapide ; sur l'écran d'accueil, les cartes restent centrées sur n'importe quel écran.",
+        "**Langues :** tous les nouveaux textes du Guide dans les 58 langues du menu."
+      ],
+      "de": [
+        "**Verarbeitungsszenarien (Leitfaden):** 30 komplette Systeme in vier Stufen (Grundlagen, Mittel, Fortgeschritten und Hochleistung), vom Laptop am Fernseher bis zu einem immersiven 16K × 16K-Bildschirm, jedes mit dem vollständigen Diagramm und dem Grund für jedes Teil; die Stufen 21 bis 30 nutzen echte Prozessoren, Mischer und Medienserver (Spyder, NovaStar H-Serie, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume und weitere).",
+        "**Diagrammfenster:** minimieren und maximieren, Doppelklick zum Maximieren und Wiederherstellen, Esc zum Zurückgehen; Zurück, Weiter und die Pfeiltasten wechseln die Stufe. Auf dem Extended screen wechseln die Pfeile und Bild auf/Bild ab die Stufe, mit den Schaltflächen Zurück, Weiter, Bild kopieren, PNG speichern, PDF exportieren und Schließen.",
+        "**Geräte:** Medienserver und Player mit der Spalte System, 21 Capture-Karten, die NDI-Kapazität mit Ampel, Extender und Konverter, die Suffixe der Intel- und AMD-Prozessoren und die Latenz der ganzen Kette.",
+        "**Hardware und Strom:** die Hardware-Karte und der Watt-Rechner, mit dem minimalen und dem empfohlenen Netzteil, einer USV-Zeile für Veranstaltungen, dem Hinweis zu den Lastspitzen neuer Grafikkarten (ATX 3.0/3.1) und der Erinnerung an ein redundantes Netzteil im Medienserver.",
+        "**Reset und Startbildschirm:** Reset setzt den Leitfaden auf die Standardkonfiguration zurück (1080p 60, 3 m, HDMI 2.0), mit Signaleinstellungen, Glossar (bei DisplayPort) und Kabelblatt geöffnet, bereit zum schnellen Nachschlagen; auf dem Startbildschirm bleiben die Karten auf jedem Monitor zentriert.",
+        "**Sprachen:** alle neuen Texte des Leitfadens in den 58 Sprachen des Menüs."
+      ],
+      "it": [
+        "**Scenari di elaborazione (Guida):** 30 sistemi completi in quattro livelli (Base, Intermedio, Avanzato e Alte prestazioni), dal portatile su una TV fino a uno schermo immersivo 16K × 16K, ognuno con il diagramma completo e il perché di ogni pezzo; i livelli da 21 a 30 usano processori, mixer e media server reali (Spyder, NovaStar serie H, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume e altri).",
+        "**Finestra del diagramma:** riduci e ingrandisci, doppio clic per ingrandire e ripristinare, Esc per tornare; Indietro, Avanti e le frecce della tastiera cambiano livello. Sull'Extended screen le frecce e Pag su/Pag giù cambiano livello, con i pulsanti Indietro, Avanti, Copia immagine, Salva PNG, Esporta PDF e Chiudi.",
+        "**Apparecchiature:** media server e player con la colonna Sistema, 21 schede di acquisizione, la capacità NDI con semaforo, extender e convertitori, i suffissi dei processori Intel e AMD e la latenza di tutta la catena.",
+        "**Hardware ed energia:** la scheda hardware e il calcolatore dei Watt, con l'alimentatore minimo e quello consigliato, una riga di UPS per gli eventi, la nota sui picchi delle nuove schede video (ATX 3.0/3.1) e il promemoria dell'alimentatore ridondante nel media server.",
+        "**Reset e schermata iniziale:** Reset riporta la Guida al setup predefinito (1080p 60, 3 m, HDMI 2.0), con Impostazioni del segnale, Glossario (su DisplayPort) e Scheda del cavo aperti, pronta per una consultazione rapida; nella schermata iniziale le schede restano centrate su qualsiasi monitor.",
+        "**Lingue:** tutti i nuovi testi della Guida nelle 58 lingue del menu."
+      ],
+      "ja": [
+        "**プロセッシングのシナリオ (ガイド):** 基本・中級・上級・ハイパフォーマンスの 4 レベルで 30 の完全なシステムを収録。TV につないだノートパソコンから 16K × 16K の没入型スクリーンまで、それぞれに全体の構成図と各機材を選んだ理由が付いています。レベル 21〜30 では実在のプロセッサー、スイッチャー、メディアサーバー (Spyder、NovaStar H シリーズ、PixelHue、Brompton、Megapixel、Barco E2、disguise、Pixera、WATCHOUT、Resolume など) を使用。",
+        "**構成図ウィンドウ:** 最小化と最大化、ダブルクリックで最大化と元のサイズ、Esc で戻る。戻る・次へ・矢印キーでレベルを切り替えます。Extended screen では矢印キーと Page Up/Page Down でレベルを切り替え、戻る、次へ、画像をコピー、PNG を保存、PDF 出力、閉じるのボタンも使えます。",
+        "**機材:** 「システム」列付きのメディアサーバーとプレーヤー、21 種類のキャプチャーカード、信号機表示付きの NDI 容量、エクステンダーとコンバーター、Intel と AMD のプロセッサーの接尾辞、チェーン全体のレイテンシー。",
+        "**ハードウェアと電源:** ハードウェアカードとワット計算機。最小と推奨の電源容量、イベント用の UPS の行、新しいグラフィックカードのピーク電力の注記 (ATX 3.0/3.1)、メディアサーバーの冗長電源のリマインダー付き。",
+        "**Reset とホーム画面:** Reset ボタンでガイドを初期設定 (1080p 60、3 m、HDMI 2.0) に戻し、信号設定、用語集 (DisplayPort)、ケーブルシートを開いた状態にして、すぐに調べられます。ホーム画面のカードはどのモニターでも中央に表示されます。",
+        "**言語:** ガイドの新しいテキストをすべて、メニューの 58 言語で表示。"
+      ],
+      "zh-Hans": [
+        "**处理场景(指南):** 30 个完整系统,分为四个级别(基础、中级、高级和高性能),从接在电视上的笔记本电脑到 16K × 16K 的沉浸式屏幕,每个都附有完整的系统图以及每件设备的选用理由;第 21 到 30 级使用真实的处理器、切换台和媒体服务器(Spyder、NovaStar H 系列、PixelHue、Brompton、Megapixel、Barco E2、disguise、Pixera、WATCHOUT、Resolume 等)。",
+        "**系统图窗口:** 可最小化和最大化,双击可最大化并还原,按 Esc 返回;“上一个”“下一个”和方向键可切换级别。在 Extended screen 上,方向键和 Page Up/Page Down 也可切换级别,并提供“上一个”“下一个”“复制图像”“保存 PNG”“导出 PDF”和“关闭”按钮。",
+        "**设备:** 带“系统”列的媒体服务器和播放器、21 款采集卡、带红绿灯提示的 NDI 容量、延长器和转换器、Intel 和 AMD 处理器后缀,以及整条链路的延迟。",
+        "**硬件与供电:** 硬件卡片和瓦数计算器,给出最低和推荐的电源功率、活动用 UPS 一行、新款显卡峰值功耗提示(ATX 3.0/3.1)以及媒体服务器冗余电源提醒。",
+        "**Reset 与主页:** “Reset”会将指南恢复为默认设置(1080p 60、3 m、HDMI 2.0),打开“信号设置”、术语表(DisplayPort)和“线缆资料”,方便快速查阅;在主页上,卡片在任何显示器上都保持居中。",
+        "**语言:** 指南的所有新文本均已支持菜单中的 58 种语言。"
+      ],
+      "ru": [
+        "**Сценарии обработки (Руководство):** 30 готовых систем на четырёх уровнях (Базовый, Средний, Продвинутый и Высокая производительность) — от ноутбука с телевизором до иммерсивного экрана 16K × 16K, каждая с полной схемой и объяснением каждого элемента; уровни 21–30 построены на реальных процессорах, микшерах и медиасерверах (Spyder, NovaStar серии H, PixelHue, Brompton, Megapixel, Barco E2, disguise, Pixera, WATCHOUT, Resolume и другие).",
+        "**Окно схемы:** свернуть и развернуть, двойной щелчок разворачивает и восстанавливает, Esc возвращает назад; «Назад», «Далее» и клавиши со стрелками меняют уровень. На Extended screen уровень меняют стрелки и Page Up/Page Down, а также кнопки «Назад», «Далее», «Копировать изображение», «Сохранить PNG», «Экспорт PDF» и «Закрыть».",
+        "**Оборудование:** медиасерверы и плееры со столбцом «Система», 21 карта захвата, пропускная способность NDI со светофором, удлинители и конвертеры, суффиксы процессоров Intel и AMD и задержка всей цепочки.",
+        "**Оборудование и питание:** карточка оборудования и калькулятор ватт — минимальный и рекомендуемый блок питания, строка ИБП для мероприятий, примечание о пиках новых видеокарт (ATX 3.0/3.1) и напоминание о резервном блоке питания в медиасервере.",
+        "**Reset и главный экран:** кнопка Reset возвращает Руководство к настройке по умолчанию (1080p 60, 3 m, HDMI 2.0) с открытыми «Настройками сигнала», глоссарием (DisplayPort) и «Паспортом кабеля» — для быстрой справки; на главном экране карточки остаются по центру на любом мониторе.",
+        "**Языки:** все новые тексты Руководства на 58 языках меню."
+      ]
+    },
     "4.6.0": {
       "en": [
         "**Guide tab (new, in Projection):** build the signal chain of an event (resolution, graphics card, processing, cable and codec) and see the bandwidth, the exact timing (CTA-861, CVT-RB and the VIC code), the minimum HDMI and DisplayPort and the right cable for the distance, from HD to 16K and up to 240 Hz.",
@@ -150,62 +224,6 @@
         "**Result в 3D Stage:** Result закреплён под Scene, а щелчок по проектору, экрану или ферме показывает их собственный отчёт с кнопкой копирования.",
         "**Pixel Mapping:** удерживайте Ctrl при перетаскивании, чтобы рисовать по диагонали; рисунок следует за мышью, и ничего уже нарисованного не стирается.",
         "**Расширенный экран и языки:** Extended screen может показывать вид Screen 3D; тексты, которые не помещаются, сокращаются на всех языках."
-      ]
-    },
-    "4.3.0": {
-      "en": [
-        "**MP4 up to 8192 pixels:** in the Grid tab and in Export > Animation, a video larger than 4096 pixels is now recorded at full size in H.265 (HEVC) by the graphics card, up to 8192 pixels per side (before, it was reduced to 4096). If the card cannot record that size, the video is saved in H.264 with a notice.",
-        "**The video box shows the codec:** in the Grid File format, the video box lights up H.264 4096 or H.265 8192 by itself, following the Grid resolution and the FPS (nothing to choose). On screens with scaling, such as 125%, the File format buttons are no longer cut.",
-        "**Faster extended screen:** when the Extended screen shows the same 3D Stage view, the scene is drawn only once on the graphics card for both screens, so the 3D Stage runs much smoother with the Extended screen on.",
-        "**Fix:** the program no longer crashes when it closes."
-      ],
-      "pt": [
-        "**MP4 até 8192 pixels:** na aba Grid e no Export > Animation, um vídeo maior que 4096 pixels agora é gravado no tamanho cheio em H.265 (HEVC) pela placa de vídeo, até 8192 pixels de lado (antes era reduzido para 4096). Se a placa não conseguir gravar esse tamanho, o vídeo sai em H.264, com um aviso.",
-        "**A caixa do vídeo mostra o codec:** no File format do Grid, a caixa do vídeo acende sozinha o H.264 4096 ou o H.265 8192, conforme a resolução do Grid e o FPS (não há nada para escolher). Em telas com escala, como 125%, os botões do File format não ficam mais cortados.",
-        "**Tela estendida mais rápida:** quando a Extended screen mostra a mesma vista do 3D Stage, a cena é desenhada uma vez só na placa de vídeo para as duas telas, e o 3D Stage fica bem mais fluido com a Extended screen ligada.",
-        "**Correção:** o programa não dá mais erro ao fechar."
-      ],
-      "es": [
-        "**MP4 de hasta 8192 píxeles:** en la pestaña Grid y en Export > Animation, un video de más de 4096 píxeles ahora se graba a tamaño completo en H.265 (HEVC) con la tarjeta gráfica, hasta 8192 píxeles por lado (antes se reducía a 4096). Si la tarjeta no puede grabar ese tamaño, el video se guarda en H.264 con un aviso.",
-        "**La caja de video muestra el códec:** en el File format del Grid, la caja de video ilumina sola H.264 4096 o H.265 8192, según la resolución del Grid y los FPS (no hay nada que elegir). En pantallas con escala, como 125%, los botones del File format ya no se cortan.",
-        "**Pantalla extendida más rápida:** cuando la Extended screen muestra la misma vista del 3D Stage, la escena se dibuja una sola vez en la tarjeta gráfica para las dos pantallas, y el 3D Stage va mucho más fluido con la Extended screen activada.",
-        "**Corrección:** el programa ya no da error al cerrarse."
-      ],
-      "fr": [
-        "**MP4 jusqu'à 8192 pixels :** dans l'onglet Grid et dans Export > Animation, une vidéo de plus de 4096 pixels est maintenant enregistrée en taille réelle en H.265 (HEVC) par la carte graphique, jusqu'à 8192 pixels de côté (avant, elle était réduite à 4096). Si la carte ne peut pas enregistrer cette taille, la vidéo est enregistrée en H.264, avec un avertissement.",
-        "**La case vidéo indique le codec :** dans le File format du Grid, la case vidéo allume d'elle-même H.264 4096 ou H.265 8192, selon la résolution du Grid et les FPS (rien à choisir). Sur les écrans avec mise à l'échelle, comme 125 %, les boutons du File format ne sont plus coupés.",
-        "**Écran étendu plus rapide :** quand l'Extended screen montre la même vue du 3D Stage, la scène n'est dessinée qu'une fois sur la carte graphique pour les deux écrans, et le 3D Stage est bien plus fluide avec l'Extended screen activé.",
-        "**Correction :** le programme ne plante plus à la fermeture."
-      ],
-      "de": [
-        "**MP4 bis 8192 Pixel:** Im Tab Grid und unter Export > Animation wird ein Video über 4096 Pixel jetzt in voller Größe in H.265 (HEVC) von der Grafikkarte aufgenommen, bis 8192 Pixel pro Seite (vorher wurde es auf 4096 verkleinert). Kann die Karte diese Größe nicht aufnehmen, wird das Video mit einem Hinweis in H.264 gespeichert.",
-        "**Das Videofeld zeigt den Codec:** Im File format des Grid leuchtet im Videofeld von selbst H.264 4096 oder H.265 8192 auf, je nach Grid-Auflösung und FPS (nichts auszuwählen). Auf skalierten Bildschirmen, etwa 125 %, werden die Schaltflächen des File format nicht mehr abgeschnitten.",
-        "**Schnellerer erweiterter Bildschirm:** Zeigt der Extended screen dieselbe Ansicht der 3D Stage, wird die Szene nur einmal auf der Grafikkarte für beide Bildschirme gezeichnet, und die 3D Stage läuft mit eingeschaltetem Extended screen deutlich flüssiger.",
-        "**Korrektur:** Das Programm stürzt beim Schließen nicht mehr ab."
-      ],
-      "it": [
-        "**MP4 fino a 8192 pixel:** nella scheda Grid e in Export > Animation, un video più grande di 4096 pixel ora viene registrato a grandezza piena in H.265 (HEVC) dalla scheda video, fino a 8192 pixel per lato (prima veniva ridotto a 4096). Se la scheda non riesce a registrare quella dimensione, il video viene salvato in H.264 con un avviso.",
-        "**Il riquadro video mostra il codec:** nel File format del Grid, il riquadro video accende da solo H.264 4096 o H.265 8192, secondo la risoluzione del Grid e gli FPS (niente da scegliere). Sugli schermi con ridimensionamento, come 125%, i pulsanti del File format non vengono più tagliati.",
-        "**Schermo esteso più veloce:** quando l'Extended screen mostra la stessa vista del 3D Stage, la scena viene disegnata una sola volta sulla scheda video per entrambi gli schermi, e il 3D Stage è molto più fluido con l'Extended screen attivo.",
-        "**Correzione:** il programma non si blocca più alla chiusura."
-      ],
-      "ja": [
-        "**最大 8192 ピクセルの MP4:** Grid タブと Export > Animation で、4096 ピクセルを超えるビデオがビデオカードにより H.265 (HEVC) でフルサイズのまま記録されるようになりました(1 辺最大 8192 ピクセル。以前は 4096 に縮小されていました)。カードがそのサイズを記録できない場合は、お知らせとともに H.264 で保存されます。",
-        "**ビデオ欄にコーデックを表示:** Grid の File format で、ビデオ欄が Grid の解像度と FPS に応じて H.264 4096 または H.265 8192 を自動で点灯します(選ぶ必要はありません)。125% などの拡大表示の画面でも、File format のボタンが切れなくなりました。",
-        "**拡張画面がより高速に:** Extended screen が 3D Stage と同じビューを表示するとき、シーンはビデオカードで両方の画面のために 1 回だけ描画されるため、Extended screen をオンにしても 3D Stage がずっと滑らかに動きます。",
-        "**修正:** 終了時にプログラムが落ちなくなりました。"
-      ],
-      "zh-Hans": [
-        "**最高 8192 像素的 MP4:** 在 Grid 选项卡和 Export > Animation 中,超过 4096 像素的视频现在由显卡以 H.265 (HEVC) 按完整尺寸录制,每边最高 8192 像素(以前会缩小到 4096)。如果显卡无法录制该尺寸,视频会以 H.264 保存,并给出提示。",
-        "**视频框显示编码:** 在 Grid 的 File format 中,视频框会根据 Grid 分辨率和 FPS 自动点亮 H.264 4096 或 H.265 8192(无需选择)。在缩放的屏幕上(例如 125%),File format 的按钮不再被截断。",
-        "**扩展屏幕更快:** 当 Extended screen 显示与 3D Stage 相同的视图时,场景只在显卡上为两个屏幕绘制一次,开启 Extended screen 时 3D Stage 运行得更加流畅。",
-        "**修复:** 程序关闭时不再崩溃。"
-      ],
-      "ru": [
-        "**MP4 до 8192 пикселей:** на вкладке Grid и в Export > Animation видео больше 4096 пикселей теперь записывается видеокартой в полном размере в H.265 (HEVC), до 8192 пикселей по стороне (раньше оно уменьшалось до 4096). Если видеокарта не может записать такой размер, видео сохраняется в H.264 с уведомлением.",
-        "**Поле видео показывает кодек:** в File format вкладки Grid поле видео само подсвечивает H.264 4096 или H.265 8192 в зависимости от разрешения Grid и FPS (выбирать ничего не нужно). На экранах с масштабированием, например 125%, кнопки File format больше не обрезаются.",
-        "**Расширенный экран быстрее:** когда Extended screen показывает тот же вид 3D Stage, сцена рисуется на видеокарте только один раз для обоих экранов, и с включённым Extended screen 3D Stage работает намного плавнее.",
-        "**Исправление:** программа больше не падает при закрытии."
       ]
     }
   }
